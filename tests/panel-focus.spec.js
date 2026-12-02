@@ -23,7 +23,6 @@ test('keyboard focus skips closed panels and stays inside the open panel', async
     await trigger.press('Enter');
     const dialog = page.getByRole('dialog', { name });
     await expect(dialog.getByRole('link', { name: 'AbiaEats case study' })).toHaveAttribute('href', '/case-studies/abiaeats/');
-    await expect(dialog.getByRole('link', { name: 'SeaSniper case study' })).toHaveAttribute('href', '/case-studies/seasniper/');
     if (name === 'Contact') await expect(dialog.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
     const closeButton = dialog.getByRole('button', { name: 'Close panel' });
     await expect(closeButton).toBeFocused();

@@ -12,7 +12,6 @@ const PROJECT_LINKS = [
   { href: '/case-studies/devops-cicd/', label: 'Cloud CI/CD case study' },
   { href: '/case-studies/web-3d-portfolio/', label: 'Interactive 3D portfolio case study' },
   { href: '/case-studies/abiaeats/', label: 'AbiaEats case study' },
-  { href: '/case-studies/seasniper/', label: 'SeaSniper case study' },
   { href: '/dayo/', label: 'DAYO missed-lead follow-up' },
 ];
 
