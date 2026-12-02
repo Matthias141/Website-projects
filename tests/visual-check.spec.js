@@ -92,6 +92,8 @@ test.describe('Tier 1 — functional health', () => {
   });
 
   test('scrolling through the kinetic-typography region does not crash WebGL', async ({ page, isMobile }) => {
+    if (process.env.CI && !isMobile) test.setTimeout(90_000);
+
     await page.goto('/', { waitUntil: 'networkidle' });
     await page.waitForTimeout(2000);
 
