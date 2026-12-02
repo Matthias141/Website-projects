@@ -3,29 +3,102 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>Ifedayo's Projects</title>
+    <title>Ifedayo Idowu — DevOps, Web Development &amp; DAYO</title>
 
-    <meta name="description" content="Ifedayo Idowu — DevOps/Cloud engineer (AWS, Terraform, GitHub Actions, OIDC security) and creative technologist based in Abia State, Nigeria." />
+    <meta name="description" content="Ifedayo Idowu builds CI/CD pipelines and small-business websites, and runs DAYO, a revenue recovery service focused on missed-lead follow-up." />
+    <link rel="canonical" href="https://ifedayo-idowu.pages.dev/" />
     <meta name="theme-color" content="#f0f0f0" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Ifedayo's Projects — Creative Technologist & Systems Engineer" />
-    <meta property="og:description" content="DevOps/Cloud engineer (AWS, Terraform, GitHub Actions) and creative technologist from Abia State, Nigeria." />
+    <meta property="og:url" content="https://ifedayo-idowu.pages.dev/" />
+    <meta property="og:title" content="Ifedayo Idowu — DevOps, Web Development &amp; DAYO" />
+    <meta property="og:description" content="Ifedayo Idowu builds CI/CD pipelines and small-business websites, and runs DAYO, a revenue recovery service focused on missed-lead follow-up." />
 
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="summary" />
     <meta name="twitter:site" content="@Raw_Chrome" />
-    <meta name="twitter:title" content="Ifedayo's Projects — Creative Technologist & Systems Engineer" />
-    <meta name="twitter:description" content="DevOps/Cloud engineer (AWS, Terraform, GitHub Actions) and creative technologist from Abia State, Nigeria." />
+    <meta name="twitter:title" content="Ifedayo Idowu — DevOps, Web Development &amp; DAYO" />
+    <meta name="twitter:description" content="Ifedayo Idowu builds CI/CD pipelines and small-business websites, and runs DAYO, a revenue recovery service focused on missed-lead follow-up." />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://ifedayo-idowu.pages.dev/#person",
+            "url": "https://ifedayo-idowu.pages.dev/",
+            "name": "Ifedayo Idowu",
+            "jobTitle": "DevOps Engineer, Web Developer & Founder of DAYO",
+            "worksFor": { "@id": "https://ifedayo-idowu.pages.dev/#dayo" },
+            "knowsAbout": ["DevOps", "CI/CD", "AWS", "Terraform", "GitHub Actions", "Web Design", "Web Development", "Revenue Recovery", "Lead Follow-Up"],
+            "sameAs": [
+              "https://github.com/Matthias141",
+              "https://www.linkedin.com/in/ifedayo-idowu-a18056149",
+              "https://x.com/Raw_Chrome"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://ifedayo-idowu.pages.dev/#dayo",
+            "name": "DAYO",
+            "description": "Revenue recovery focused on missed-lead follow-up for realtors and small businesses.",
+            "founder": { "@id": "https://ifedayo-idowu.pages.dev/#person" },
+            "makesOffer": {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Missed-lead follow-up",
+                "serviceType": "Revenue recovery",
+                "provider": { "@id": "https://ifedayo-idowu.pages.dev/#dayo" }
+              }
+            }
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://ifedayo-idowu.pages.dev/#professional-services",
+            "name": "Ifedayo Idowu — DevOps and Web Development",
+            "url": "https://ifedayo-idowu.pages.dev/",
+            "founder": { "@id": "https://ifedayo-idowu.pages.dev/#person" },
+            "makesOffer": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DevOps and cloud engineering" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web design and development" } }
+            ]
+          }
+        ]
+      }
+    </script>
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <noscript>
+      <style>
+        html body { overflow: auto; font-family: "Space Grotesk", sans-serif; }
+        #root { display: none; }
+        .static-profile { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem; line-height: 1.5; }
+        .static-profile > * + * { margin-top: 1rem; }
+        .static-profile ul { padding-inline-start: 1.5rem; }
+      </style>
+    </noscript>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main class="static-profile">
+        <h1>Ifedayo Idowu</h1>
+        <p>I'm a DevOps engineer, web developer, and founder of DAYO.</p>
+        <p>I build CI/CD pipelines on AWS with Terraform and GitHub Actions, and design and develop websites and interactive web experiences. DAYO helps realtors and small businesses follow up with missed leads and inquiries.</p>
+        <ul>
+          <li><a href="https://github.com/Matthias141">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149">LinkedIn</a></li>
+          <li><a href="https://x.com/Raw_Chrome">X</a></li>
+        </ul>
+        <p>Enable JavaScript to explore the interactive 3D sculpture.</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

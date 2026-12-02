@@ -225,7 +225,8 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
         </div>
 
         <Panel id="about" title="About" isOpen={activePanel === 'about'} onClose={closePanels}>
-          <p>I'm Ifedayo Idowu — a DevOps/Cloud Engineer, creative technologist, and digital builder based in Aba, Abia State, Nigeria (relocating to Ibadan).</p>
+          <p>I'm Ifedayo Idowu — a DevOps engineer, web developer, and founder of DAYO, based in Aba, Abia State, Nigeria (relocating to Ibadan).</p>
+          <p>I design and develop websites and interactive web experiences. DAYO helps realtors and small businesses follow up with missed leads and inquiries.</p>
           <p>On the infrastructure side, I build multi-environment CI/CD pipelines on AWS with Terraform and GitHub Actions, secured via OIDC federation — zero long-lived credentials in version control. Security tooling (Trivy, Semgrep, Gitleaks, OWASP ZAP) is a mandatory gate in every pipeline I ship, not an afterthought. Currently building Foundry, a production GitOps platform running real workloads, and pursuing AWS Certified Solutions Architect – Associate.</p>
           <p>During NYSC service, I also designed and delivered digital literacy training to 600+ civil servants across 4 Abia State government ministries — curriculum materials that were adopted into the ongoing programme.</p>
           <p>On the creative side, I build things that live on-chain and on-screen — generative sculpture, procedural motion, and digital experiences with their own internal logic. The sculpture on this page is one of them.</p>
@@ -264,6 +265,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
             <a href="https://x.com/Raw_Chrome" target="_blank" rel="noopener"><span>→</span> X / Twitter</a>
             <a href="mailto:hello@ifedayo.dev"><span>→</span> Email</a>
             <a href="https://github.com/Matthias141" target="_blank" rel="noopener"><span>→</span> GitHub</a>
+            <a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149" target="_blank" rel="noopener"><span>→</span> LinkedIn</a>
           </div>
         </Panel>
       </div>
