@@ -91,15 +91,21 @@ test.describe('Tier 1 — functional health', () => {
     }
   });
 
-  test('scrolling through the kinetic-typography region does not crash WebGL', async ({ page }) => {
+  test('scrolling through the kinetic-typography region does not crash WebGL', async ({ page, isMobile }) => {
     await page.goto('/', { waitUntil: 'networkidle' });
     await page.waitForTimeout(2000);
 
     const canvas = page.locator('canvas').first();
+    const scrollArea = page.locator('canvas ~ div').first();
     for (const scrollY of [200, 600, 1200, 2000]) {
-      await page.mouse.wheel(0, scrollY / 4);
+      if (isMobile) {
+        await scrollArea.evaluate((element, amount) => { element.scrollTop += amount; }, scrollY / 4);
+      } else {
+        await page.mouse.wheel(0, scrollY / 4);
+      }
       await page.waitForTimeout(400);
     }
+    if (isMobile) await expect.poll(() => scrollArea.evaluate((element) => element.scrollTop)).toBeGreaterThan(1);
 
     const stillOk = await canvas.evaluate((el) => {
       const gl = el.getContext('webgl2') || el.getContext('webgl');
