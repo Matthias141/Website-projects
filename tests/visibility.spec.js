@@ -19,6 +19,7 @@ test('the portfolio identifies Ifedayo and his services without JavaScript', asy
 for (const [label, path, heading] of [
   ['Cloud CI/CD case study', '/case-studies/devops-cicd/', 'Building a cloud CI/CD pipeline'],
   ['Interactive 3D portfolio case study', '/case-studies/web-3d-portfolio/', 'Designing an interactive 3D portfolio'],
+  ['AbiaEats case study', '/case-studies/abiaeats/', 'Building a food ordering marketplace'],
   ['DAYO missed-lead follow-up', '/dayo/', 'Follow up with the leads you missed'],
 ]) {
   test(`${label} opens from the portfolio without JavaScript`, async ({ page }) => {

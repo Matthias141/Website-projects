@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AbiaEats Case Study | Ifedayo Idowu</title>
+  <meta name="description" content="How Ifedayo Idowu built customer ordering, manual payment confirmation, and restaurant order management for AbiaEats.">
+  <link rel="canonical" href="https://ifedayo-idowu.pages.dev/case-studies/abiaeats/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="/project-pages.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://ifedayo-idowu.pages.dev/case-studies/abiaeats/#article",
+          "url": "https://ifedayo-idowu.pages.dev/case-studies/abiaeats/",
+          "headline": "Building a food ordering marketplace",
+          "description": "How Ifedayo Idowu built customer ordering, manual payment confirmation, and restaurant order management for AbiaEats.",
+          "author": { "@type": "Person", "@id": "https://ifedayo-idowu.pages.dev/#person", "name": "Ifedayo Idowu", "url": "https://ifedayo-idowu.pages.dev/" },
+          "citation": "https://github.com/Matthias141/AbiaEats"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://ifedayo-idowu.pages.dev/" },
+            { "@type": "ListItem", "position": 2, "name": "AbiaEats", "item": "https://ifedayo-idowu.pages.dev/case-studies/abiaeats/" }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar"><div class="frame"><a class="brand" href="/">Ifedayo’s Projects</a><a href="https://github.com/Matthias141/AbiaEats">View source ↗</a></div></header>
+  <main class="frame">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Portfolio</a></li><li aria-current="page">AbiaEats</li></ol></nav>
+    <article>
+      <header class="intro">
+        <div class="section-label">Case study / Marketplace web app</div>
+        <h1>Building a food ordering marketplace</h1>
+        <p class="lead">AbiaEats is a food ordering marketplace designed for Aba and Umuahia. The code separates customer checkout, payment confirmation by an administrator, and order handling by the restaurant.</p>
+      </header>
+      <div class="content">
+        <div>
+          <section class="card">
+            <h2>The problem</h2>
+            <p>An order needs a clear owner at each step: customers place it, an administrator checks the transfer, and the restaurant manages preparation and delivery status.</p>
+          </section>
+          <section class="card">
+            <h2>What I built</h2>
+            <ol class="steps">
+              <li><strong>Customer ordering.</strong> Customers can browse restaurant listings and menus, add items to a cart, and submit an order from checkout. The backend creates the order through a database function.</li>
+              <li><strong>Manual payment confirmation.</strong> An administrator records a transfer reference and confirms an order that is awaiting payment. The code records who confirmed it and writes an audit entry.</li>
+              <li><strong>Restaurant order handling.</strong> The restaurant dashboard can advance orders through permitted statuses. The database checks restaurant ownership and valid status transitions.</li>
+            </ol>
+          </section>
+          <section class="card">
+            <h2>What I’d do next</h2>
+            <p>I’d verify the full order flow in a test environment before adding automated payment verification. The public landing page shows restaurant and ordering examples; it does not establish that customers are placing orders or that restaurants are fulfilling them.</p>
+            <!-- TODO(Ifedayo): Confirm whether ordering is publicly enabled and which end-to-end workflows can be described as live. -->
+          </section>
+        </div>
+        <aside class="card" aria-labelledby="stack">
+          <h2 id="stack">Stack</h2>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Tailwind CSS</li></ul>
+          <a class="action" href="https://github.com/Matthias141/AbiaEats">Explore the repository ↗</a>
+          <p><a href="https://abia-eats.vercel.app/">View the public landing page ↗</a></p>
+          <nav class="contact-options" aria-label="Contact Ifedayo">
+            <a class="action" href="mailto:meridanconsult@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149">LinkedIn</a>
+            <a href="https://x.com/Raw_Chrome">X</a>
+          </nav>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer><div class="frame"><a href="/dayo/">Next: DAYO missed-lead follow-up →</a></div></footer>
+</body>
+</html>
