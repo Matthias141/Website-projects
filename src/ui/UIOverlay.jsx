@@ -9,7 +9,7 @@ const NAV_LINKS = [
 ];
 
 const PROJECT_LINKS = [
-  { href: '/case-studies/devops-cicd/', label: 'AWS CI/CD case study' },
+  { href: '/case-studies/devops-cicd/', label: 'Cloud CI/CD case study' },
   { href: '/case-studies/web-3d-portfolio/', label: 'Interactive 3D portfolio case study' },
   { href: '/dayo/', label: 'DAYO missed-lead follow-up' },
 ];
@@ -37,7 +37,7 @@ const WORK_ITEMS = [
         <p><strong>Approach —</strong> Defined AWS resources in Terraform and used separate GitHub Actions workflows to package and deploy the API. Moving the deployment workflows to short-lived credentials is a next step.</p>
         <p><strong>Stack —</strong> AWS Lambda, API Gateway, Terraform, GitHub Actions, Trivy, Bandit, pip-audit.</p>
         <p><strong>Status —</strong> The repository defines pull-request checks, deployment workflows, and a manual rollback workflow. This is not a currently running AWS service.</p>
-        <p><a href="/case-studies/devops-cicd/">→ AWS CI/CD case study</a></p>
+        <p><a href="/case-studies/devops-cicd/">→ Cloud CI/CD case study</a></p>
         <p><a href="https://github.com/Matthias141/my-cicd-project" target="_blank" rel="noopener">→ github.com/Matthias141/my-cicd-project</a></p>
       </>
     ),
@@ -284,7 +284,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
           <ProjectLinks />
           <div className="contact-links">
             <a href="https://x.com/Raw_Chrome" target="_blank" rel="noopener"><span>→</span> X / Twitter</a>
-            <a href="mailto:hello@ifedayo.dev"><span>→</span> Email</a>
+            <a href="mailto:meridanconsult@gmail.com"><span>→</span> Email</a>
             <a href="https://github.com/Matthias141" target="_blank" rel="noopener"><span>→</span> GitHub</a>
             <a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149" target="_blank" rel="noopener"><span>→</span> LinkedIn</a>
           </div>

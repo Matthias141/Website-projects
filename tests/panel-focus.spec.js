@@ -22,11 +22,12 @@ test('keyboard focus skips closed panels and stays inside the open panel', async
     const trigger = triggers.getByRole('link', { name });
     await trigger.press('Enter');
     const dialog = page.getByRole('dialog', { name });
+    if (name === 'Contact') await expect(dialog.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
     const closeButton = dialog.getByRole('button', { name: 'Close panel' });
     await expect(closeButton).toBeFocused();
     await expect(page.getByRole('dialog')).toHaveCount(1);
     await page.keyboard.press('Tab');
-    await expect(dialog.getByRole('link', { name: 'AWS CI/CD case study' })).toBeFocused();
+    await expect(dialog.getByRole('link', { name: 'Cloud CI/CD case study' })).toBeFocused();
     await page.screenshot({ path: testInfo.outputPath(`${name.toLowerCase()}-link-focus.png`), animations: 'disabled' });
     await page.keyboard.press('Shift+Tab');
     await page.keyboard.press('Shift+Tab');

@@ -49,6 +49,9 @@ h3 { font-size: 1rem; }
 .tags li { max-width: 100%; border: 1px solid var(--line); padding: .3rem .5rem; font: .8125rem/1.4 var(--mono); }
 .action { margin-top: .85rem; padding: .35rem .8rem; background: var(--accent); border: 1px solid var(--ink); font-weight: 700; }
 .action:hover { background: var(--ink); color: var(--paper); }
+.contact-options { display: flex; flex-wrap: wrap; gap: .5rem .75rem; margin-top: .85rem; align-items: center; }
+.contact-options a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+.contact-options .action { margin-top: 0; }
 .faq details { border-top: 1px solid var(--line); }
 .faq summary { display: list-item; cursor: pointer; padding: .75rem 0; font-weight: 700; }
 .faq details p { margin: 0 0 .8rem; }
