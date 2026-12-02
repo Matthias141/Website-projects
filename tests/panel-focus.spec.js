@@ -1,0 +1,41 @@
+import { expect, test } from '@playwright/test';
+
+test('keyboard focus skips closed panels and stays inside the open panel', async ({ page }, testInfo) => {
+  // Bypass scene rendering and its splash screen for this DOM-only test.
+  await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
+  await page.goto('/');
+  await page.addStyleTag({ content: '#loader { display: none; }' });
+
+  const triggers = page.locator('#panel-nav:visible, .mobile-nav.open');
+  const menu = page.getByRole('button', { name: 'Menu' });
+  for (const name of ['About', 'Contact']) {
+    await expect(page.getByRole('dialog')).toHaveCount(0);
+    const soundToggle = page.getByRole('button', { name: 'Toggle ambient sound' });
+    await soundToggle.focus();
+    for (let i = 0; i < 8; i += 1) {
+      await page.keyboard.press('Tab');
+      await expect(page.locator('.panel :focus')).toHaveCount(0);
+    }
+
+    const mobile = await menu.isVisible();
+    if (mobile) await menu.click();
+    const trigger = triggers.getByRole('link', { name });
+    await trigger.press('Enter');
+    const dialog = page.getByRole('dialog', { name });
+    if (name === 'Contact') await expect(dialog.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
+    const closeButton = dialog.getByRole('button', { name: 'Close panel' });
+    await expect(closeButton).toBeFocused();
+    await expect(page.getByRole('dialog')).toHaveCount(1);
+    await page.keyboard.press('Tab');
+    await expect(dialog.getByRole('link', { name: 'Cloud CI/CD case study' })).toBeFocused();
+    await page.screenshot({ path: testInfo.outputPath(`${name.toLowerCase()}-link-focus.png`), animations: 'disabled' });
+    await page.keyboard.press('Shift+Tab');
+    await page.keyboard.press('Shift+Tab');
+    await expect(dialog.getByRole('link').last()).toBeFocused();
+    await page.keyboard.press('Tab');
+    await expect(closeButton).toBeFocused();
+    await page.keyboard.press('Escape');
+    await expect(dialog).toHaveCount(0);
+    if (!mobile) await expect(trigger).toBeFocused();
+  }
+});
