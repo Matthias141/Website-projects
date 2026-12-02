@@ -29,9 +29,30 @@ for (const [label, path, heading] of [
     await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://ifedayo-idowu.pages.dev${path}`);
     const contact = page.getByRole('navigation', { name: 'Contact Ifedayo' });
-    const subject = path === '/dayo/' ? '?subject=DAYO%20missed-lead%20follow-up' : '';
-    await expect(contact.getByRole('link', { name: 'Email', exact: true })).toHaveAttribute('href', `mailto:meridanconsult@gmail.com${subject}`);
+    const isDayo = path === '/dayo/';
+    const subject = isDayo ? '?subject=DAYO%20missed-lead%20follow-up' : '';
+    await expect(contact.getByRole('link', { name: isDayo ? 'Book a call' : 'Email', exact: true })).toHaveAttribute('href', `mailto:meridanconsult@gmail.com${subject}`);
     await expect(contact.getByRole('link', { name: 'LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/in/ifedayo-idowu-a18056149');
     await expect(contact.getByRole('link', { name: 'X', exact: true })).toHaveAttribute('href', 'https://x.com/Raw_Chrome');
   });
 }
+
+test('DAYO shows illustrative math and has matching, keyboard-accessible FAQ answers', async ({ page }) => {
+  await page.goto('/dayo/');
+  await expect(page.getByText('Illustrative examples only:')).toBeVisible();
+  await expect(page.getByText(/Local median sale price × 2.5%/)).toBeVisible();
+  await expect(page.getByText(/illustrative average ticket of \$450–\$612/)).toBeVisible();
+
+  const { '@graph': graph } = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+  const faq = page.locator('#faq');
+  const questions = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
+  await expect(faq.locator('summary')).toHaveText(questions.map((question) => question.name));
+  await expect(faq.locator('details p')).toHaveText(questions.map((question) => question.acceptedAnswer.text));
+
+  const optOut = faq.locator('summary').filter({ hasText: 'How do consent and opt-outs work?' });
+  const answer = faq.getByText(/If permission is unclear/);
+  await expect(answer).toBeHidden();
+  await optOut.focus();
+  await page.keyboard.press('Enter');
+  await expect(answer).toBeVisible();
+});
