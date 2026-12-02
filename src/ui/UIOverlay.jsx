@@ -8,6 +8,12 @@ const NAV_LINKS = [
   { id: 'contact', label: 'Contact' },
 ];
 
+const PROJECT_LINKS = [
+  { href: '/case-studies/devops-cicd/', label: 'AWS CI/CD case study' },
+  { href: '/case-studies/web-3d-portfolio/', label: 'Interactive 3D portfolio case study' },
+  { href: '/dayo/', label: 'DAYO missed-lead follow-up' },
+];
+
 const WORK_ITEMS = [
   {
     id: 'sculpture',
@@ -28,9 +34,10 @@ const WORK_ITEMS = [
     body: (
       <>
         <p><strong>Problem —</strong> Manual releases and configuration drift across dev, staging, and production, with long-lived AWS credentials sitting in the pipeline.</p>
-        <p><strong>Approach —</strong> Version-controlled every AWS resource — Lambda, IAM roles, API Gateway — in Terraform as a single source of truth, and replaced static credentials with OIDC federation between GitHub Actions and AWS IAM: zero long-lived secrets in version control.</p>
+        <p><strong>Approach —</strong> Defined AWS resources in Terraform and used separate GitHub Actions workflows to package and deploy the API. Moving the deployment workflows to short-lived credentials is a next step.</p>
         <p><strong>Stack —</strong> AWS Lambda, API Gateway, Terraform, GitHub Actions, Trivy, Bandit, pip-audit.</p>
-        <p><strong>Outcome —</strong> 131 workflow runs across a 3-environment promotion gate with no manual releases; deployments protected by a 4-stage canary rollout (10%→25%→50%→100%) with automatic rollback on error, a 6-rule WAF policy, and 8 CloudWatch alarms with SNS alerting.</p>
+        <p><strong>Status —</strong> The repository defines pull-request checks, deployment workflows, and a manual rollback workflow. This is not a currently running AWS service.</p>
+        <p><a href="/case-studies/devops-cicd/">→ AWS CI/CD case study</a></p>
         <p><a href="https://github.com/Matthias141/my-cicd-project" target="_blank" rel="noopener">→ github.com/Matthias141/my-cicd-project</a></p>
       </>
     ),
@@ -81,6 +88,16 @@ const SKILL_GROUPS = [
 ];
 
 const FOCUSABLE_SELECTOR = 'a[href], button:not([disabled]), summary, [tabindex]:not([tabindex="-1"])';
+
+function ProjectLinks() {
+  return (
+    <nav className="contact-links" aria-label="Case studies and services">
+      {PROJECT_LINKS.map(({ href, label }) => (
+        <a key={href} href={href}><span aria-hidden="true">→</span> {label}</a>
+      ))}
+    </nav>
+  );
+}
 
 function Panel({ id, title, children, isOpen, onClose }) {
   const panelRef = useRef(null);
@@ -227,10 +244,11 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
         <Panel id="about" title="About" isOpen={activePanel === 'about'} onClose={closePanels}>
           <p>I'm Ifedayo Idowu — a DevOps engineer, web developer, and founder of DAYO, based in Aba, Abia State, Nigeria (relocating to Ibadan).</p>
           <p>I design and develop websites and interactive web experiences. DAYO helps realtors and small businesses follow up with missed leads and inquiries.</p>
-          <p>On the infrastructure side, I build multi-environment CI/CD pipelines on AWS with Terraform and GitHub Actions, secured via OIDC federation — zero long-lived credentials in version control. Security tooling (Trivy, Semgrep, Gitleaks, OWASP ZAP) is a mandatory gate in every pipeline I ship, not an afterthought. Currently building Foundry, a production GitOps platform running real workloads, and pursuing AWS Certified Solutions Architect – Associate.</p>
+          <p>On the infrastructure side, I work on AWS CI/CD pipelines using Terraform and GitHub Actions. My AWS CI/CD project documents how I set up build, validation, and deployment workflows, along with what I would improve next.</p>
           <p>During NYSC service, I also designed and delivered digital literacy training to 600+ civil servants across 4 Abia State government ministries — curriculum materials that were adopted into the ongoing programme.</p>
           <p>On the creative side, I build things that live on-chain and on-screen — generative sculpture, procedural motion, and digital experiences with their own internal logic. The sculpture on this page is one of them.</p>
           <p>Also exploring: systems programming in C++ and Rust, AI image generation, and tools built for builders on the African continent.</p>
+          <ProjectLinks />
         </Panel>
 
         <Panel id="work" title="Selected Work" isOpen={activePanel === 'work'} onClose={closePanels}>
@@ -261,6 +279,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
 
         <Panel id="contact" title="Contact" isOpen={activePanel === 'contact'} onClose={closePanels}>
           <p>Open to collaborations, interesting problems, and conversations about systems, art, and technology.</p>
+          <ProjectLinks />
           <div className="contact-links">
             <a href="https://x.com/Raw_Chrome" target="_blank" rel="noopener"><span>→</span> X / Twitter</a>
             <a href="mailto:hello@ifedayo.dev"><span>→</span> Email</a>

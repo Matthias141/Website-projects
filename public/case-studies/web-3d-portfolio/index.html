@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive 3D Portfolio Case Study | Ifedayo Idowu</title>
+  <meta name="description" content="How Ifedayo Idowu built an interactive portfolio with React Three Fiber and Three.js, with HTML content available without JavaScript.">
+  <link rel="canonical" href="https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="/project-pages.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/#article",
+          "url": "https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/",
+          "headline": "Designing an interactive 3D portfolio",
+          "author": { "@type": "Person", "@id": "https://ifedayo-idowu.pages.dev/#person", "name": "Ifedayo Idowu", "url": "https://ifedayo-idowu.pages.dev/" },
+          "citation": "https://github.com/Matthias141/Website-projects"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://ifedayo-idowu.pages.dev/" },
+            { "@type": "ListItem", "position": 2, "name": "Interactive 3D portfolio", "item": "https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/" }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar"><div class="frame"><a class="brand" href="/">Ifedayo’s Projects</a><a href="https://github.com/Matthias141/Website-projects">View source ↗</a></div></header>
+  <main class="frame">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Portfolio</a></li><li aria-current="page">Interactive 3D portfolio</li></ol></nav>
+    <article>
+      <header class="intro">
+        <div class="section-label">Case study / Web development</div>
+        <h1>Designing an interactive 3D portfolio</h1>
+        <p class="lead">I used a live, draggable sculpture to give the portfolio a visual identity, and kept the project links and service information in HTML so the work is still readable without the scene.</p>
+      </header>
+      <div class="content">
+        <div>
+          <section class="card">
+            <h2>The problem</h2>
+            <p>The sculpture is part of the experience, but visitors should not have to manipulate a canvas to find out what I do or read about a project.</p>
+          </section>
+          <section class="card">
+            <h2>What I built</h2>
+            <ol class="steps">
+              <li><strong>A live scene.</strong> Three.js and React Three Fiber render the sculpture, particles, lighting, and post-processing in the browser.</li>
+              <li><strong>Controls for different devices.</strong> Mobile uses a different camera position and disables scene shadows. Reduced-motion preferences change the hero animation, and ambient sound has its own control.</li>
+              <li><strong>A separate reading path.</strong> The portfolio uses HTML overlays for navigation and project information. Its no-JavaScript fallback introduces my services and links to these standalone pages.</li>
+            </ol>
+          </section>
+          <section class="card">
+            <h2>What I’d do next</h2>
+            <p>Measure load time and interaction on lower-powered phones, then decide whether to load the 3D scene later. Verify the reading and contact paths separately from the canvas.</p>
+          </section>
+        </div>
+        <aside class="card" aria-labelledby="stack">
+          <h2 id="stack">Stack</h2>
+          <ul class="tags"><li>React</li><li>Vite</li><li>Three.js</li><li>React Three Fiber</li><li>WebGL</li></ul>
+          <a class="action" href="/">Explore the 3D portfolio →</a>
+          <p><a href="https://website-projects-omega.vercel.app/">View the Vercel build ↗</a></p>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer><div class="frame"><a href="/dayo/">Next: DAYO missed-lead follow-up →</a></div></footer>
+</body>
+</html>
