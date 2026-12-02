@@ -18,11 +18,14 @@ jobs:
 
       - run: npm ci
 
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
 
-      - run: npm run test:e2e
+      - run: npm run build
+
+      # Remove the filter after reviewed visual baselines are committed.
+      - run: npm run test:e2e -- --grep-invert 'Tier 2 — visual snapshots'
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://website-projects-omega.vercel.app' }}
+          E2E_LOCAL_BUILD: '1'
 
       - uses: actions/upload-artifact@v4
         if: failure()
