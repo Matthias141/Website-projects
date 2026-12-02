@@ -140,6 +140,8 @@ function Panel({ id, title, children, isOpen, onClose }) {
       className={`panel${isOpen ? ' open' : ''}`}
       id={`panel-${id}`}
       role="dialog"
+      inert={!isOpen}
+      aria-hidden={!isOpen}
       aria-modal="true"
       aria-labelledby={`panel-${id}-title`}
     >
