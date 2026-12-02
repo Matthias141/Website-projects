@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CI/CD Pipeline Case Study | Ifedayo Idowu</title>
+  <meta name="description" content="How Ifedayo Idowu structured a pipeline to check, package, and deploy a containerized API across three environments.">
+  <link rel="canonical" href="https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="/project-pages.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/#article",
+          "url": "https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/",
+          "headline": "Building a cloud CI/CD pipeline",
+          "author": { "@type": "Person", "@id": "https://ifedayo-idowu.pages.dev/#person", "name": "Ifedayo Idowu", "url": "https://ifedayo-idowu.pages.dev/" },
+          "citation": "https://github.com/Matthias141/my-cicd-project"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://ifedayo-idowu.pages.dev/" },
+            { "@type": "ListItem", "position": 2, "name": "Cloud CI/CD", "item": "https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/" }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar"><div class="frame"><a class="brand" href="/">Ifedayo’s Projects</a><a href="https://github.com/Matthias141/my-cicd-project">View source ↗</a></div></header>
+  <main class="frame">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Portfolio</a></li><li aria-current="page">Cloud CI/CD</li></ol></nav>
+    <article>
+      <header class="intro">
+        <div class="section-label">Case study / DevOps</div>
+        <h1>Building a cloud CI/CD pipeline</h1>
+        <p class="lead">I built a repository that defines how to test, package, and deploy a containerized API, with separate workflows for development, staging, and production.</p>
+      </header>
+      <div class="content">
+        <div>
+          <section class="card">
+            <h2>The problem</h2>
+            <p>A release should have a repeatable path from code to a container image, with checks before deployment and a way to see which environment a workflow targets.</p>
+          </section>
+          <section class="card">
+            <h2>What I built</h2>
+            <ol class="steps">
+              <li><strong>Check the change.</strong> Pull-request workflows define automated tests, infrastructure validation, dependency and application security scans, and a container image scan. Some scans report findings without blocking the workflow.</li>
+              <li><strong>Package the API.</strong> Deployment workflows build the container image, push it to a registry, and update the serverless function. The production workflow is manually triggered.</li>
+              <li><strong>Describe the infrastructure in code.</strong> The infrastructure code defines a serverless function and a gateway that routes HTTP requests to it. A separate manually triggered workflow contains rollback logic; that is not proof of a tested production recovery.</li>
+            </ol>
+          </section>
+          <section class="card">
+            <h2>What I’d do next</h2>
+            <p>Switch the deployment workflows to short-lived credentials, review which scan failures should stop a release, and validate deployment and rollback in a non-production environment. This case study describes repository code, not a currently running cloud service.</p>
+          </section>
+        </div>
+        <aside class="card" aria-labelledby="stack">
+          <h2 id="stack">Stack</h2>
+          <ul class="tags"><li>CI/CD workflows</li><li>Infrastructure as code</li><li>Containers</li><li>Serverless compute</li><li>HTTP API</li></ul>
+          <a class="action" href="https://github.com/Matthias141/my-cicd-project">Explore the repository ↗</a>
+          <nav class="contact-options" aria-label="Contact Ifedayo">
+            <a class="action" href="mailto:meridanconsult@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149">LinkedIn</a>
+            <a href="https://x.com/Raw_Chrome">X</a>
+          </nav>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer><div class="frame"><a href="/case-studies/web-3d-portfolio/">Next case study: interactive 3D portfolio →</a></div></footer>
+</body>
+</html>

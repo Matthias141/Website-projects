@@ -11,6 +11,9 @@
 ## Portfolio and profiles
 
 - [Interactive 3D portfolio](https://ifedayo-idowu.pages.dev/)
+- [Cloud CI/CD case study](https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/): How the repository defines API builds, checks, deployments, and rollback.
+- [Interactive 3D portfolio case study](https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/): How a real-time 3D scene sits alongside readable HTML content.
+- [DAYO missed-lead follow-up](https://ifedayo-idowu.pages.dev/dayo/): How realtors and small businesses can route and track missed inquiries.
 - [AWS CI/CD project](https://github.com/Matthias141/my-cicd-project)
 - [Ifedayo Tech Academy](https://ifedayo-tech-academy.vercel.app/)
 - [GitHub](https://github.com/Matthias141)
