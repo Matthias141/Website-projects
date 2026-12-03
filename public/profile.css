@@ -5,7 +5,9 @@ html body { margin: 0; overflow-y: auto; }
   position: relative;
   width: 100%;
   height: 100svh;
-  overflow: hidden;
+  /* Unlike hidden, clip cannot be scrolled by focus() while a mobile panel
+     is transitioning in from outside the scene. */
+  overflow: clip;
   isolation: isolate;
   /* Keep the scene's fixed overlays in the scene, not over the reading path. */
   transform: translateZ(0);
