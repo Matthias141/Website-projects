@@ -2,7 +2,7 @@
 
 ## Profile and services
 
-Source: [Ifedayo Idowu’s portfolio](https://ifedayo-idowu.pages.dev/)
+Sources: [About Ifedayo Idowu](https://ifedayo-idowu.pages.dev/about/) and [Ifedayo Idowu’s portfolio](https://ifedayo-idowu.pages.dev/)
 
 Ifedayo Idowu is a DevOps engineer, web developer, and founder of DAYO. He builds CI/CD pipelines on AWS using Terraform and GitHub Actions and designs websites and interactive experiences for small businesses. He is based in Aba, Abia State, Nigeria, and is relocating to Ibadan. His creative work includes generative sculpture and procedural motion; he also explores systems programming in C++ and Rust.
 

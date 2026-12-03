@@ -35,6 +35,7 @@ test('keyboard focus skips closed panels and stays inside the open panel', async
     await expect(dialog.getByRole('link', { name: 'AbiaEats case study' })).toHaveAttribute('href', '/case-studies/abiaeats/');
     await expect(dialog.getByRole('link', { name: 'DevOps and CI/CD services' })).toHaveAttribute('href', '/services/devops-cicd/');
     await expect(dialog.getByRole('link', { name: 'Web design and development services' })).toHaveAttribute('href', '/services/web-design/');
+    if (name === 'About') await expect(dialog.getByRole('link', { name: 'Read my full profile' })).toHaveAttribute('href', '/about/');
     if (name === 'Contact') await expect(dialog.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
     const closeButton = dialog.getByRole('button', { name: 'Close panel' });
     await expect(closeButton).toBeFocused();
