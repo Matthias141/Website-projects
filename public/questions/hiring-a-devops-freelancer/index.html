@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What to ask before hiring a DevOps freelancer | Ifedayo Idowu</title>
+  <meta name="description" content="Questions to ask a DevOps freelancer about releases, rollback, access, cloud costs, and what your team gets at handoff.">
+  <link rel="canonical" href="https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/">
+  <meta property="og:title" content="What to ask before hiring a DevOps freelancer | Ifedayo Idowu">
+  <meta property="og:description" content="Questions to ask a DevOps freelancer about releases, rollback, access, cloud costs, and what your team gets at handoff.">
+  <meta property="og:image" content="https://ifedayo-idowu.pages.dev/share-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ifedayo Idowu — DevOps and cloud engineering, web design and development, and DAYO missed-lead follow-up.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Raw_Chrome">
+  <meta name="twitter:image" content="https://ifedayo-idowu.pages.dev/share-image.png">
+  <meta name="twitter:image:alt" content="Ifedayo Idowu — DevOps and cloud engineering, web design and development, and DAYO missed-lead follow-up.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="/project-pages.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/#article",
+          "url": "https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/",
+          "headline": "What to ask before hiring a DevOps freelancer",
+          "dateModified": "2026-12-03",
+          "image": "https://ifedayo-idowu.pages.dev/share-image.png",
+          "author": {
+            "@type": "Person",
+            "@id": "https://ifedayo-idowu.pages.dev/#person",
+            "name": "Ifedayo Idowu",
+            "url": "https://ifedayo-idowu.pages.dev/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Should I give a freelancer production access on day one?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Only grant the access needed for the agreed work. Start with read-only or non-production access where possible, use named accounts, and agree when any elevated access will expire."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should I look for in a DevOps portfolio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Look for clear evidence of what the freelancer built and can explain: pipeline checks, environment boundaries, deployment approvals, or a recovery plan. A public example need not be a live production system."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need ongoing DevOps support after handoff?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "That depends on who owns updates, alerts, and incidents. If your team cannot take them on, agree on a separate support arrangement rather than assuming those duties come with the build."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should a DevOps handoff include?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Keep the repositories, cloud accounts, and configuration in your organization. Ask for setup instructions, a release and recovery runbook, known limitations, and a walkthrough your team can repeat."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar"><div class="frame"><a class="brand" href="/">Ifedayo’s Projects</a><a href="/case-studies/devops-cicd/">Cloud CI/CD case study</a></div></header>
+  <main class="frame">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Portfolio</a></li><li aria-current="page">What to ask before hiring a DevOps freelancer</li></ol></nav>
+    <article>
+      <header class="intro">
+        <div class="section-label">Questions / DevOps &amp; cloud engineering</div>
+        <h1>What to ask before hiring a DevOps freelancer</h1>
+        <p class="lead">Before hiring a DevOps freelancer, ask them to walk through a release, a failed deployment, and the handoff to your team. Get specific about how they'll test changes, what access they need, who can roll back, and which repo, cloud accounts, and documentation you’ll own. Agree on what a successful delivery looks like and who supports it after launch.</p>
+        <p class="page-updated">Last updated <time datetime="2026-12-03">3 December 2026</time> · Ifedayo Idowu</p>
+      </header>
+      <div class="content">
+        <div>
+          <section class="card">
+            <h2>Questions to ask on the call</h2>
+            <ol class="steps">
+              <li><strong>How would a change get to production?</strong> Ask where tests run, who approves a release, and how staging differs from production.</li>
+              <li><strong>What happens if a deployment fails?</strong> Ask how they’d detect a bad release, who makes the rollback decision, and how they’d test recovery before a real incident. Ask separately about database changes that can’t simply be rolled back.</li>
+              <li><strong>Which permissions do you need and for how long?</strong> Keep accounts in your organization. Ask how access will be limited, how credentials are handled, and how access will be revoked at handoff.</li>
+              <li><strong>What will we own and maintain?</strong> Ask to see a sample runbook, who will receive alerts, what recurring cloud and tool costs to expect, and what ongoing support is outside the project.</li>
+            </ol>
+          </section>
+          <section class="card">
+            <h2>Agree on a practical acceptance test</h2>
+            <p>For a CI/CD project, ask your team to run a sample release and rehearse recovery in a non-production environment using the handoff docs. Agree on the expected result, what remains manual, and where the pipeline and infrastructure code will live.</p>
+          </section>
+          <section class="card" id="faq">
+            <h2>Frequently asked questions</h2>
+            <div class="faq">
+              <details><summary>Should I give a freelancer production access on day one?</summary><p>Only grant the access needed for the agreed work. Start with read-only or non-production access where possible, use named accounts, and agree when any elevated access will expire.</p></details>
+              <details><summary>What should I look for in a DevOps portfolio?</summary><p>Look for clear evidence of what the freelancer built and can explain: pipeline checks, environment boundaries, deployment approvals, or a recovery plan. A public example need not be a live production system.</p></details>
+              <details><summary>Do I need ongoing DevOps support after handoff?</summary><p>That depends on who owns updates, alerts, and incidents. If your team cannot take them on, agree on a separate support arrangement rather than assuming those duties come with the build.</p></details>
+              <details><summary>What should a DevOps handoff include?</summary><p>Keep the repositories, cloud accounts, and configuration in your organization. Ask for setup instructions, a release and recovery runbook, known limitations, and a walkthrough your team can repeat.</p></details>
+            </div>
+          </section>
+        </div>
+        <aside class="card" aria-labelledby="related-questions">
+          <h2 id="related-questions">Related questions</h2>
+          <ul class="steps">
+            <li><a href="/questions/small-business-website-cost/">How much does a small-business website cost?</a></li>
+            <li><a href="/questions/missed-lead-follow-up-options/">Missed-lead follow-up: DAYO vs an ISA vs DIY CRM</a></li>
+          </ul>
+          <a class="action" href="mailto:meridanconsult@gmail.com?subject=DevOps%20project">Book a call</a>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer><div class="frame"><a href="/">Back to Ifedayo’s portfolio →</a></div></footer>
+</body>
+</html>
