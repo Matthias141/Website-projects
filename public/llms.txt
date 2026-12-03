@@ -2,6 +2,12 @@
 
 > Ifedayo Idowu is a DevOps engineer, web developer, and founder of DAYO.
 
+## Questions
+
+- [How much does a small-business website cost?](https://ifedayo-idowu.pages.dev/questions/small-business-website-cost/): Cost drivers, recurring expenses, and how to compare quotes.
+- [What to ask before hiring a DevOps freelancer](https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/): Questions about releases, recovery, access, and handoff.
+- [Missed-lead follow-up: DAYO vs an ISA vs DIY CRM](https://ifedayo-idowu.pages.dev/questions/missed-lead-follow-up-options/): Compare who handles follow-up, what to budget for, and when each option fits.
+
 ## Services
 
 - DevOps and cloud engineering: CI/CD pipelines using AWS, Terraform, and GitHub Actions.
