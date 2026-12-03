@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
-import { Environment, ScrollControls, Scroll } from '@react-three/drei';
+import { Environment, ScrollControls, Scroll, useScroll } from '@react-three/drei';
 import { NeutralToneMapping } from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import Sculpture from './Sculpture.jsx';
@@ -25,6 +25,19 @@ const LIGHT_BG = '#f0f0f0';
 // needle: the actual dominant "white" was always this, not the object.
 const LIGHT_BG_DESKTOP = '#c7c7c3';
 const DARK_BG = '#0e0e0e';
+
+function SceneScrollRegion() {
+  const { el } = useScroll();
+
+  useEffect(() => {
+    el.id = 'scene-scroll';
+    el.tabIndex = 0;
+    el.setAttribute('role', 'region');
+    el.setAttribute('aria-label', '3D scene scroll area');
+  }, [el]);
+
+  return null;
+}
 
 export default function App() {
   const [isMobile] = useState(
@@ -65,7 +78,7 @@ export default function App() {
 
   return (
     <>
-      <a href="#panel-nav" className="skip-link">Skip to navigation</a>
+      <a href="#portfolio-navigation" className="skip-link">Skip to navigation</a>
       <p className="sr-only">
         This page features an interactive 3D sculpture in the background. It
         is decorative — services and case studies are available in the
@@ -190,6 +203,7 @@ export default function App() {
             a reduced-motion user gets the finished state immediately,
             never the animated reveal. */}
         <ScrollControls pages={2} distance={1} damping={0.2} style={{ width: 'min(600px, 60vw)', left: 0 }}>
+          <SceneScrollRegion />
           {/* BUGFIX: <Scroll html>'s own wrapper div has no explicit
               height, and its only child (.kinetic-hero) is `position:
               absolute` — out of normal flow, so it doesn't establish the

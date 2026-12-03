@@ -277,18 +277,13 @@ export default function Sculpture({ isMobile = false, prefersReducedMotion = fal
     const god = godRef.current;
     if (!god) return;
 
-    // Push the clock into every fresnel/noise shader (no-op on mobile —
-    // shaderMaterials is filtered to only those that got onBeforeCompile).
+    // Gate displacement on every material using the fresnel/noise shader.
     for (const mat of shaderMaterials) {
-      if (mat.userData.shader) mat.userData.shader.uniforms.uTime.value = time;
-    }
-
-    // Freeze/unfreeze the body's breathing + heartbeat + ripple at the
-    // neutral pose under reduced motion (uMotion gates all three
-    // displacement layers in the shader — uTime alone keeps advancing,
-    // which is harmless once its terms are multiplied to zero).
-    if (bodyMaterial.userData.shader) {
-      bodyMaterial.userData.shader.uniforms.uMotion.value = prefersReducedMotion ? 0 : 1;
+      const uniforms = mat.userData.shader?.uniforms;
+      if (uniforms) {
+        uniforms.uTime.value = time;
+        uniforms.uMotion.value = prefersReducedMotion ? 0 : 1;
+      }
     }
 
     if (!prefersReducedMotion) {

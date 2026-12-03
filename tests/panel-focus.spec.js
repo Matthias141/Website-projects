@@ -52,6 +52,43 @@ test('keyboard focus skips closed panels and stays inside the open panel', async
     await expect(closeButton).toBeFocused();
     await page.keyboard.press('Escape');
     await expect(dialog).toHaveCount(0);
-    if (!mobile) await expect(trigger).toBeFocused();
+    if (mobile) {
+      await expect(menu).toBeFocused();
+      await expect(menu).toHaveAttribute('aria-expanded', 'false');
+    } else {
+      await expect(trigger).toBeFocused();
+    }
   }
+});
+
+test('skip to navigation lands on the visible controls without tabbing into a closed menu', async ({ page }) => {
+  await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
+  await page.goto('/');
+  const skip = page.getByRole('link', { name: 'Skip to navigation' });
+  await skip.press('Enter');
+  await expect(page.locator('#portfolio-navigation')).toBeFocused();
+
+  const menu = page.getByRole('button', { name: 'Menu' });
+  if (await menu.isVisible()) {
+    await expect(page.locator('#mobile-panel-nav').getByRole('link')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Toggle ambient sound' }).focus();
+    await page.keyboard.press('Tab');
+    await expect(menu).toBeFocused();
+    await page.keyboard.press('Tab');
+    await expect(page.getByRole('link', { name: 'Read the CI/CD approach' })).toBeFocused();
+  } else {
+    await page.keyboard.press('Tab');
+    await expect(page.locator('#panel-nav').getByRole('link', { name: 'About' })).toBeFocused();
+  }
+});
+
+test('the named 3D scene region scrolls with the keyboard', async ({ page }) => {
+  await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
+  await page.goto('/');
+  const scene = page.getByRole('region', { name: '3D scene scroll area' });
+  await scene.focus();
+  await expect(scene).toBeFocused();
+  const initialScroll = await scene.evaluate(el => el.scrollTop);
+  await page.keyboard.press('ArrowDown');
+  await expect.poll(() => scene.evaluate(el => el.scrollTop)).toBeGreaterThan(initialScroll);
 });
