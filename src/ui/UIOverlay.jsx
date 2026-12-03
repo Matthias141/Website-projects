@@ -14,7 +14,7 @@ const PROJECT_LINKS = [
   { href: '/case-studies/abiaeats/', label: 'AbiaEats case study' },
   { href: '/services/devops-cicd/', label: 'DevOps and CI/CD services' },
   { href: '/services/web-design/', label: 'Web design and development services' },
-  { href: '/dayo/', label: 'DAYO missed-lead follow-up' },
+  { href: '/dayo/', label: 'DAYO Revenue Recovery — missed-lead follow-up' },
 ];
 
 const WORK_ITEMS = [
@@ -263,7 +263,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
         </nav>
 
         <Panel id="about" title="About" isOpen={activePanel === 'about'} onClose={closePanels}>
-          <p>I'm Ifedayo Idowu — a DevOps engineer, web developer, and founder of DAYO, based in Aba, Abia State, Nigeria (relocating to Ibadan).</p>
+          <p>I'm Ifedayo Idowu — a DevOps engineer, web developer, and founder of DAYO Revenue Recovery, based in Aba, Abia State, Nigeria (relocating to Ibadan).</p>
           <p>I design and develop websites and interactive web experiences. DAYO helps realtors and small businesses follow up with missed leads and inquiries.</p>
           <p>On the infrastructure side, I work on AWS CI/CD pipelines using Terraform and GitHub Actions. My AWS CI/CD project documents how I set up build, validation, and deployment workflows, along with what I would improve next.</p>
           <p>During NYSC service, I also designed and delivered digital literacy training to 600+ civil servants across 4 Abia State government ministries — curriculum materials that were adopted into the ongoing programme.</p>
