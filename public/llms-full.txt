@@ -14,6 +14,18 @@ The service information and project links are available without the 3D scene. Th
 
 To discuss a project, [email Ifedayo](mailto:meridanconsult@gmail.com) with your website or repository, the problem and any constraints. Discuss scope before deciding on access or next steps. Find Ifedayo on [GitHub](https://github.com/Matthias141), [LinkedIn](https://www.linkedin.com/in/ifedayo-idowu-a18056149), and [X](https://x.com/Raw_Chrome).
 
+### DevOps and CI/CD services
+
+Source: [DevOps and CI/CD services](https://ifedayo-idowu.pages.dev/services/devops-cicd/)
+
+Start with the existing release process and agree which checks, AWS resources, and environments are in scope. GitHub Actions can run pull-request tests and infrastructure validation, build and publish container images, and deploy to separate environments. Terraform can define resources such as Lambda functions and their API Gateway routes. Decide which checks should block a release and who approves production changes. Walk through a release in a non-production environment, including how to verify it and when to roll it back. There is no need to share credentials in the first conversation.
+
+### Web design and development services
+
+Source: [Web design and development services](https://ifedayo-idowu.pages.dev/services/web-design/)
+
+Start with what visitors need to find or do and agree on the pages, content, and navigation. Build responsive layouts with key information and links in HTML. A site does not need 3D or animation; scope interactive features such as an ordering flow only where they fit. Review the agreed pages and interactions on desktop and mobile before publishing. Projects can start with a new site or a review of what to keep from an existing one.
+
 ## DAYO lead recovery
 
 Source: [DAYO missed-lead follow-up](https://ifedayo-idowu.pages.dev/dayo/)
