@@ -3,12 +3,24 @@ import { expect, test } from '@playwright/test';
 test.use({ javaScriptEnabled: false });
 
 const useCases = [
-  ['realtors', 'Follow up on missed real estate inquiries', 'web-3d-portfolio'],
-  ['home-services', 'Follow up on missed calls and estimates', 'abiaeats'],
-  ['auto-repair', 'Follow up on missed calls at your repair shop', 'devops-cicd'],
+  ['realtors', 'Give buyers a place to request a showing', 'web-3d-portfolio', [
+    /ChatGPT or Gemini.*standalone listing page/,
+    /showing request.*assigned agent.*reply and follow up/,
+    /showings your team confirms.*closes on a property/,
+  ]],
+  ['home-services', 'Follow up on missed calls and estimates', 'abiaeats', [
+    /local search and AI assistants.*service landing page/,
+    /missed calls.*office or dispatcher.*open estimate/,
+    /office confirms it.*team verifies the outcome/,
+  ]],
+  ['auto-repair', 'Follow up on missed calls at your repair shop', 'devops-cicd', [
+    /local search and AI assistants.*service landing page/,
+    /missed call.*declined work.*repair order/,
+    /shop confirms a completed repair order.*amount is verified/,
+  ]],
 ];
 
-for (const [slug, heading, study] of useCases) {
+for (const [slug, heading, study, workflow] of useCases) {
   test(`DAYO ${slug} is readable and cross-linked without JavaScript`, async ({ page, request }) => {
     const path = `/dayo/${slug}/`;
     const caseStudy = `/case-studies/${study}/`;
@@ -17,6 +29,7 @@ for (const [slug, heading, study] of useCases) {
     await page.goto(path);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading);
     await expect(page.getByRole('heading', { name: 'How DAYO works' })).toBeVisible();
+    await expect(page.locator('#how-it-works > .steps > li')).toHaveText(workflow);
     await expect(page.getByRole('link', { name: 'Book a call' })).toHaveAttribute('href', /^mailto:/);
     const description = await page.locator('meta[name="description"]').getAttribute('content');
     expect(description).toBeTruthy();

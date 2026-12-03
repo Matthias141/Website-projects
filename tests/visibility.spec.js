@@ -27,7 +27,7 @@ for (const [label, path, heading] of [
   ['Cloud CI/CD case study', '/case-studies/devops-cicd/', 'Building a cloud CI/CD pipeline'],
   ['Interactive 3D portfolio case study', '/case-studies/web-3d-portfolio/', 'Designing an interactive 3D portfolio'],
   ['AbiaEats case study', '/case-studies/abiaeats/', 'Building a food ordering marketplace'],
-  ['DAYO missed-lead follow-up', '/dayo/', 'Follow up with the leads you missed'],
+  ['DAYO missed-lead follow-up', '/dayo/', 'Get found. Follow up. See what closes.'],
 ]) {
   test(`${label} opens from the portfolio without JavaScript`, async ({ page }) => {
     await page.goto('/');
@@ -62,4 +62,17 @@ test('DAYO shows illustrative math and has matching, keyboard-accessible FAQ ans
   await optOut.focus();
   await page.keyboard.press('Enter');
   await expect(answer).toBeVisible();
+});
+
+test('DAYO explains discovery, follow-up, and confirmed outcomes', async ({ page }) => {
+  await page.goto('/dayo/');
+  const steps = page.locator('#how-it-works > .steps > li');
+  await expect(steps).toContainText([
+    /Get found and capture inquiries.*local search and AI assistants/,
+    /Answer and follow up.*owner and a next step/,
+    /See what booked or closed.*only if your team can confirm it/,
+  ]);
+  const visibility = page.locator('#faq details').filter({ hasText: 'Can DAYO get me named by ChatGPT or Gemini?' });
+  await visibility.locator('summary').click();
+  await expect(visibility.locator('p')).toContainText('not a promise of rankings or mentions');
 });
