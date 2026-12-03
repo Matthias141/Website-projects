@@ -29,7 +29,7 @@ for (const [label, path, heading] of [
   ['AbiaEats case study', '/case-studies/abiaeats/', 'Building a food ordering marketplace'],
   ['DevOps and CI/CD services', '/services/devops-cicd/', 'DevOps and CI/CD services'],
   ['Web design and development services', '/services/web-design/', 'Web design and development services'],
-  ['DAYO missed-lead follow-up', '/dayo/', 'Follow up with the leads you missed'],
+  ['DAYO missed-lead follow-up', '/dayo/', 'Get found. Follow up. See what closes.'],
 ]) {
   test(`${label} opens from the portfolio without JavaScript`, async ({ page }) => {
     await page.goto('/');
@@ -94,6 +94,28 @@ test('DAYO shows illustrative math and has matching, keyboard-accessible FAQ ans
   await optOut.focus();
   await page.keyboard.press('Enter');
   await expect(answer).toBeVisible();
+});
+
+test('DAYO explains discovery, follow-up, and confirmed outcomes', async ({ page }) => {
+  await page.goto('/dayo/');
+  await expect(page.locator('.intro .lead')).toContainText('one lead recovery service');
+  const steps = page.locator('#how-it-works > .steps > li');
+  await expect(steps).toContainText([
+    /Get found and capture inquiries.*local search and AI assistants.*same workflow/,
+    /Answer and follow up.*owner and a next step/,
+    /See what booked or closed.*only if your team can confirm it/,
+  ]);
+  const walkthrough = page.locator('#inquiry-workflow');
+  await expect(walkthrough.getByRole('heading', { name: 'What happens to an inquiry?' })).toBeVisible();
+  await expect(walkthrough.getByRole('listitem')).toHaveText([
+    /Capture and assign.*source.*contact details.*Notify the owner/,
+    /Acknowledge and follow up.*permission.*no reply/,
+    /Stop and hand off.*reply, booking, closure, or opt-out.*contact history/,
+    /Report the confirmed outcome.*weekly report.*team can verify/,
+  ]);
+  const visibility = page.locator('#faq details').filter({ hasText: 'Can DAYO get me named by ChatGPT or Gemini?' });
+  await visibility.locator('summary').click();
+  await expect(visibility.locator('p')).toContainText('not a promise of rankings or mentions');
 });
 
 test('DAYO shows a fictional buyer journey and a way to book a call without JavaScript', async ({ page }) => {
