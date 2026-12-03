@@ -13,6 +13,13 @@ npm install   # postinstall runs patch-package automatically — required,
 npm run dev   # http://localhost:5173
 ```
 
+## IndexNow
+
+After each approved production deploy, run `npm run indexnow` from the checkout
+used to build it, once the key file is live. This submits the URLs in
+`public/sitemap.xml` for `ifedayo-idowu.pages.dev`. To print the payload without
+contacting IndexNow, run `npm run indexnow -- --dry-run`.
+
 ## What's in scope in this pass
 - Sculpture geometry, materials, fresnel/noise shader (ported from vanilla)
 - Noise-driven organic motion (ImprovedNoise, not sine)

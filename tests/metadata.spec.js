@@ -1,4 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 
 // Inspect HTTP responses rather than the hydrated app: crawlers and social
 // previews must receive these fields before any JavaScript executes.
@@ -33,11 +35,39 @@ test('every sitemap page serves matching update dates and a fetchable share imag
   expect(png.readUInt32BE(20)).toBe(630);
 });
 
+test('IndexNow dry run lists the production sitemap URLs and the served key', async ({ request }) => {
+  const script = fileURLToPath(new URL('../scripts/indexnow-ping.mjs', import.meta.url));
+  const payload = JSON.parse(execFileSync(process.execPath, [script, '--dry-run'], { encoding: 'utf8' }));
+  const sitemap = await (await request.get('/sitemap.xml')).text();
+  expect(payload.urlList).toEqual([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url));
+  expect(payload.urlList.length).toBeGreaterThan(0);
+  expect(payload.host).toBe('ifedayo-idowu.pages.dev');
+  expect(payload.key).toMatch(/^[a-f0-9]{32}$/);
+  expect(payload.keyLocation).toBe(`https://${payload.host}/${payload.key}.txt`);
+
+  const key = await request.get(new URL(payload.keyLocation).pathname);
+  expect(key.status()).toBe(200);
+  expect(key.headers()['content-type']).toContain('text/plain');
+  expect((await key.text()).trim()).toBe(payload.key);
+});
+
+test('llms-full.txt serves readable content for each sitemap page', async ({ request }) => {
+  const response = await request.get('/llms-full.txt');
+  expect(response.status()).toBe(200);
+  expect(response.headers()['content-type']).toContain('text/plain');
+  const text = await response.text();
+  expect(text).toContain('# Ifedayo Idowu');
+  const sitemap = await (await request.get('/sitemap.xml')).text();
+  for (const [, url] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    expect(text).toContain(`](${url})`);
+  }
+});
+
 test.describe('Cloudflare Pages routing', () => {
   // Vite preview is an SPA server, not the Pages edge. Run this suite against
   // `wrangler pages dev dist` to exercise Pages' real static routing rules.
   test.skip(process.env.E2E_PAGES_ROUTING !== '1', 'Requires the local Cloudflare Pages runtime');
-  for (const path of ['/pricing', '/llms-full.txt', '/not-a-real-page-portfolio-check', '/case-studies/missing/']) {
+  for (const path of ['/pricing', '/not-a-real-page-portfolio-check', '/case-studies/missing/']) {
     test(`${path} returns a real 404 instead of the homepage`, async ({ request }) => {
       const response = await request.get(path);
       expect(response.status()).toBe(404);
