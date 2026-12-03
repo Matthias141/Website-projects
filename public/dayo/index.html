@@ -97,37 +97,102 @@
           <p>Bring a few examples with personal details removed, your usual replies, your contact and consent rules, and the name of the person who owns follow-up. Agree on any access needed once the scope is clear.</p>
         </section>
         <section class="card workflow-demo" id="workflow-demo" aria-labelledby="workflow-demo-heading">
-          <h2 id="workflow-demo-heading">DAYO workflow demo</h2>
-          <p class="workflow-sample">Sample scenario — fictional names, not a client result</p>
-          <ol class="workflow-transcript">
+          <header class="workflow-intro">
+            <p id="workflow-demo-heading" class="workflow-label">DAYO workflow demo</p>
+            <h2>From search to sale</h2>
+            <p class="workflow-sample">Sample scenario — fictional names, not a client result</p>
+            <p>See how a buyer finds an agent, how her inquiry gets answered, and how the agent tracks what happens next.</p>
+          </header>
+          <ol class="workflow-transcript" role="list">
             <li>
-              <h3>Missed inquiry</h3>
-              <p>Mira Vale asks Larkspur Lane Realty about a listing through a web form after hours and agrees to SMS follow-up. The inquiry is still unanswered, so DAYO flags it.</p>
+              <span class="workflow-node" aria-hidden="true">01</span>
+              <div class="workflow-step">
+                <h3>Found</h3>
+                <p>Mira Vale searches for a local agent. A public listing page gives buyers and search tools a place to find Ellis and his listing.</p>
+              </div>
+              <div class="workflow-panel">
+                <h4>Illustrative AI search</h4>
+                <p class="workflow-quote">“Who are good buyer’s agents in Alderwick?”</p>
+                <p><strong>Example answer:</strong> Ellis Rowan of Larkspur Lane Realty is one agent to look up in Alderwick.</p>
+                <p class="workflow-note">AI mentions aren’t guaranteed.</p>
+              </div>
             </li>
             <li>
-              <h3>DAYO follows up by text</h3>
-              <blockquote class="workflow-message">
-                <p><strong>DAYO on behalf of Larkspur Lane Realty:</strong> Hi Mira, we got your inquiry about the Bramble Lane listing. What would you like to know? Reply STOP to opt out.</p>
-              </blockquote>
+              <span class="workflow-node" aria-hidden="true">02</span>
+              <div class="workflow-step">
+                <h3>Asks</h3>
+                <p>Mira opens Ellis’s dedicated listing page and requests a showing.</p>
+              </div>
+              <div class="workflow-panel">
+                <h4>Listing page</h4>
+                <p class="workflow-address">14 Bramble Lane</p>
+                <p class="workflow-quote"><strong>Showing request:</strong> “Are there any showings on Saturday?”</p>
+                <p class="workflow-note">Mira agreed to text follow-up.</p>
+              </div>
             </li>
             <li>
-              <h3>Assign an owner</h3>
-              <p>DAYO assigns the inquiry to Ellis Rowan, the agent responsible for the listing.</p>
+              <span class="workflow-node" aria-hidden="true">03</span>
+              <div class="workflow-step">
+                <h3>Routed</h3>
+                <p>DAYO sends the inquiry and Mira’s question to Ellis.</p>
+              </div>
+              <div class="workflow-panel">
+                <h4>New inquiry</h4>
+                <dl class="workflow-fields">
+                  <div><dt>Source</dt><dd>Listing page</dd></div>
+                  <div><dt>Listing</dt><dd>14 Bramble Lane</dd></div>
+                  <div><dt>Owner</dt><dd>Ellis Rowan</dd></div>
+                  <div><dt>Status</dt><dd>New</dd></div>
+                </dl>
+                <p class="workflow-note">Mira asks about Saturday showings.</p>
+              </div>
             </li>
             <li>
-              <h3>Lead replies</h3>
-              <blockquote class="workflow-message">
-                <p><strong>Mira:</strong> Is the listing still available, and are there any Saturday showings?</p>
-              </blockquote>
-              <p><strong>Alternate reply:</strong> If Mira had texted <strong>STOP</strong> instead, DAYO would record the opt-out and cancel any queued follow-ups. The team would not send any further texts.</p>
+              <span class="workflow-node" aria-hidden="true">04</span>
+              <div class="workflow-step">
+                <h3>Followed up</h3>
+                <p>With no answer yet, DAYO sends an approved text on Ellis’s behalf.</p>
+              </div>
+              <div class="workflow-panel">
+                <h4>Text from Larkspur Lane Realty</h4>
+                <p class="workflow-bubble">Hi Mira, we got your request for a Saturday showing at 14 Bramble Lane. Is morning or afternoon better? Reply STOP to opt out.</p>
+                <p class="workflow-branch"><strong>Alternate path:</strong> If Mira texts STOP, DAYO records the opt-out and cancels queued follow-ups. No further texts are sent.</p>
+              </div>
             </li>
             <li>
-              <h3>Hand off to a person</h3>
-              <p>DAYO pauses automated reminders and passes Ellis the conversation and a summary: Mira asked through the Bramble Lane listing form and wants to know whether it’s available and whether she can view it on Saturday. Ellis checks and replies personally.</p>
+              <span class="workflow-node" aria-hidden="true">05</span>
+              <div class="workflow-step">
+                <h3>Handed off</h3>
+                <p>Mira replies. DAYO pauses reminders and sends Ellis the thread and a summary.</p>
+              </div>
+              <div class="workflow-panel">
+                <h4>Handoff to Ellis</h4>
+                <p class="workflow-bubble workflow-bubble-incoming"><strong>Mira:</strong> Saturday morning works for me.</p>
+                <p class="workflow-note"><strong>Handoff summary:</strong> Mira wants a Saturday morning showing at 14 Bramble Lane. Her request came from the listing page.</p>
+                <p class="workflow-quote"><strong>Ellis:</strong> “I’ve booked your Saturday morning showing at 14 Bramble Lane.”</p>
+              </div>
+            </li>
+            <li>
+              <span class="workflow-node" aria-hidden="true">06</span>
+              <div class="workflow-step">
+                <h3>Tracked</h3>
+                <p>Ellis marks the showing booked. After the sale closes, he records that he received commission.</p>
+              </div>
+              <div class="workflow-panel">
+                <h4>Mira Vale’s inquiry record</h4>
+                <dl class="workflow-fields">
+                  <div><dt>Source</dt><dd>Listing page</dd></div>
+                  <div><dt>Milestone</dt><dd>Showing booked</dd></div>
+                  <div><dt>Final status</dt><dd>Sale closed</dd></div>
+                  <div class="workflow-outcome"><dt>Recorded by Ellis</dt><dd>Commission received</dd></div>
+                </dl>
+              </div>
             </li>
           </ol>
-          <p>Want to try this with one of your own inquiry channels?</p>
-          <a class="action" href="mailto:meridanconsult@gmail.com?subject=DAYO%20missed-lead%20follow-up">Book a call</a>
+          <div class="workflow-next">
+            <p>Walk through how a listing inquiry reaches your team.</p>
+            <a class="action" href="mailto:meridanconsult@gmail.com?subject=DAYO%20missed-lead%20follow-up">Book a call</a>
+          </div>
         </section>
         <section class="card">
           <h2>From first reply to human handoff</h2>
