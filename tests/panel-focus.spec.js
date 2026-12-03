@@ -26,6 +26,9 @@ test('keyboard focus skips closed panels and stays inside the open panel', async
     if (name === 'Contact') await expect(dialog.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
     const closeButton = dialog.getByRole('button', { name: 'Close panel' });
     await expect(closeButton).toBeFocused();
+    // Focusing a panel during its slide-in must not scroll the scene's
+    // clipping container and reveal neighboring closed panels on mobile.
+    await expect.poll(() => page.locator('#root').evaluate((root) => root.scrollLeft)).toBe(0);
     await expect(page.getByRole('dialog')).toHaveCount(1);
     await page.keyboard.press('Tab');
     await expect(dialog.getByRole('link', { name: 'Cloud CI/CD case study' })).toBeFocused();
