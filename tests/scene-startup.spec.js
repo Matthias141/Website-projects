@@ -7,7 +7,11 @@ async function mockFenceChecks(page, { delay, firstCheckPending = false }) {
     window.requestAnimationFrame = callback => window.setTimeout(() => callback(performance.now()), delay);
     window.cancelAnimationFrame = window.clearTimeout.bind(window);
     const pending = new WeakSet();
-    WebGL2RenderingContext.prototype.clientWaitSync = function (fence) {
+    const context = WebGL2RenderingContext.prototype;
+    for (const draw of ['drawArrays', 'drawElements', 'drawArraysInstanced', 'drawElementsInstanced']) {
+      context[draw] = () => {};
+    }
+    context.clientWaitSync = function (fence) {
       if (firstCheckPending && !pending.has(fence)) {
         pending.add(fence);
         return this.TIMEOUT_EXPIRED;
@@ -39,19 +43,19 @@ test('the canvas follows repeated device pixel ratio changes', async ({ page, br
   test.skip(browserName !== 'chromium', 'Device metrics override requires Chromium CDP');
   await mockFenceChecks(page, { delay: 55 });
   const session = await page.context().newCDPSession(page);
-  const setDpr = deviceScaleFactor => session.send('Emulation.setDeviceMetricsOverride', {
-    width: 1440,
+  const setDpr = (deviceScaleFactor, width) => session.send('Emulation.setDeviceMetricsOverride', {
+    width,
     height: 900,
     deviceScaleFactor,
     mobile: false,
   });
-  await setDpr(2);
+  await setDpr(2, 1440);
   await page.goto('/');
   const canvas = page.locator('canvas[data-scene-ready]');
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(2, 1);
-  await setDpr(1);
+  await setDpr(1, 1430);
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(1, 1);
-  await setDpr(1.5);
+  await setDpr(1.5, 1420);
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(1.5, 1);
 });
 
