@@ -34,6 +34,7 @@ body.dark {
   background-size: 48px 48px;
 }
 canvas { touch-action: none; display: block; }
+.scene-canvas canvas:not([data-scene-ready]) { visibility: hidden; }
 
 /* drei's <ScrollControls> creates its scroll-tracking div internally
    (a plain document.createElement('div') with no className/id we can

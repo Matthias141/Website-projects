@@ -86,7 +86,7 @@ export default function Sculpture({ isMobile = false, prefersReducedMotion = fal
   // the body's color now lives in its vertex-color gradient instead).
   // useMemo so the material (and its compiled shader) is created exactly
   // once; envMapIntensity works automatically off scene.environment (set
-  // in App.jsx via drei's <Environment>) — no need to assign
+  // in Scene.jsx via drei's <Environment>) — no need to assign
   // material.envMap by hand. Kept mirror-polished: the collar is the
   // deliberate rigid/artificial counterpoint to the soft breathing body.
   const chromeMaterial = useMemo(() => {

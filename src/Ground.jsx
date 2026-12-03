@@ -30,7 +30,7 @@ import { MeshReflectorMaterial } from '@react-three/drei';
 // to white if unset — NOT inherited from scene.background). Left at the
 // default it was invisible against the old near-white canvas background,
 // but reads as a hard white disk now that the desktop canvas background
-// is a visibly darker gray (see LIGHT_BG_DESKTOP in App.jsx) — matching
+// is a visibly darker gray (see LIGHT_BG_DESKTOP in Scene.jsx) — matching
 // it here to whatever the scene's actual background color is keeps the
 // ground blending into the floor instead of standing out as a shape.
 export default function Ground({ isMobile = false, color = '#f0f0f0' }) {

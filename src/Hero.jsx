@@ -22,7 +22,7 @@ function StaggeredWords({ text, revealed, delayStart, delayStep }) {
 }
 
 /**
- * Mounted via <Scroll html> inside <ScrollControls> (App.jsx) — a
+ * Mounted via <Scroll html> inside <ScrollControls> (Scene.jsx) — a
  * descendant of the R3F Canvas context, so useFrame/useScroll both work
  * here even though this renders plain DOM, not three.js objects.
  *
@@ -34,7 +34,7 @@ function StaggeredWords({ text, revealed, delayStart, delayStep }) {
  *    Sculpture.jsx uses for mutating object3D transforms in useFrame
  *    instead of setState).
  *
- * `heroFaded` (from App.jsx, true while the user is actively dragging to
+ * `heroFaded` (from Scene.jsx, true while the user is actively dragging to
  * orbit) is preserved from the pre-Stage-1 static hero and folded in as
  * a third multiplier, so that existing behavior isn't silently dropped.
  */
