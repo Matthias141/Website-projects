@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { MoonIcon, SunIcon, SoundOnIcon, SoundOffIcon, ChevronIcon } from './icons.jsx';
 
 const NAV_LINKS = [
@@ -92,9 +92,9 @@ const SKILL_GROUPS = [
 
 const FOCUSABLE_SELECTOR = 'a[href], button:not([disabled]), summary, [tabindex]:not([tabindex="-1"])';
 
-function ProjectLinks() {
+function ProjectLinks({ label }) {
   return (
-    <nav className="contact-links" aria-label="Case studies and services">
+    <nav className="contact-links" aria-label={label}>
       {PROJECT_LINKS.map(({ href, label }) => (
         <a key={href} href={href}><span aria-hidden="true">→</span> {label}</a>
       ))}
@@ -105,16 +105,9 @@ function ProjectLinks() {
 function Panel({ id, title, children, isOpen, onClose }) {
   const panelRef = useRef(null);
   const closeBtnRef = useRef(null);
-  const lastFocusedRef = useRef(null);
 
   useEffect(() => {
-    if (isOpen) {
-      lastFocusedRef.current = document.activeElement;
-      closeBtnRef.current?.focus();
-    } else if (lastFocusedRef.current) {
-      lastFocusedRef.current.focus?.();
-      lastFocusedRef.current = null;
-    }
+    if (isOpen) closeBtnRef.current?.focus();
   }, [isOpen]);
 
   useEffect(() => {
@@ -159,6 +152,9 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
   const [activePanel, setActivePanel] = useState(null);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [dragHintVisible, setDragHintVisible] = useState(false);
+  const menuRef = useRef(null);
+  const navigationRef = useRef(null);
+  const panelTriggerRef = useRef(null);
 
   useEffect(() => {
     const t = setTimeout(() => setDragHintVisible(true), 800);
@@ -171,29 +167,42 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
     return () => clearTimeout(t);
   }, [dragHintVisible]);
 
-  const openPanel = (id) => {
+  const openPanel = (id, trigger) => {
+    panelTriggerRef.current = trigger;
     setActivePanel(id);
     setMobileNavOpen(false);
     setDragHintVisible(false);
   };
-  const closePanels = () => setActivePanel(null);
+  const closePanels = useCallback(() => {
+    setActivePanel(null);
+    const trigger = panelTriggerRef.current;
+    const target = trigger?.getClientRects().length ? trigger : navigationRef.current;
+    target?.focus();
+    panelTriggerRef.current = null;
+  }, []);
 
   useEffect(() => {
     function onKeyDown(e) {
       if (e.key !== 'Escape') return;
       if (activePanel) closePanels();
-      else if (mobileNavOpen) setMobileNavOpen(false);
+      else if (mobileNavOpen) {
+        setMobileNavOpen(false);
+        menuRef.current?.focus();
+      }
     }
     document.addEventListener('keydown', onKeyDown);
     return () => document.removeEventListener('keydown', onKeyDown);
-  }, [activePanel, mobileNavOpen]);
+  }, [activePanel, closePanels, mobileNavOpen]);
 
-  const navLink = (id, label) => (
+  const navLink = (id, label, mobile = false) => (
     <a
       key={id}
       href="#"
       data-panel={id}
-      onClick={(e) => { e.preventDefault(); openPanel(id); }}
+      onClick={(e) => {
+        e.preventDefault();
+        openPanel(id, mobile ? menuRef.current : e.currentTarget);
+      }}
     >
       {label}
     </a>
@@ -206,7 +215,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
       <div id="drag-hint" className={dragHintVisible ? 'visible' : ''}>DRAG TO EXPLORE</div>
 
       <div id="ui">
-        <div className="topbar">
+        <div className="topbar" id="portfolio-navigation" ref={navigationRef} tabIndex={-1}>
           <div className="logo">Ifedayo's Projects</div>
           <div className="topbar-right">
             <nav className="nav-desktop" id="panel-nav">
@@ -234,6 +243,8 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
               className="menu-btn"
               aria-label="Menu"
               aria-expanded={mobileNavOpen}
+              aria-controls="mobile-panel-nav"
+              ref={menuRef}
               onClick={() => setMobileNavOpen((v) => !v)}
               data-testid="menu-toggle"
             >
@@ -242,9 +253,14 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
           </div>
         </div>
 
-        <div className={`mobile-nav${mobileNavOpen ? ' open' : ''}`}>
-          {NAV_LINKS.map((l) => navLink(l.id, l.label))}
-        </div>
+        <nav
+          className={`mobile-nav${mobileNavOpen ? ' open' : ''}`}
+          id="mobile-panel-nav"
+          inert={!mobileNavOpen}
+          aria-hidden={!mobileNavOpen}
+        >
+          {NAV_LINKS.map((l) => navLink(l.id, l.label, true))}
+        </nav>
 
         <Panel id="about" title="About" isOpen={activePanel === 'about'} onClose={closePanels}>
           <p>I'm Ifedayo Idowu — a DevOps engineer, web developer, and founder of DAYO, based in Aba, Abia State, Nigeria (relocating to Ibadan).</p>
@@ -253,7 +269,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
           <p>During NYSC service, I also designed and delivered digital literacy training to 600+ civil servants across 4 Abia State government ministries — curriculum materials that were adopted into the ongoing programme.</p>
           <p>On the creative side, I build things that live on-chain and on-screen — generative sculpture, procedural motion, and digital experiences with their own internal logic. The sculpture on this page is one of them.</p>
           <p>Also exploring: systems programming in C++ and Rust, AI image generation, and tools built for builders on the African continent.</p>
-          <ProjectLinks />
+          <ProjectLinks label="About: case studies and services" />
         </Panel>
 
         <Panel id="work" title="Selected Work" isOpen={activePanel === 'work'} onClose={closePanels}>
@@ -284,7 +300,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
 
         <Panel id="contact" title="Contact" isOpen={activePanel === 'contact'} onClose={closePanels}>
           <p>Open to collaborations, interesting problems, and conversations about systems, art, and technology.</p>
-          <ProjectLinks />
+          <ProjectLinks label="Contact: case studies and services" />
           <div className="contact-links">
             <a href="https://x.com/Raw_Chrome" target="_blank" rel="noopener"><span>→</span> X / Twitter</a>
             <a href="mailto:meridanconsult@gmail.com"><span>→</span> Email</a>

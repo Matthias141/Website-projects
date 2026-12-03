@@ -77,8 +77,7 @@ float snoise(vec3 v){
  *     competing with it).
  * All three layers multiply by uMotion (1 normal / 0 reduced-motion), so
  * prefersReducedMotion freezes the body at its exact neutral authored
- * pose. Non-breath materials get uMotion too (constant 1, never written)
- * so the ripple line is uniform — their behavior is unchanged.
+ * pose. Non-breath materials use the same uMotion gate for the ripple.
  */
 export function attachFresnelNoise(material, {
   fresnelColor = 0xffffff,

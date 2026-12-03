@@ -10,6 +10,7 @@ html, body, #root { width: 100%; height: 100%; }
   --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Consolas, monospace;
   --color-accent: #ff9f1c;
+  --focus-color: #111;
   --radius-sharp: 2px;
 }
 
@@ -26,6 +27,7 @@ body {
   background-size: 48px 48px;
 }
 body.dark {
+  --focus-color: #f0f0f0;
   background-image:
     linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
@@ -111,10 +113,13 @@ canvas ~ div::-webkit-scrollbar {
 body.dark .reading-link { background: #0e0e0e; color: #f0f0f0; }
 
 :focus-visible {
-  outline: 2px solid var(--color-accent);
+  outline: 2px solid var(--focus-color);
   outline-offset: 3px;
+  box-shadow: 0 0 0 2px var(--color-accent);
   border-radius: 0;
 }
+
+#scene-scroll:focus-visible { outline-offset: -4px; }
 
 /* ===== UI OVERLAY ===== */
 #ui {
@@ -494,10 +499,11 @@ body.dark .kinetic-hero p {
   transition: opacity .6s ease, visibility .6s ease;
 }
 #loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
-.loader-name { font-family: var(--font-mono); font-size: 13px; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; color: #111; }
+.loader-name, .loader-label { font-family: ui-monospace, monospace; }
+.loader-name { font-size: 13px; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; color: #111; }
 .loader-bar-wrap { width: 160px; height: 1px; background: #ddd; }
 .loader-bar { height: 1px; width: 0%; background: var(--color-accent); transition: width .15s ease-out; }
-.loader-label { font-size: 10px; letter-spacing: 2px; font-family: var(--font-mono); color: #999; }
+.loader-label { font-size: 10px; letter-spacing: 2px; color: #606060; }
 
 /* ===== DRAG HINT ===== */
 #drag-hint {
@@ -539,6 +545,7 @@ body.dark .contact-links a { color: #f0f0f0; border-bottom-color: #222; }
 body.dark .mobile-nav { background: rgba(14,14,14,0.97); }
 body.dark .mobile-nav a { color: #f0f0f0; }
 body.dark #loader { background: #0e0e0e; }
+body.dark .loader-label { color: #999; }
 body.dark .loader-name { color: #f0f0f0; }
 body.dark .loader-bar-wrap { background: #333; }
 body.dark .cv-btn { border-color: #f0f0f0; color: #f0f0f0; }

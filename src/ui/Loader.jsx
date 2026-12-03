@@ -1,8 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-// Real signals (fonts ready, first frame drawn) blended with a small minimum
-// display time so the loader reads as intentional rather than a flash/glitch.
-// Ported from the vanilla build's bootSequence().
+// Allow two frames and a minimum display time to avoid flashing the loader.
 export default function Loader({ onDone }) {
   const [progress, setProgress] = useState(0);
   const [hidden, setHidden] = useState(false);
@@ -16,10 +14,10 @@ export default function Loader({ onDone }) {
     async function bootSequence() {
       setProgress(15);
 
-      await (document.fonts ? document.fonts.ready.catch(() => {}) : Promise.resolve());
+      await new Promise((resolve) => requestAnimationFrame(resolve));
       setProgress(55);
 
-      await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      await new Promise((resolve) => requestAnimationFrame(resolve));
       setProgress(85);
 
       const elapsed = performance.now() - loadStart;
