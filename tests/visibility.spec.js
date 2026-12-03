@@ -11,9 +11,16 @@ test('the portfolio identifies Ifedayo and his services without JavaScript', asy
   await expect(profile).toContainText('DevOps engineer, web developer, and founder of DAYO');
   await expect(profile).toContainText('follow up with missed leads and inquiries');
   await expect(profile.getByRole('link', { name: 'Email', exact: true })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
-  await expect(profile.getByRole('link', { name: 'GitHub' })).toHaveAttribute('href', 'https://github.com/Matthias141');
+  await expect(profile.getByRole('link', { name: 'GitHub', exact: true })).toHaveAttribute('href', 'https://github.com/Matthias141');
   await expect(profile.getByRole('link', { name: 'LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/in/ifedayo-idowu-a18056149');
   await expect(profile.getByRole('link', { name: 'X', exact: true })).toHaveAttribute('href', 'https://x.com/Raw_Chrome');
+  await expect(profile.getByRole('heading', { name: 'What I can help with' })).toBeVisible();
+  await expect(profile.getByRole('heading', { name: 'The code, not just the description' })).toBeVisible();
+  await expect(profile.getByRole('heading', { name: 'Before we talk' })).toBeVisible();
+  const question = profile.getByText('Can I read your work without the 3D experience?', { exact: true });
+  await question.focus();
+  await page.keyboard.press('Enter');
+  await expect(profile.getByText('Yes. The services, project links, and answers on this page are plain HTML.', { exact: false })).toBeVisible();
 });
 
 for (const [label, path, heading] of [

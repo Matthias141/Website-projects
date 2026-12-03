@@ -1,5 +1,15 @@
 import { expect, test } from '@playwright/test';
 
+test('a direct profile fragment stays at the reading section after React mounts', async ({ page }) => {
+  await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
+  await page.goto('/#profile');
+  await expect(page.locator('#ui')).toBeAttached();
+  await expect.poll(() => page.locator('#profile').evaluate((profile) => {
+    const anchorInset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    return Math.abs(profile.getBoundingClientRect().top - anchorInset);
+  })).toBeLessThan(2);
+});
+
 test('keyboard focus skips closed panels and stays inside the open panel', async ({ page }, testInfo) => {
   // Bypass scene rendering and its splash screen for this DOM-only test.
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
@@ -26,6 +36,9 @@ test('keyboard focus skips closed panels and stays inside the open panel', async
     if (name === 'Contact') await expect(dialog.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
     const closeButton = dialog.getByRole('button', { name: 'Close panel' });
     await expect(closeButton).toBeFocused();
+    // Focusing a panel during its slide-in must not scroll the scene's
+    // clipping container and reveal neighboring closed panels on mobile.
+    await expect.poll(() => page.locator('#root').evaluate((root) => root.scrollLeft)).toBe(0);
     await expect(page.getByRole('dialog')).toHaveCount(1);
     await page.keyboard.press('Tab');
     await expect(dialog.getByRole('link', { name: 'Cloud CI/CD case study' })).toBeFocused();

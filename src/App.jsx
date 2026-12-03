@@ -68,11 +68,12 @@ export default function App() {
       <a href="#panel-nav" className="skip-link">Skip to navigation</a>
       <p className="sr-only">
         This page features an interactive 3D sculpture in the background. It
-        is decorative — all content is available through the navigation
-        links.
+        is decorative — services and case studies are available in the
+        reading section below.
       </p>
 
       <Loader />
+      <a className="reading-link" href="#profile">Services &amp; case studies ↓</a>
 
       <Canvas
         shadows={!isMobile}
