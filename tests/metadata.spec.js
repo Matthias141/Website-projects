@@ -5,7 +5,7 @@ import { expect, test } from '@playwright/test';
 test('every sitemap page serves matching update dates and a fetchable share image', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text();
   const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)];
-  expect(entries).toHaveLength(11);
+  expect(entries).toHaveLength(13);
 
   for (const [, url, date] of entries) {
     expect(Number.isNaN(Date.parse(date))).toBe(false);
