@@ -1,5 +1,6 @@
 node_modules/
 dist/
+.wrangler/
 
 # Playwright — report/test-results are regenerated per run; the
 # per-run *-actual/*-diff images are diagnostic-only, not the baselines
