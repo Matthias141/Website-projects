@@ -7,20 +7,20 @@ const useCases = [
     /ChatGPT or Gemini.*standalone listing page/,
     /showing request.*assigned agent.*reply and follow up/,
     /showings your team confirms.*closes on a property/,
-  ]],
+  ], 'What happens to a showing request?', 'Follow Up Boss'],
   ['home-services', 'Follow up on missed calls and estimates', 'abiaeats', [
     /local search and AI assistants.*service landing page.*same team/,
     /missed calls.*office or dispatcher.*open estimate/,
     /office confirms it.*team verifies the outcome/,
-  ]],
+  ], 'What happens to a missed call or open estimate?', 'Jobber, Housecall Pro, or ServiceTitan'],
   ['auto-repair', 'Follow up on missed calls at your repair shop', 'devops-cicd', [
     /local search and AI assistants.*service landing page.*same advisor/,
     /missed call.*declined work.*repair order/,
     /shop confirms a completed repair order.*amount is verified/,
-  ]],
+  ], 'What happens to a missed call or declined repair?', 'Tekmetric or Shopmonkey'],
 ];
 
-for (const [slug, heading, study, workflow] of useCases) {
+for (const [slug, heading, study, workflow, walkthroughHeading, software] of useCases) {
   test(`DAYO ${slug} is readable and cross-linked without JavaScript`, async ({ page, request }) => {
     const path = `/dayo/${slug}/`;
     const caseStudy = `/case-studies/${study}/`;
@@ -30,6 +30,17 @@ for (const [slug, heading, study, workflow] of useCases) {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading);
     await expect(page.getByRole('heading', { name: 'How DAYO works' })).toBeVisible();
     await expect(page.locator('#how-it-works > .steps > li')).toHaveText(workflow);
+    const walkthrough = page.locator('#inquiry-workflow');
+    await expect(walkthrough.getByRole('heading', { level: 2 })).toHaveText(walkthroughHeading);
+    await expect(walkthrough.getByRole('listitem').locator('p')).toHaveText([
+      /record|log/i,
+      /notif(y|ication).*check what/i,
+      /permission.*(?:no reply|no one has replied|hasn’t replied)/i,
+      /stop routine.*(?:opts? out|opt-out)/i,
+      /show.*confirmed/i,
+    ]);
+    await expect(walkthrough.getByRole('heading', { name: 'What goes into the weekly report?' })).toBeVisible();
+    await expect(walkthrough.getByRole('listitem').nth(1)).toContainText(software);
     await expect(page.getByRole('link', { name: 'Book a call' })).toHaveAttribute('href', /^mailto:/);
     const description = await page.locator('meta[name="description"]').getAttribute('content');
     expect(description).toBeTruthy();

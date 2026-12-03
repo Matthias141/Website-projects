@@ -58,7 +58,8 @@
           "mainEntity": [
             { "@type": "Question", "name": "Is DAYO an emergency dispatch service?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your team sets how urgent requests are flagged and who handles them. DAYO does not diagnose problems, give emergency advice, or dispatch a technician." } },
             { "@type": "Question", "name": "Can I keep my phone and job software?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We review which missed-call or estimate records can be connected before agreeing on the workflow. You can also add a service page without replacing your existing site." } },
-            { "@type": "Question", "name": "When does an estimate reminder stop?", "acceptedAnswer": { "@type": "Answer", "text": "Stop routine reminders when the customer replies or opts out, your team takes over, or the estimate is closed. If permission to contact the customer is unclear, hold the message for review." } }
+            { "@type": "Question", "name": "When does an estimate reminder stop?", "acceptedAnswer": { "@type": "Answer", "text": "Stop routine reminders when the customer replies or opts out, your team takes over, or the estimate is closed. If permission to contact the customer is unclear, hold the message for review." } },
+            { "@type": "Question", "name": "Does a missed call automatically authorize a text?", "acceptedAnswer": { "@type": "Answer", "text": "No. If permission is unclear or the channel does not allow a reply, the office gets a callback task instead of an automatic text." } }
           ]
         }
       ]
@@ -90,6 +91,32 @@
           </ol>
           <p>See the <a href="/dayo/">DAYO lead recovery overview</a> for how we agree on contact rules and test the handoff before going live.</p>
         </section>
+        <section class="card" id="inquiry-workflow">
+          <h2>What happens to a missed call or open estimate?</h2>
+          <p>The office owns the callback or quote follow-up. DAYO keeps the two queues distinct so a service request doesn’t wait behind a roofing estimate.</p>
+          <ol class="steps">
+            <li>
+              <h3>What starts a callback or estimate follow-up?</h3>
+              <p>Create a callback entry when a service call goes unanswered. Record the source, caller’s number, service address or area if known, and the reason for the call from a voicemail or form if available. When an estimate is sent, track the estimate number, job type, customer contact, and date sent so an unanswered estimate can be flagged.</p>
+            </li>
+            <li>
+              <h3>Who gets the next step?</h3>
+              <p>Notify the dispatcher or office by the agreed inbox alert or task for a missed call. Give the estimate follow-up to the person who sent or owns the quote. Check what can be connected to your phone system and field-service software, such as Jobber, Housecall Pro, or ServiceTitan.</p>
+            </li>
+            <li>
+              <h3>What does the customer hear first?</h3>
+              <p>For a missed call, send an approved acknowledgment only when permission and the channel allow it. If there’s no reply or permission is unclear, leave a callback task for the office. For an estimate, the quote itself is the first contact. If it’s still open and unanswered at the agreed checkpoint, send a permitted reminder with the quote reference. If there’s still no reply after the next agreed interval, send the agreed second reminder or flag the owner to review.</p>
+            </li>
+            <li>
+              <h3>When does a person take over?</h3>
+              <p>Stop routine messages on a reply, booking, closure, or opt-out. Give the dispatcher or estimate owner the customer’s message, address or service area, job details, quote reference if applicable, and contact history. Your team handles urgency, confirms appointments, and answers scope or quote questions.</p>
+            </li>
+            <li>
+              <h3>What goes into the weekly report?</h3>
+              <p>Show missed calls and open estimates separately, with owners and items still waiting for a reply. Report which inquiries led to office-confirmed appointments and which became completed jobs. Record revenue only when your team verifies the amount.</p>
+            </li>
+          </ol>
+        </section>
         <section class="card">
           <h2>Example: an open roofing estimate</h2>
           <p>A roofer sends an estimate after inspecting a leak. If there’s no reply by the follow-up date the team set, the estimate owner can check whether the homeowner has questions or wants to schedule. Keep the estimate open until the office records the outcome. A scheduled visit and a completed job are two different outcomes.</p>
@@ -101,6 +128,7 @@
             <details><summary>Is DAYO an emergency dispatch service?</summary><p>No. Your team sets how urgent requests are flagged and who handles them. DAYO does not diagnose problems, give emergency advice, or dispatch a technician.</p></details>
             <details><summary>Can I keep my phone and job software?</summary><p>Yes. We review which missed-call or estimate records can be connected before agreeing on the workflow. You can also add a service page without replacing your existing site.</p></details>
             <details><summary>When does an estimate reminder stop?</summary><p>Stop routine reminders when the customer replies or opts out, your team takes over, or the estimate is closed. If permission to contact the customer is unclear, hold the message for review.</p></details>
+            <details><summary>Does a missed call automatically authorize a text?</summary><p>No. If permission is unclear or the channel does not allow a reply, the office gets a callback task instead of an automatic text.</p></details>
           </div>
         </section>
       </div>

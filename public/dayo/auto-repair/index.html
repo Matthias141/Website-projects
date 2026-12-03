@@ -58,7 +58,8 @@
           "mainEntity": [
             { "@type": "Question", "name": "Does DAYO replace my shop management software?", "acceptedAnswer": { "@type": "Answer", "text": "No. Keep your repair orders and scheduling in your shop system. We check how to connect service-page requests, callbacks, and declined-work follow-up to the records your shop already keeps." } },
             { "@type": "Question", "name": "Does DAYO diagnose vehicles or quote repairs?", "acceptedAnswer": { "@type": "Answer", "text": "No. It can flag an inquiry or prepare an approved reminder. Your service advisor and technicians handle diagnosis, estimates, authorization, and scheduling." } },
-            { "@type": "Question", "name": "How are callbacks and declined-work follow-ups tracked?", "acceptedAnswer": { "@type": "Answer", "text": "The service advisor owns the next step for both. A callback may lead to an appointment; a declined-work follow-up goes back to the existing repair order. Contact customers only on permitted channels and stop routine messages after an opt-out." } }
+            { "@type": "Question", "name": "How are callbacks and declined-work follow-ups tracked?", "acceptedAnswer": { "@type": "Answer", "text": "The service advisor owns the next step for both. A callback may lead to an appointment; a declined-work follow-up goes back to the existing repair order. Contact customers only on permitted channels and stop routine messages after an opt-out." } },
+            { "@type": "Question", "name": "Does a reply authorize the repair?", "acceptedAnswer": { "@type": "Answer", "text": "No. A reply goes to the service advisor with the repair order and conversation. The advisor confirms what the customer approves and records authorization in the shop system before work proceeds." } }
           ]
         }
       ]
@@ -90,6 +91,32 @@
           </ol>
           <p>See the <a href="/dayo/">DAYO lead recovery overview</a> for how we agree on contact rules and test the handoff before going live.</p>
         </section>
+        <section class="card" id="inquiry-workflow">
+          <h2>What happens to a missed call or declined repair?</h2>
+          <p>A missed booking call becomes a callback for the service advisor. A declined repair becomes a follow-up tied to the original repair order, not a new estimate.</p>
+          <ol class="steps">
+            <li>
+              <h3>What starts a callback or repair follow-up?</h3>
+              <p>Log a missed call with the source, caller’s number, vehicle if known, and reason from the voicemail or request if available. When a customer declines a recommended job, record the customer contact, vehicle, repair order number, specific job declined, and when it was declined. Don’t treat a draft recommendation as a customer decision.</p>
+            </li>
+            <li>
+              <h3>Who gets the next step?</h3>
+              <p>Assign the callback or declined-work task to the service advisor and notify them in the agreed inbox or task queue. Check what the shop can share from its phone and shop software, such as Tekmetric or Shopmonkey, before deciding how the record and task can be connected.</p>
+            </li>
+            <li>
+              <h3>When do you acknowledge or remind?</h3>
+              <p>Send an approved missed-call acknowledgment only if permission and the channel allow it. For declined work, have the advisor review the repair order before sending the first permitted reminder. If the customer hasn’t replied and the item is still open at the agreed interval, send the agreed callback reminder or second declined-work reminder, or flag it for the advisor. If permission is unclear, create a task instead of sending.</p>
+            </li>
+            <li>
+              <h3>When does the advisor take over?</h3>
+              <p>Stop routine messages when the customer replies, books, opts out, or the item is closed. Give the advisor the reply, callback reason, vehicle, repair order or declined job when available, and prior messages. The advisor handles diagnosis questions with the technician and confirms authorization and scheduling with the customer.</p>
+            </li>
+            <li>
+              <h3>What goes into the weekly report?</h3>
+              <p>Separate callbacks from declined-work follow-ups. Show who still needs to act, which customers replied, which appointments the advisor confirmed, and which repairs were completed. Keep booked appointments separate from completed repair orders and report only shop-verified revenue.</p>
+            </li>
+          </ol>
+        </section>
         <section class="card">
           <h2>Example: a repair the customer put off</h2>
           <p>A customer declines a recommended repair at pickup. If the shop has permission to follow up, the advisor can review the repair order on the shop’s chosen follow-up date and ask whether the customer wants to discuss it. The advisor confirms what the vehicle needs, records any appointment, and links it to the completed repair order if the work goes ahead.</p>
@@ -101,6 +128,7 @@
             <details><summary>Does DAYO replace my shop management software?</summary><p>No. Keep your repair orders and scheduling in your shop system. We check how to connect service-page requests, callbacks, and declined-work follow-up to the records your shop already keeps.</p></details>
             <details><summary>Does DAYO diagnose vehicles or quote repairs?</summary><p>No. It can flag an inquiry or prepare an approved reminder. Your service advisor and technicians handle diagnosis, estimates, authorization, and scheduling.</p></details>
             <details><summary>How are callbacks and declined-work follow-ups tracked?</summary><p>The service advisor owns the next step for both. A callback may lead to an appointment; a declined-work follow-up goes back to the existing repair order. Contact customers only on permitted channels and stop routine messages after an opt-out.</p></details>
+            <details><summary>Does a reply authorize the repair?</summary><p>No. A reply goes to the service advisor with the repair order and conversation. The advisor confirms what the customer approves and records authorization in the shop system before work proceeds.</p></details>
           </div>
         </section>
       </div>

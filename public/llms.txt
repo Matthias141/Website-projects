@@ -23,6 +23,6 @@
 
 ## DAYO use cases
 
-- [DAYO for realtors](https://ifedayo-idowu.pages.dev/dayo/realtors/): Check how buyers find an agent, capture showing requests on a standalone listing page, and track confirmed showings and closed sales.
-- [DAYO for home services](https://ifedayo-idowu.pages.dev/dayo/home-services/): Capture local service requests, follow up on missed calls and open estimates for plumbing, HVAC, and roofing, and track confirmed bookings and completed jobs.
-- [DAYO for auto repair](https://ifedayo-idowu.pages.dev/dayo/auto-repair/): Capture requests for the shop, assign missed calls and declined-work follow-up, and track confirmed appointments and completed repairs.
+- [DAYO for realtors](https://ifedayo-idowu.pages.dev/dayo/realtors/): Check how buyers find an agent, capture showing requests on a standalone listing page, and see the steps for agent notification, follow-up, handoff, and confirmed outcomes.
+- [DAYO for home services](https://ifedayo-idowu.pages.dev/dayo/home-services/): See how plumbing, HVAC, and roofing teams capture local requests, route missed calls to dispatch, follow up on open estimates, and report bookings and completed jobs.
+- [DAYO for auto repair](https://ifedayo-idowu.pages.dev/dayo/auto-repair/): See how repair shops capture appointment requests, hand callbacks and declined-work tasks to service advisors, and track confirmed appointments separately from completed repairs.

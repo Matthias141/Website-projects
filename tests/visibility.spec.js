@@ -73,6 +73,14 @@ test('DAYO explains discovery, follow-up, and confirmed outcomes', async ({ page
     /Answer and follow up.*owner and a next step/,
     /See what booked or closed.*only if your team can confirm it/,
   ]);
+  const walkthrough = page.locator('#inquiry-workflow');
+  await expect(walkthrough.getByRole('heading', { name: 'What happens to an inquiry?' })).toBeVisible();
+  await expect(walkthrough.getByRole('listitem')).toHaveText([
+    /Capture and assign.*source.*contact details.*Notify the owner/,
+    /Acknowledge and follow up.*permission.*no reply/,
+    /Stop and hand off.*reply, booking, closure, or opt-out.*contact history/,
+    /Report the confirmed outcome.*weekly report.*team can verify/,
+  ]);
   const visibility = page.locator('#faq details').filter({ hasText: 'Can DAYO get me named by ChatGPT or Gemini?' });
   await visibility.locator('summary').click();
   await expect(visibility.locator('p')).toContainText('not a promise of rankings or mentions');
