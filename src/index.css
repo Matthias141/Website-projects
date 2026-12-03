@@ -97,7 +97,7 @@ canvas ~ div::-webkit-scrollbar {
   position: absolute;
   bottom: 18px;
   left: 28px;
-  z-index: 11;
+  z-index: 8;
   display: inline-flex;
   align-items: center;
   min-height: 44px;
