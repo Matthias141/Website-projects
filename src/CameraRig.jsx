@@ -41,7 +41,7 @@ export default function CameraRig({ targetRef, prefersReducedMotion, autoRotate 
   // Effects.jsx mounts an EffectComposer. But Effects.jsx returns null on
   // mobile — no EffectComposer, nothing else with a priority — so once
   // Sculpture/CameraRig acquire priorities, mobile would go BLANK without
-  // this fallback: manualRender (App.jsx passes isMobile) makes this the
+  // this fallback: manualRender (Scene.jsx passes isMobile) makes this the
   // one manual render call mobile still needs, run last since this is the
   // higher of the two priorities.
   useFrame((state) => {
@@ -72,7 +72,7 @@ export default function CameraRig({ targetRef, prefersReducedMotion, autoRotate 
     <OrbitControls
       ref={controlsRef}
       // Explicit domElement, pinned to the raw canvas — see the Stage 0
-      // pointer-conflict note in App.jsx for why this matters once
+      // pointer-conflict note in Scene.jsx for why this matters once
       // <ScrollControls> is mounted anywhere in the tree.
       domElement={gl.domElement}
       enableDamping
