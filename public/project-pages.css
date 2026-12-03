@@ -53,6 +53,24 @@ h3 { font-size: 1rem; }
 .contact-options { display: flex; flex-wrap: wrap; gap: .5rem .75rem; margin-top: .85rem; align-items: center; }
 .contact-options a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
 .contact-options .action { margin-top: 0; }
+.workflow-demo .workflow-sample {
+  width: fit-content;
+  padding: .35rem .6rem;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font: .8125rem/1.5 var(--mono);
+}
+.workflow-demo .workflow-transcript { margin-bottom: 0; padding-inline-start: 1.75rem; }
+.workflow-transcript > li { padding: .7rem 0 .7rem .25rem; border-top: 1px solid var(--line); }
+.workflow-transcript > li::marker { font: 600 .875rem var(--mono); }
+.workflow-demo .workflow-transcript p { margin-top: .35rem; }
+.workflow-transcript .workflow-message {
+  margin: .35rem 0 0;
+  padding: .65rem .8rem;
+  border-inline-start: 3px solid var(--accent);
+  background: #fff;
+}
+.workflow-demo .workflow-message p { margin: 0; }
 .faq details { border-top: 1px solid var(--line); }
 .faq summary { display: list-item; cursor: pointer; padding: .75rem 0; font-weight: 700; }
 .faq details p { margin: 0 0 .8rem; }
