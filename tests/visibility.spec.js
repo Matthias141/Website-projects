@@ -63,3 +63,18 @@ test('DAYO shows illustrative math and has matching, keyboard-accessible FAQ ans
   await page.keyboard.press('Enter');
   await expect(answer).toBeVisible();
 });
+
+test('DAYO shows a fictional buyer journey and a way to book a call without JavaScript', async ({ page }) => {
+  await page.goto('/dayo/');
+  const demo = page.getByRole('region', { name: 'DAYO workflow demo' });
+  await expect(demo.getByText('Sample scenario — fictional names, not a client result')).toBeVisible();
+  await expect(demo.getByRole('heading', { level: 3 })).toHaveText([
+    'Found', 'Asks', 'Routed', 'Followed up', 'Handed off', 'Tracked',
+  ]);
+  await expect(demo.getByRole('listitem')).toHaveCount(6);
+  await expect(demo.getByText(/If Mira texts STOP/)).toBeVisible();
+  await expect(demo.getByText('Showing booked', { exact: true })).toBeVisible();
+  await expect(demo.getByText('Commission received', { exact: true })).toBeVisible();
+  const contactLink = page.getByRole('navigation', { name: 'Contact Ifedayo' }).getByRole('link', { name: 'Book a call' });
+  await expect(demo.getByRole('link', { name: 'Book a call' })).toHaveAttribute('href', await contactLink.getAttribute('href'));
+});
