@@ -3,6 +3,8 @@ import { useStore } from '@react-three/fiber';
 
 export const STARTUP_DPR = 0.75;
 const MIN_DPR = 0.5;
+const FAST_FRAME_MS = 28;
+const SLOW_FRAME_MS = 48;
 
 export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
   const store = useStore();
@@ -22,7 +24,10 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
     let raf;
     let fence;
     let frameSubmitted = false;
-    let missedFenceCheck = false;
+    let submittedAt;
+    let cpuMs;
+    let checkedFence;
+    let fenceOverBudget;
     let previousFrame;
     let lastFrameWasWarmup = !canvas.hasAttribute('data-scene-ready');
     let fastFrames = 0;
@@ -33,15 +38,17 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
       if (context.isContextLost()) return;
 
       if (frameSubmitted) {
-        let gpuKeptUp;
+        let gpuFast = false;
         if (fence) {
           const status = context.clientWaitSync(fence, 0, 0);
+          const gpuMs = performance.now() - submittedAt;
           if (status === context.TIMEOUT_EXPIRED) {
-            missedFenceCheck = true;
+            checkedFence = true;
+            fenceOverBudget ||= gpuMs >= SLOW_FRAME_MS;
             return;
           }
           if (status === context.ALREADY_SIGNALED || status === context.CONDITION_SATISFIED) {
-            gpuKeptUp = !missedFenceCheck;
+            gpuFast = gpuMs <= FAST_FRAME_MS || !checkedFence;
           }
           context.deleteSync(fence);
           fence = undefined;
@@ -53,8 +60,8 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
           lastFrameWasWarmup = false;
         } else {
           const settings = quality.current;
-          fastFrames = gpuKeptUp === true ? fastFrames + 1 : 0;
-          slowFrames = gpuKeptUp === false ? slowFrames + 1 : 0;
+          fastFrames = cpuMs < FAST_FRAME_MS && gpuFast ? fastFrames + 1 : 0;
+          slowFrames = cpuMs > SLOW_FRAME_MS || fenceOverBudget ? slowFrames + 1 : 0;
           if (slowFrames >= 3) {
             settings.canPromote = false;
             settings.interval = 66;
@@ -74,9 +81,13 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
       if (previousFrame !== undefined && now - previousFrame < quality.current.interval) return;
       if (previousFrame !== undefined) elapsed.current += Math.min(100, now - previousFrame) / 1000;
       previousFrame = now;
+      const cpuStart = performance.now();
       advance(elapsed.current, false);
+      submittedAt = performance.now();
+      cpuMs = submittedAt - cpuStart;
       frameSubmitted = true;
-      missedFenceCheck = false;
+      checkedFence = false;
+      fenceOverBudget = false;
       // Keep at most one frame's work in flight, including before revealing the canvas.
       fence = context.fenceSync(context.SYNC_GPU_COMMANDS_COMPLETE, 0);
       if (fence) context.flush();

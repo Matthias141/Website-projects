@@ -2,23 +2,37 @@ import { expect, test } from '@playwright/test';
 
 const sceneModule = /\/(?:src\/Scene\.jsx|assets\/Scene-[^/]+\.js)(?:\?.*)?$/;
 
-async function mockFenceChecks(page, { delay, firstCheckPending = false }) {
-  await page.addInitScript(({ delay, firstCheckPending }) => {
+async function mockFenceChecks(page, { delay, gpuMs = 0, cpuMs = 0 }) {
+  await page.addInitScript(({ delay, gpuMs, cpuMs }) => {
     window.requestAnimationFrame = callback => window.setTimeout(() => callback(performance.now()), delay);
     window.cancelAnimationFrame = window.clearTimeout.bind(window);
-    const pending = new WeakSet();
+    const timestamps = new WeakMap();
+    let drawDelayed = false;
+    window.pendingFenceChecks = 0;
     const context = WebGL2RenderingContext.prototype;
+    const originalFenceSync = context.fenceSync;
+    context.fenceSync = function (...args) {
+      const fence = originalFenceSync.apply(this, args);
+      if (fence) timestamps.set(fence, performance.now());
+      drawDelayed = false;
+      return fence;
+    };
     for (const draw of ['drawArrays', 'drawElements', 'drawArraysInstanced', 'drawElementsInstanced']) {
-      context[draw] = () => {};
+      context[draw] = () => {
+        if (!cpuMs || drawDelayed) return;
+        drawDelayed = true;
+        const end = performance.now() + cpuMs;
+        while (performance.now() < end) { /* Simulate synchronous draw work. */ }
+      };
     }
     context.clientWaitSync = function (fence) {
-      if (firstCheckPending && !pending.has(fence)) {
-        pending.add(fence);
+      if (performance.now() - timestamps.get(fence) < gpuMs) {
+        window.pendingFenceChecks++;
         return this.TIMEOUT_EXPIRED;
       }
       return this.ALREADY_SIGNALED;
     };
-  }, { delay, firstCheckPending });
+  }, { delay, gpuMs, cpuMs });
 }
 
 function canvasDpr(canvas) {
@@ -33,7 +47,22 @@ test('delayed animation callbacks do not degrade a GPU whose fences are ready', 
 });
 
 test('repeated pending fences reduce canvas resolution', async ({ page }) => {
-  await mockFenceChecks(page, { delay: 16, firstCheckPending: true });
+  await mockFenceChecks(page, { delay: 16, gpuMs: 100 });
+  await page.goto('/');
+  const canvas = page.locator('canvas[data-scene-ready]');
+  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
+});
+
+test('a briefly pending fence does not prevent full canvas resolution', async ({ page }) => {
+  await mockFenceChecks(page, { delay: 6, gpuMs: 11 });
+  await page.goto('/');
+  const canvas = page.locator('canvas[data-scene-ready]');
+  await expect.poll(() => canvasDpr(canvas)).toBeGreaterThanOrEqual(0.99);
+  expect(await page.evaluate(() => window.pendingFenceChecks)).toBeGreaterThan(0);
+});
+
+test('synchronous draw work reduces resolution even with ready fences', async ({ page }) => {
+  await mockFenceChecks(page, { delay: 16, cpuMs: 55 });
   await page.goto('/');
   const canvas = page.locator('canvas[data-scene-ready]');
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
