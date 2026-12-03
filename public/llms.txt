@@ -16,6 +16,7 @@
 
 ## Portfolio and profiles
 
+- [About Ifedayo Idowu](https://ifedayo-idowu.pages.dev/about/): Professional profile, technical experience backed by case studies and source code, and verified profile links.
 - [Interactive 3D portfolio](https://ifedayo-idowu.pages.dev/)
 - [Cloud CI/CD case study](https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/): How the repository defines API builds, checks, deployments, and rollback.
 - [Interactive 3D portfolio case study](https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/): How a real-time 3D scene sits alongside readable HTML content.

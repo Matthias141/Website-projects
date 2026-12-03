@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 test('every sitemap page serves matching update dates and a fetchable share image', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text();
   const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)];
-  expect(entries).toHaveLength(13);
+  expect(entries).toHaveLength(14);
 
   for (const [, url, date] of entries) {
     expect(Number.isNaN(Date.parse(date))).toBe(false);
@@ -33,6 +33,62 @@ test('every sitemap page serves matching update dates and a fetchable share imag
   expect(png.subarray(1, 4).toString()).toBe('PNG');
   expect(png.readUInt32BE(16)).toBe(1200);
   expect(png.readUInt32BE(20)).toBe(630);
+});
+
+test.describe('About page', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('publishes a readable profile and consistent author attribution without JavaScript', async ({ page, request }) => {
+    await page.goto('/');
+    const homepageGraph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+    await page.getByRole('link', { name: /^About Ifedayo Idowu/ }).click();
+    await expect(page).toHaveURL(/\/about\/$/);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ifedayo Idowu');
+
+    const origin = 'https://ifedayo-idowu.pages.dev';
+    const profileUrl = `${origin}/about/`;
+    const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+    const person = graph.find((entry) => entry['@type'] === 'Person');
+    expect(person).toMatchObject({
+      '@id': `${origin}/#person`,
+      name: 'Ifedayo Idowu',
+      url: profileUrl,
+      sameAs: [
+        'https://github.com/Matthias141',
+        'https://www.linkedin.com/in/ifedayo-idowu-a18056149',
+        'https://x.com/Raw_Chrome',
+      ],
+    });
+    expect(homepageGraph.find((entry) => entry['@type'] === 'Person')).toMatchObject({
+      '@id': person['@id'],
+      url: profileUrl,
+      sameAs: person.sameAs,
+    });
+    const organization = homepageGraph.find((entry) => entry['@id'] === person.worksFor['@id']);
+    expect(person.worksFor).toMatchObject({ name: organization.name, url: organization.url });
+    expect(graph.find((entry) => entry['@type'] === 'WebPage').mainEntity).toEqual({ '@id': person['@id'] });
+    for (const url of person.sameAs) {
+      await expect(page.getByRole('navigation', { name: 'Ifedayo’s public profiles' }).locator(`a[href="${url}"]`)).toBeVisible();
+    }
+
+    for (const slug of ['devops-cicd', 'web-3d-portfolio', 'abiaeats']) {
+      await page.goto(`/case-studies/${slug}/`);
+      await expect(page.locator('a[rel="author"]')).toHaveText(person.name);
+      await expect(page.locator('a[rel="author"]')).toHaveAttribute('href', '/about/');
+      const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+      expect(graph.find((entry) => entry['@type'] === 'Article').author).toMatchObject({
+        '@id': person['@id'],
+        url: profileUrl,
+      });
+    }
+
+    await page.goto('/dayo/');
+    await expect(page.getByText('Founded by').getByRole('link', { name: person.name })).toHaveAttribute('href', '/about/');
+    expect(await (await request.get('/sitemap.xml')).text()).toContain(`<loc>${profileUrl}</loc>`);
+    for (const path of ['/llms.txt', '/llms-full.txt']) {
+      expect(await (await request.get(path)).text()).toContain(`](${profileUrl})`);
+    }
+  });
 });
 
 test('DAYO Revenue Recovery has a consistent public name and no unconfirmed profiles', async ({ request }) => {
@@ -97,7 +153,12 @@ for (const [slug, source] of questionPages) {
     const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
     const article = graph.find((entry) => entry['@type'] === 'Article');
     await expect(headline).toHaveText(article.headline);
-    expect(article.author).toMatchObject({ '@type': 'Person', name: 'Ifedayo Idowu' });
+    expect(article.author).toMatchObject({
+      '@type': 'Person',
+      '@id': 'https://ifedayo-idowu.pages.dev/#person',
+      name: 'Ifedayo Idowu',
+      url: 'https://ifedayo-idowu.pages.dev/about/',
+    });
     const faq = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
     expect(faq.length).toBeGreaterThanOrEqual(4);
     expect(faq.length).toBeLessThanOrEqual(6);

@@ -270,6 +270,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
           <p>On the creative side, I build things that live on-chain and on-screen — generative sculpture, procedural motion, and digital experiences with their own internal logic. The sculpture on this page is one of them.</p>
           <p>Also exploring: systems programming in C++ and Rust, AI image generation, and tools built for builders on the African continent.</p>
           <ProjectLinks label="About: case studies and services" />
+          <p><a href="/about/">Read my full profile →</a></p>
         </Panel>
 
         <Panel id="work" title="Selected Work" isOpen={activePanel === 'work'} onClose={closePanels}>
