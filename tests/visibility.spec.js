@@ -8,7 +8,7 @@ test('the portfolio identifies Ifedayo and his services without JavaScript', asy
   const profile = page.getByRole('main');
   await expect(profile.getByRole('heading', { level: 1, name: 'Ifedayo Idowu' })).toBeVisible();
   await expect(page.locator('body')).toHaveCSS('overflow-y', 'auto');
-  await expect(profile).toContainText('DevOps engineer, web developer, and founder of DAYO');
+  await expect(profile).toContainText('DevOps engineer, web developer, and founder of DAYO Revenue Recovery');
   await expect(profile).toContainText('follow up with missed leads and inquiries');
   await expect(profile.getByRole('link', { name: 'Email', exact: true })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
   await expect(profile.getByRole('link', { name: 'GitHub', exact: true })).toHaveAttribute('href', 'https://github.com/Matthias141');
@@ -29,7 +29,7 @@ for (const [label, path, heading] of [
   ['AbiaEats case study', '/case-studies/abiaeats/', 'Building a food ordering marketplace'],
   ['DevOps and CI/CD services', '/services/devops-cicd/', 'DevOps and CI/CD services'],
   ['Web design and development services', '/services/web-design/', 'Web design and development services'],
-  ['DAYO missed-lead follow-up', '/dayo/', 'Get found. Follow up. See what closes.'],
+  ['DAYO Revenue Recovery — missed-lead follow-up', '/dayo/', 'Get found. Follow up. See what closes.'],
 ]) {
   test(`${label} opens from the portfolio without JavaScript`, async ({ page }) => {
     await page.goto('/');
@@ -39,7 +39,7 @@ for (const [label, path, heading] of [
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://ifedayo-idowu.pages.dev${path}`);
     const contact = page.getByRole('navigation', { name: 'Contact Ifedayo' });
     const isDayo = path === '/dayo/';
-    const subject = isDayo ? '?subject=DAYO%20missed-lead%20follow-up' : '';
+    const subject = isDayo ? '?subject=DAYO%20Revenue%20Recovery%20missed-lead%20follow-up' : '';
     await expect(contact.getByRole('link', { name: isDayo ? 'Book a call' : 'Email', exact: true })).toHaveAttribute('href', `mailto:meridanconsult@gmail.com${subject}`);
     await expect(contact.getByRole('link', { name: 'LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/in/ifedayo-idowu-a18056149');
     await expect(contact.getByRole('link', { name: 'X', exact: true })).toHaveAttribute('href', 'https://x.com/Raw_Chrome');

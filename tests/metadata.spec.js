@@ -35,6 +35,43 @@ test('every sitemap page serves matching update dates and a fetchable share imag
   expect(png.readUInt32BE(20)).toBe(630);
 });
 
+test('DAYO Revenue Recovery has a consistent public name and no unconfirmed profiles', async ({ request }) => {
+  const name = 'DAYO Revenue Recovery';
+  const id = 'https://ifedayo-idowu.pages.dev/#dayo';
+  const services = [
+    ['/dayo/', name],
+    ['/dayo/realtors/', `${name} for realtors`],
+    ['/dayo/home-services/', `${name} for home services`],
+    ['/dayo/auto-repair/', `${name} for auto repair`],
+  ];
+  const comparison = '/questions/missed-lead-follow-up-options/';
+
+  for (const [path, serviceName] of [['/'], ...services, [comparison]]) {
+    const html = await (await request.get(path)).text();
+    expect(html).toMatch(/<title>[^<]*DAYO Revenue Recovery[^<]*<\/title>/);
+    for (const tag of ['name="description"', 'property="og:title"', 'property="og:description"', 'property="og:image:alt"', 'name="twitter:image:alt"']) {
+      expect(html).toMatch(new RegExp(`<meta ${tag} content="[^"]*${name}`));
+    }
+    const { '@graph': graph } = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    if (path === comparison) {
+      expect(graph.find((entry) => entry['@type'] === 'Article').headline).toContain(name);
+      continue;
+    }
+
+    const service = graph.find((entry) => entry['@type'] === 'Service');
+    const organization = path === '/' ? graph.find((entry) => entry['@id'] === id) : service.provider;
+    expect(organization).toMatchObject({ '@type': 'Organization', '@id': id, name });
+    expect(organization).not.toHaveProperty('sameAs');
+    expect(path === '/' ? organization.makesOffer.itemOffered.name : service.name).toBe(serviceName ?? name);
+  }
+
+  for (const path of ['/llms.txt', '/llms-full.txt']) {
+    const llms = await (await request.get(path)).text();
+    expect(llms).toContain(`founder of ${name}.`);
+    expect(llms).toMatch(/\[DAYO Revenue Recovery[^\]]*\]\(https:\/\/ifedayo-idowu\.pages\.dev\/dayo\/\)/);
+  }
+});
+
 const questionPages = [
   ['small-business-website-cost', '/case-studies/web-3d-portfolio/'],
   ['hiring-a-devops-freelancer', '/case-studies/devops-cicd/'],

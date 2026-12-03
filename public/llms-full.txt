@@ -4,11 +4,11 @@
 
 Source: [Ifedayo Idowu’s portfolio](https://ifedayo-idowu.pages.dev/)
 
-Ifedayo Idowu is a DevOps engineer, web developer, and founder of DAYO. He builds CI/CD pipelines on AWS using Terraform and GitHub Actions and designs websites and interactive experiences for small businesses. He is based in Aba, Abia State, Nigeria, and is relocating to Ibadan. His creative work includes generative sculpture and procedural motion; he also explores systems programming in C++ and Rust.
+Ifedayo Idowu is a DevOps engineer, web developer, and founder of DAYO Revenue Recovery. He builds CI/CD pipelines on AWS using Terraform and GitHub Actions and designs websites and interactive experiences for small businesses. He is based in Aba, Abia State, Nigeria, and is relocating to Ibadan. His creative work includes generative sculpture and procedural motion; he also explores systems programming in C++ and Rust.
 
 - DevOps and cloud engineering: For developers and small engineering teams that need repeatable checks and deployments. Ifedayo defines infrastructure in Terraform and creates CI/CD workflows with GitHub Actions. His cloud pipeline case study shows the checks, deployment paths, and rollback logic defined in the repository.
 - Web design and development: Websites and interactive experiences for small businesses and independent professionals, designed to work on phones and laptops. This portfolio pairs a real-time 3D scene with an HTML reading path. AbiaEats explores customer ordering and restaurant operations.
-- DAYO lead recovery: One offer for realtors and small businesses that already receive inquiries. Start with one inquiry source, give each inquiry an owner and next step, and track what follows. This is not advertising or prospecting.
+- DAYO Revenue Recovery: One offer for realtors and small businesses that already receive inquiries. Start with one inquiry source, give each inquiry an owner and next step, and track what follows. This is not advertising or prospecting.
 
 The service information and project links are available without the 3D scene. The case studies explain what was built, what is unverified, and what Ifedayo would do next. They are examples of implementation, not claims of client results.
 
@@ -26,11 +26,11 @@ Source: [Web design and development services](https://ifedayo-idowu.pages.dev/se
 
 Start with what visitors need to find or do and agree on the pages, content, and navigation. Build responsive layouts with key information and links in HTML. A site does not need 3D or animation; scope interactive features such as an ordering flow only where they fit. Review the agreed pages and interactions on desktop and mobile before publishing. Projects can start with a new site or a review of what to keep from an existing one.
 
-## DAYO lead recovery
+## DAYO Revenue Recovery
 
-Source: [DAYO missed-lead follow-up](https://ifedayo-idowu.pages.dev/dayo/)
+Source: [DAYO Revenue Recovery — missed-lead follow-up](https://ifedayo-idowu.pages.dev/dayo/)
 
-DAYO helps realtors and small businesses follow up on missed calls, unanswered inquiries, and estimates that went quiet. A realtor might miss a listing inquiry or a seller’s voicemail while showing a property. An auto repair shop or home-service crew might miss a service call or forget to follow up on an open estimate. A missed lead is a real inquiry that still needs a next step; spam, duplicates, and requests already being handled stay out of the queue.
+DAYO Revenue Recovery helps realtors and small businesses follow up on missed calls, unanswered inquiries, and estimates that went quiet. A realtor might miss a listing inquiry or a seller’s voicemail while showing a property. An auto repair shop or home-service crew might miss a service call or forget to follow up on an open estimate. A missed lead is a real inquiry that still needs a next step; spam, duplicates, and requests already being handled stay out of the queue.
 
 ### Setup and handoff
 
@@ -48,7 +48,7 @@ In the site’s example, a public listing page gives a buyer and search tools a 
 
 A weekly report could show inquiries flagged, contacted, replied to, booked, or still waiting, grouped by source where available. Use the open list to decide who needs attention. Count closed work separately only when the team can confirm it. A reply or booking is not a sale, and follow-up does not guarantee bookings or revenue.
 
-[Book a call](mailto:meridanconsult@gmail.com?subject=DAYO%20missed-lead%20follow-up) to discuss one channel, where leads are missed, who will handle replies, and how to review next steps in a weekly summary.
+[Book a call](mailto:meridanconsult@gmail.com?subject=DAYO%20Revenue%20Recovery%20missed-lead%20follow-up) to discuss one channel, where leads are missed, who will handle replies, and how to review next steps in a weekly summary.
 
 ## Case study: Building a cloud CI/CD pipeline
 
