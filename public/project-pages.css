@@ -53,6 +53,114 @@ h3 { font-size: 1rem; }
 .contact-options { display: flex; flex-wrap: wrap; gap: .5rem .75rem; margin-top: .85rem; align-items: center; }
 .contact-options a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
 .contact-options .action { margin-top: 0; }
+.workflow-demo {
+  --workflow-surface: #fff;
+  --workflow-subtle: #f5f5f5;
+  --workflow-tint: #ffe8c7;
+  --workflow-shadow: 0 2px 3px -1px #0000001a, 0 1px 0 #191c2105, 0 0 0 1px #191c2114;
+}
+.workflow-demo .workflow-intro { max-width: 53ch; }
+.workflow-demo .workflow-label, .workflow-demo .workflow-sample {
+  color: var(--muted);
+  font: .8125rem/1.5 var(--mono);
+}
+.workflow-demo .workflow-label { margin-bottom: .4rem; }
+.workflow-demo .workflow-sample {
+  border-inline-start: 3px solid var(--accent);
+  padding-inline-start: .65rem;
+}
+.workflow-demo .workflow-transcript { margin: 1.4rem 0 0; padding: 0; list-style: none; }
+.workflow-demo .workflow-transcript > li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) minmax(0, 1.6fr);
+  position: relative;
+  align-items: start;
+  gap: .75rem;
+  padding-bottom: 1rem;
+}
+.workflow-demo .workflow-transcript > li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  inset: 1rem auto -1rem calc(1rem - .5px);
+  border-inline-start: 1px solid var(--line);
+}
+.workflow-demo .workflow-node {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  font: 600 .8125rem/1 var(--mono);
+}
+.workflow-demo .workflow-step { padding-top: .22rem; }
+.workflow-demo .workflow-transcript .workflow-step p { margin-top: .2rem; }
+.workflow-demo .workflow-panel {
+  position: relative;
+  padding: .8rem .95rem;
+  border-radius: .4rem;
+  background: var(--workflow-surface);
+  box-shadow: var(--workflow-shadow);
+  line-height: 1.5;
+}
+.workflow-demo .workflow-panel h4 {
+  margin: 0 0 .5rem;
+  padding-bottom: .45rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .875rem;
+}
+.workflow-demo .workflow-panel p + p { margin-top: .5rem; }
+.workflow-demo .workflow-quote { border-inline-start: 2px solid var(--accent); padding-inline-start: .6rem; }
+.workflow-demo .workflow-address { font-size: 1.125rem; font-weight: 700; }
+.workflow-demo .workflow-note { color: var(--muted); font-size: .875rem; }
+.workflow-demo .workflow-bubble {
+  padding: .55rem .7rem;
+  border-radius: .65rem .65rem .15rem .65rem;
+  background: var(--workflow-tint);
+}
+.workflow-demo .workflow-bubble-incoming {
+  width: fit-content;
+  border-radius: .65rem .65rem .65rem .15rem;
+  background: var(--workflow-subtle);
+}
+.workflow-demo .workflow-branch {
+  padding: .5rem .65rem;
+  border: 1px dashed var(--line);
+  border-radius: .4rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+.workflow-demo .workflow-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem .6rem; margin: 0; }
+.workflow-demo .workflow-fields dt { color: var(--muted); font-size: .875rem; }
+.workflow-demo .workflow-fields dd { margin: 0; font-weight: 700; }
+.workflow-demo .workflow-fields + .workflow-note { margin-top: .5rem; }
+.workflow-demo .workflow-outcome {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 .65rem;
+  padding: .35rem .55rem;
+  border-inline-start: 2px solid var(--accent);
+  background: var(--workflow-tint);
+}
+.workflow-demo .workflow-next {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .65rem 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.workflow-demo .workflow-next .action { margin-top: 0; }
+@media (max-width: 940px) {
+  .workflow-demo .workflow-transcript > li { grid-template-columns: 2rem minmax(0, 1fr); }
+  .workflow-demo .workflow-panel { grid-column: 1 / -1; }
+}
 .faq details { border-top: 1px solid var(--line); }
 .faq summary { display: list-item; cursor: pointer; padding: .75rem 0; font-weight: 700; }
 .faq details p { margin: 0 0 .8rem; }

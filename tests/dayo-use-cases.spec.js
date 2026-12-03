@@ -9,12 +9,12 @@ const useCases = [
     /showings your team confirms.*closes on a property/,
   ]],
   ['home-services', 'Follow up on missed calls and estimates', 'abiaeats', [
-    /local search and AI assistants.*service landing page/,
+    /local search and AI assistants.*service landing page.*same team/,
     /missed calls.*office or dispatcher.*open estimate/,
     /office confirms it.*team verifies the outcome/,
   ]],
   ['auto-repair', 'Follow up on missed calls at your repair shop', 'devops-cicd', [
-    /local search and AI assistants.*service landing page/,
+    /local search and AI assistants.*service landing page.*same advisor/,
     /missed call.*declined work.*repair order/,
     /shop confirms a completed repair order.*amount is verified/,
   ]],
