@@ -9,7 +9,7 @@ import Ground from './Ground.jsx';
 import CameraRig from './CameraRig.jsx';
 import Effects from './Effects.jsx';
 import Hero from './Hero.jsx';
-import SceneFrameLoop, { STARTUP_DPR } from './SceneFrameLoop.jsx';
+import SceneFrameLoop from './SceneFrameLoop.jsx';
 
 const LIGHT_BG = '#f0f0f0';
 // Desktop-only: the canvas <color>/fog background, not the UI chrome's
@@ -86,8 +86,7 @@ export default function Scene({ active, darkMode, setModulation }) {
 
   const bg = darkMode ? DARK_BG : (isMobile ? LIGHT_BG : LIGHT_BG_DESKTOP);
 
-  const maxDpr = Math.min(Math.max(useDevicePixelRatio(), 1), isMobile ? 1.75 : 2);
-  const [dpr, setDpr] = useState(STARTUP_DPR);
+  const dpr = Math.min(Math.max(useDevicePixelRatio(), 1), isMobile ? 1.75 : 2);
   const environmentContent = useMemo(() => <primitive object={roomEnvironment} />, [roomEnvironment]);
 
   useEffect(() => () => clearTimeout(heroFadeTimer.current), []);
@@ -95,7 +94,7 @@ export default function Scene({ active, darkMode, setModulation }) {
   return (
     <Canvas
       shadows={!isMobile}
-      dpr={Math.min(dpr, maxDpr)}
+      dpr={dpr}
       frameloop="never"
       className="scene-canvas"
       camera={{
@@ -234,7 +233,7 @@ export default function Scene({ active, darkMode, setModulation }) {
         manualRender={isMobile}
       />
       <Effects isMobile={isMobile} />
-      <SceneFrameLoop active={active} onDprChange={setDpr} maxDpr={maxDpr} />
+      <SceneFrameLoop active={active} />
     </Canvas>
   );
 }

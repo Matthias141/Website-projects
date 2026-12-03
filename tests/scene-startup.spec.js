@@ -34,12 +34,16 @@ async function mockFenceChecks(page, { delay, gpuMs = 0, cpuMs = 0 }) {
     const timestamps = new WeakMap();
     let drawDelayed = false;
     window.pendingFenceChecks = 0;
-    window.completedFenceChecks = 0;
+    window.sceneFrames = [];
     const context = WebGL2RenderingContext.prototype;
     const originalFenceSync = context.fenceSync;
     context.fenceSync = function (...args) {
       const fence = originalFenceSync.apply(this, args);
-      if (fence) timestamps.set(fence, performance.now());
+      if (fence) {
+        const time = performance.now();
+        timestamps.set(fence, time);
+        window.sceneFrames.push({ time, dpr: this.drawingBufferWidth / this.canvas.clientWidth });
+      }
       drawDelayed = false;
       return fence;
     };
@@ -55,7 +59,6 @@ async function mockFenceChecks(page, { delay, gpuMs = 0, cpuMs = 0 }) {
         window.pendingFenceChecks++;
         return this.TIMEOUT_EXPIRED;
       }
-      window.completedFenceChecks++;
       return this.ALREADY_SIGNALED;
     };
   }, { delay, gpuMs, cpuMs });
@@ -65,41 +68,29 @@ function canvasDpr(canvas) {
   return canvas.evaluate(element => element.width / element.clientWidth);
 }
 
-test('ready fences observed beyond the slow budget reduce canvas resolution', async ({ page }) => {
-  await mockFenceChecks(page, { delay: 55 });
-  await page.goto('/');
-  const canvas = page.locator('canvas[data-scene-ready]');
-  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
-});
+for (const [slowWork, work] of [
+  ['late fence checks', { delay: 55 }],
+  ['sustained GPU work', { delay: 16, gpuMs: 100 }],
+  ['synchronous draw work', { delay: 16, cpuMs: 55 }],
+]) {
+  test(`the first frame and frames after ${slowWork} use capped device DPR`, async ({ page, isMobile }) => {
+    await mockFenceChecks(page, work);
+    await page.goto('/');
+    const dpr = await page.evaluate(cap => Math.min(Math.max(window.devicePixelRatio, 1), cap), isMobile ? 1.75 : 2);
+    await expect.poll(() => page.evaluate(() => window.sceneFrames.length)).toBeGreaterThanOrEqual(8);
+    const frames = await page.evaluate(() => window.sceneFrames);
+    for (const frame of frames) expect(frame.dpr).toBeCloseTo(dpr);
+    expect(frames.at(-1).time - frames.at(-2).time).toBeGreaterThanOrEqual(66);
+  });
+}
 
-test('repeated pending fences reduce canvas resolution', async ({ page }) => {
-  await mockFenceChecks(page, { delay: 16, gpuMs: 100 });
-  await page.goto('/');
-  const canvas = page.locator('canvas[data-scene-ready]');
-  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
-});
-
-test('a briefly pending fence does not prevent full canvas resolution', async ({ page }) => {
+test('a briefly pending fence does not throttle subsequent frames', async ({ page }) => {
   await mockFenceChecks(page, { delay: 8, gpuMs: 10 });
   await page.goto('/');
-  const canvas = page.locator('canvas[data-scene-ready]');
-  await expect.poll(() => canvasDpr(canvas)).toBeGreaterThanOrEqual(0.99);
+  await expect.poll(() => page.evaluate(() => window.sceneFrames.length)).toBeGreaterThanOrEqual(8);
+  const frames = await page.evaluate(() => window.sceneFrames);
+  expect(frames.at(-1).time - frames.at(-2).time).toBeLessThan(66);
   expect(await page.evaluate(() => window.pendingFenceChecks)).toBeGreaterThan(0);
-});
-
-test('synchronous draw work reduces resolution even with ready fences', async ({ page }) => {
-  await mockFenceChecks(page, { delay: 16, cpuMs: 55 });
-  await page.goto('/');
-  const canvas = page.locator('canvas[data-scene-ready]');
-  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
-});
-
-test('CPU and GPU work that together exceed the fast budget do not promote resolution', async ({ page }) => {
-  await mockFenceChecks(page, { delay: 6, cpuMs: 17, gpuMs: 18 });
-  await page.goto('/');
-  const canvas = page.locator('canvas[data-scene-ready]');
-  await expect.poll(() => page.evaluate(() => window.completedFenceChecks)).toBeGreaterThanOrEqual(12);
-  expect(await canvasDpr(canvas)).toBeCloseTo(0.75, 1);
 });
 
 test('the canvas follows repeated device pixel ratio changes', async ({ page, browserName }) => {
@@ -112,11 +103,11 @@ test('the canvas follows repeated device pixel ratio changes', async ({ page, br
     deviceScaleFactor,
     mobile: false,
   });
-  await setDpr(2, 1440);
+  await setDpr(3, 1440);
   await page.goto('/');
   const canvas = page.locator('canvas[data-scene-ready]');
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(2, 1);
-  await setDpr(1, 1430);
+  await setDpr(0.8, 1430);
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(1, 1);
   await setDpr(1.5, 1420);
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(1.5, 1);

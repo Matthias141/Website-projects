@@ -1,21 +1,15 @@
 import { useEffect, useRef } from 'react';
 import { useStore } from '@react-three/fiber';
 
-export const STARTUP_DPR = 0.75;
-const MIN_DPR = 0.5;
-const FAST_FRAME_MS = 28;
 const SLOW_FRAME_MS = 48;
+const SLOW_FRAME_INTERVAL_MS = 66;
 
-export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
+export default function SceneFrameLoop({ active }) {
   const store = useStore();
-  const quality = useRef({ dpr: STARTUP_DPR, canPromote: true, interval: 0 });
+  const frameInterval = useRef(0);
   const elapsed = useRef(0);
 
   useEffect(() => {
-    if (quality.current.dpr > maxDpr) {
-      quality.current.dpr = maxDpr;
-      onDprChange(maxDpr);
-    }
     if (!active) return;
 
     const { gl, advance } = store.getState();
@@ -29,7 +23,6 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
     let fenceOverBudget;
     let previousFrame;
     let lastFrameWasWarmup = !canvas.hasAttribute('data-scene-ready');
-    let fastFrames = 0;
     let slowFrames = 0;
 
     function draw(now) {
@@ -37,7 +30,6 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
       if (context.isContextLost()) return;
 
       if (frameSubmitted) {
-        let isFast = false;
         if (fence) {
           const status = context.clientWaitSync(fence, 0, 0);
           const frameMs = cpuMs + (performance.now() - submittedAt);
@@ -46,7 +38,6 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
             return;
           }
           if (status === context.ALREADY_SIGNALED || status === context.CONDITION_SATISFIED) {
-            isFast = frameMs < FAST_FRAME_MS;
             fenceOverBudget ||= frameMs >= SLOW_FRAME_MS;
           }
           context.deleteSync(fence);
@@ -57,27 +48,15 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
         if (lastFrameWasWarmup) {
           canvas.setAttribute('data-scene-ready', '');
           lastFrameWasWarmup = false;
-        } else {
-          const settings = quality.current;
-          fastFrames = isFast ? fastFrames + 1 : 0;
+        } else if (!frameInterval.current) {
           slowFrames = cpuMs > SLOW_FRAME_MS || fenceOverBudget ? slowFrames + 1 : 0;
           if (slowFrames >= 3) {
-            settings.canPromote = false;
-            settings.interval = 66;
-            const dpr = settings.dpr > STARTUP_DPR ? STARTUP_DPR : MIN_DPR;
-            if (settings.dpr !== dpr) {
-              settings.dpr = dpr;
-              onDprChange(dpr);
-            }
-            slowFrames = 0;
-          } else if (fastFrames >= 8 && settings.canPromote && settings.dpr !== maxDpr) {
-            settings.dpr = maxDpr;
-            onDprChange(maxDpr);
+            frameInterval.current = SLOW_FRAME_INTERVAL_MS;
           }
         }
       }
 
-      if (previousFrame !== undefined && now - previousFrame < quality.current.interval) return;
+      if (previousFrame !== undefined && now - previousFrame < frameInterval.current) return;
       if (previousFrame !== undefined) elapsed.current += Math.min(100, now - previousFrame) / 1000;
       previousFrame = now;
       const cpuStart = performance.now();
@@ -97,7 +76,6 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
       fence = undefined;
       frameSubmitted = false;
       previousFrame = undefined;
-      fastFrames = 0;
       slowFrames = 0;
     }
 
@@ -112,7 +90,7 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
       document.removeEventListener('visibilitychange', syncVisibility);
       stop();
     };
-  }, [active, maxDpr, onDprChange, store]);
+  }, [active, store]);
 
   return null;
 }
