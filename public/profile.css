@@ -12,7 +12,6 @@ html body { margin: 0; overflow-y: auto; }
   /* Keep the scene's fixed overlays in the scene, not over the reading path. */
   transform: translateZ(0);
 }
-#root:empty { display: none; }
 .profile-skip {
   position: fixed;
   top: 1rem;

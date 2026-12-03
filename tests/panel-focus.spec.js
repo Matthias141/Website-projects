@@ -1,5 +1,12 @@
 import { expect, test } from '@playwright/test';
 
+test('a direct profile fragment stays at the reading section after React mounts', async ({ page }) => {
+  await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
+  await page.goto('/#profile');
+  await expect(page.locator('#ui')).toBeAttached();
+  await expect.poll(() => page.locator('#profile').evaluate((profile) => Math.abs(profile.getBoundingClientRect().top))).toBeLessThan(2);
+});
+
 test('keyboard focus skips closed panels and stays inside the open panel', async ({ page }, testInfo) => {
   // Bypass scene rendering and its splash screen for this DOM-only test.
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });

@@ -91,6 +91,9 @@
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/profile.css" />
+    <!-- Reserve scene height before React mounts so /#profile does not shift.
+         Without JavaScript, start directly at the independent HTML content. -->
+    <noscript><style>#root { display: none; }</style></noscript>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
