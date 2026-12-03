@@ -4,11 +4,37 @@ const sceneModule = /\/(?:src\/Scene\.jsx|assets\/Scene-[^/]+\.js)(?:\?.*)?$/;
 
 async function mockFenceChecks(page, { delay, gpuMs = 0, cpuMs = 0 }) {
   await page.addInitScript(({ delay, gpuMs, cpuMs }) => {
-    window.requestAnimationFrame = callback => window.setTimeout(() => callback(performance.now()), delay);
-    window.cancelAnimationFrame = window.clearTimeout.bind(window);
+    const now = performance.now.bind(performance);
+    let frameTime = now();
+    let ticking = false;
+    let frameScheduled = false;
+    let nextId = 0;
+    let queued = new Map();
+    performance.now = () => ticking ? frameTime : now();
+    window.requestAnimationFrame = callback => {
+      if (!frameScheduled) {
+        frameScheduled = true;
+        window.setTimeout(() => {
+          const callbacks = queued;
+          queued = new Map();
+          frameScheduled = false;
+          frameTime += delay;
+          ticking = true;
+          try {
+            for (const run of callbacks.values()) run(frameTime);
+          } finally {
+            ticking = false;
+          }
+        }, delay);
+      }
+      queued.set(++nextId, callback);
+      return nextId;
+    };
+    window.cancelAnimationFrame = id => queued.delete(id);
     const timestamps = new WeakMap();
     let drawDelayed = false;
     window.pendingFenceChecks = 0;
+    window.completedFenceChecks = 0;
     const context = WebGL2RenderingContext.prototype;
     const originalFenceSync = context.fenceSync;
     context.fenceSync = function (...args) {
@@ -21,8 +47,7 @@ async function mockFenceChecks(page, { delay, gpuMs = 0, cpuMs = 0 }) {
       context[draw] = () => {
         if (!cpuMs || drawDelayed) return;
         drawDelayed = true;
-        const end = performance.now() + cpuMs;
-        while (performance.now() < end) { /* Simulate synchronous draw work. */ }
+        frameTime += cpuMs;
       };
     }
     context.clientWaitSync = function (fence) {
@@ -30,6 +55,7 @@ async function mockFenceChecks(page, { delay, gpuMs = 0, cpuMs = 0 }) {
         window.pendingFenceChecks++;
         return this.TIMEOUT_EXPIRED;
       }
+      window.completedFenceChecks++;
       return this.ALREADY_SIGNALED;
     };
   }, { delay, gpuMs, cpuMs });
@@ -39,11 +65,11 @@ function canvasDpr(canvas) {
   return canvas.evaluate(element => element.width / element.clientWidth);
 }
 
-test('delayed animation callbacks do not degrade a GPU whose fences are ready', async ({ page }) => {
+test('ready fences observed beyond the slow budget reduce canvas resolution', async ({ page }) => {
   await mockFenceChecks(page, { delay: 55 });
   await page.goto('/');
   const canvas = page.locator('canvas[data-scene-ready]');
-  await expect.poll(() => canvasDpr(canvas)).toBeGreaterThanOrEqual(0.99);
+  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
 });
 
 test('repeated pending fences reduce canvas resolution', async ({ page }) => {
@@ -54,7 +80,7 @@ test('repeated pending fences reduce canvas resolution', async ({ page }) => {
 });
 
 test('a briefly pending fence does not prevent full canvas resolution', async ({ page }) => {
-  await mockFenceChecks(page, { delay: 6, gpuMs: 11 });
+  await mockFenceChecks(page, { delay: 8, gpuMs: 10 });
   await page.goto('/');
   const canvas = page.locator('canvas[data-scene-ready]');
   await expect.poll(() => canvasDpr(canvas)).toBeGreaterThanOrEqual(0.99);
@@ -68,9 +94,17 @@ test('synchronous draw work reduces resolution even with ready fences', async ({
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
 });
 
+test('CPU and GPU work that together exceed the fast budget do not promote resolution', async ({ page }) => {
+  await mockFenceChecks(page, { delay: 6, cpuMs: 17, gpuMs: 18 });
+  await page.goto('/');
+  const canvas = page.locator('canvas[data-scene-ready]');
+  await expect.poll(() => page.evaluate(() => window.completedFenceChecks)).toBeGreaterThanOrEqual(12);
+  expect(await canvasDpr(canvas)).toBeCloseTo(0.75, 1);
+});
+
 test('the canvas follows repeated device pixel ratio changes', async ({ page, browserName }) => {
   test.skip(browserName !== 'chromium', 'Device metrics override requires Chromium CDP');
-  await mockFenceChecks(page, { delay: 55 });
+  await mockFenceChecks(page, { delay: 6 });
   const session = await page.context().newCDPSession(page);
   const setDpr = (deviceScaleFactor, width) => session.send('Emulation.setDeviceMetricsOverride', {
     width,
