@@ -71,16 +71,19 @@
               <li><strong>Package the API.</strong> Deployment workflows build the container image, push it to a registry, and update the serverless function. The production workflow is manually triggered.</li>
               <li><strong>Describe the infrastructure in code.</strong> The infrastructure code defines a serverless function and a gateway that routes HTTP requests to it. A separate manually triggered workflow contains rollback logic; that is not proof of a tested production recovery.</li>
             </ol>
+            <p>Testing a workflow before it goes live also applies to customer follow-up. <a href="/dayo/auto-repair/">DAYO for auto repair shops</a> describes how to scope a callback queue before using it with customers.</p>
           </section>
           <section class="card">
             <h2>What I’d do next</h2>
             <p>Switch the deployment workflows to short-lived credentials, review which scan failures should stop a release, and validate deployment and rollback in a non-production environment. This case study describes repository code, not a currently running cloud service.</p>
+            <p>Related question: <a href="/questions/hiring-a-devops-freelancer/">What to ask before hiring a DevOps freelancer</a></p>
           </section>
         </div>
         <aside class="card" aria-labelledby="stack">
           <h2 id="stack">Stack</h2>
           <ul class="tags"><li>CI/CD workflows</li><li>Infrastructure as code</li><li>Containers</li><li>Serverless compute</li><li>HTTP API</li></ul>
           <a class="action" href="https://github.com/Matthias141/my-cicd-project">Explore the repository ↗</a>
+          <p><a href="/services/devops-cicd/">DevOps and CI/CD services →</a></p>
           <nav class="contact-options" aria-label="Contact Ifedayo">
             <a class="action" href="mailto:meridanconsult@gmail.com">Email</a>
             <a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149">LinkedIn</a>

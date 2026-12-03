@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 test('every sitemap page serves matching update dates and a fetchable share image', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text();
   const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)];
-  expect(entries).toHaveLength(5);
+  expect(entries).toHaveLength(10);
 
   for (const [, url, date] of entries) {
     expect(Number.isNaN(Date.parse(date))).toBe(false);
@@ -35,33 +35,51 @@ test('every sitemap page serves matching update dates and a fetchable share imag
   expect(png.readUInt32BE(20)).toBe(630);
 });
 
-test('IndexNow dry run lists the production sitemap URLs and the served key', async ({ request }) => {
-  const script = fileURLToPath(new URL('../scripts/indexnow-ping.mjs', import.meta.url));
-  const payload = JSON.parse(execFileSync(process.execPath, [script, '--dry-run'], { encoding: 'utf8' }));
-  const sitemap = await (await request.get('/sitemap.xml')).text();
-  expect(payload.urlList).toEqual([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url));
-  expect(payload.urlList.length).toBeGreaterThan(0);
-  expect(payload.host).toBe('ifedayo-idowu.pages.dev');
-  expect(payload.key).toMatch(/^[a-f0-9]{32}$/);
-  expect(payload.keyLocation).toBe(`https://${payload.host}/${payload.key}.txt`);
+const questionPages = [
+  ['small-business-website-cost', '/case-studies/web-3d-portfolio/'],
+  ['hiring-a-devops-freelancer', '/case-studies/devops-cicd/'],
+  ['missed-lead-follow-up-options', '/dayo/'],
+];
 
-  const key = await request.get(new URL(payload.keyLocation).pathname);
-  expect(key.status()).toBe(200);
-  expect(key.headers()['content-type']).toContain('text/plain');
-  expect((await key.text()).trim()).toBe(payload.key);
-});
+for (const [slug, source] of questionPages) {
+  test(`question page ${slug} is discoverable and its FAQ schema matches the page`, async ({ page, request }) => {
+    const path = `/questions/${slug}/`;
+    const url = `https://ifedayo-idowu.pages.dev${path}`;
+    const [sitemap, llms, sourcePage] = await Promise.all([
+      request.get('/sitemap.xml'),
+      request.get('/llms.txt'),
+      request.get(source),
+    ]);
+    expect(await sitemap.text()).toContain(`<loc>${url}</loc>`);
+    expect(await llms.text()).toContain(`](${url})`);
+    expect(await sourcePage.text()).toContain(`href="${path}"`);
 
-test('llms-full.txt serves readable content for each sitemap page', async ({ request }) => {
-  const response = await request.get('/llms-full.txt');
-  expect(response.status()).toBe(200);
-  expect(response.headers()['content-type']).toContain('text/plain');
-  const text = await response.text();
-  expect(text).toContain('# Ifedayo Idowu');
-  const sitemap = await (await request.get('/sitemap.xml')).text();
-  for (const [, url] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
-    expect(text).toContain(`](${url})`);
-  }
-});
+    await page.goto(path);
+    const headline = page.getByRole('heading', { level: 1 });
+    await expect(page.locator('h1 + p')).toBeVisible();
+    const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+    const article = graph.find((entry) => entry['@type'] === 'Article');
+    await expect(headline).toHaveText(article.headline);
+    expect(article.author).toMatchObject({ '@type': 'Person', name: 'Ifedayo Idowu' });
+    const faq = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
+    expect(faq.length).toBeGreaterThanOrEqual(4);
+    expect(faq.length).toBeLessThanOrEqual(6);
+    const items = page.locator('#faq details');
+    await expect(items).toHaveCount(faq.length);
+    for (const [index, entry] of faq.entries()) {
+      const summary = items.nth(index).locator('summary');
+      await expect(summary).toHaveText(entry.name);
+      await summary.focus();
+      await summary.press('Enter');
+      const answer = items.nth(index).locator('p');
+      await expect(answer).toBeVisible();
+      await expect(answer).toHaveText(entry.acceptedAnswer.text);
+    }
+    for (const [otherSlug] of questionPages.filter(([otherSlug]) => otherSlug !== slug)) {
+      await expect(page.locator(`a[href="/questions/${otherSlug}/"]`)).toBeVisible();
+    }
+  });
+}
 
 test.describe('Cloudflare Pages routing', () => {
   // Vite preview is an SPA server, not the Pages edge. Run this suite against

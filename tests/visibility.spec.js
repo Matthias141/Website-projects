@@ -27,7 +27,9 @@ for (const [label, path, heading] of [
   ['Cloud CI/CD case study', '/case-studies/devops-cicd/', 'Building a cloud CI/CD pipeline'],
   ['Interactive 3D portfolio case study', '/case-studies/web-3d-portfolio/', 'Designing an interactive 3D portfolio'],
   ['AbiaEats case study', '/case-studies/abiaeats/', 'Building a food ordering marketplace'],
-  ['DAYO missed-lead follow-up', '/dayo/', 'Follow up with the leads you missed'],
+  ['DevOps and CI/CD services', '/services/devops-cicd/', 'DevOps and CI/CD services'],
+  ['Web design and development services', '/services/web-design/', 'Web design and development services'],
+  ['DAYO missed-lead follow-up', '/dayo/', 'Get found. Follow up. See what closes.'],
 ]) {
   test(`${label} opens from the portfolio without JavaScript`, async ({ page }) => {
     await page.goto('/');
@@ -41,6 +43,36 @@ for (const [label, path, heading] of [
     await expect(contact.getByRole('link', { name: isDayo ? 'Book a call' : 'Email', exact: true })).toHaveAttribute('href', `mailto:meridanconsult@gmail.com${subject}`);
     await expect(contact.getByRole('link', { name: 'LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/in/ifedayo-idowu-a18056149');
     await expect(contact.getByRole('link', { name: 'X', exact: true })).toHaveAttribute('href', 'https://x.com/Raw_Chrome');
+  });
+}
+
+for (const [service, caseStudies] of [
+  ['/services/devops-cicd/', ['/case-studies/devops-cicd/']],
+  ['/services/web-design/', ['/case-studies/web-3d-portfolio/', '/case-studies/abiaeats/']],
+]) {
+  test(`${service} has matching FAQ content and reciprocal case study links`, async ({ page }) => {
+    await page.goto(service);
+    const { '@graph': graph } = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+    const questions = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
+    expect(questions).toHaveLength(5);
+    const faq = page.locator('#faq');
+    const summaries = faq.locator('summary');
+    const answers = faq.locator('details p');
+    expect(await summaries.allTextContents()).toEqual(questions.map((question) => question.name));
+    expect(await answers.allTextContents()).toEqual(questions.map((question) => question.acceptedAnswer.text));
+    await expect(answers.first()).toBeHidden();
+    await summaries.first().focus();
+    await page.keyboard.press('Enter');
+    await expect(answers.first()).toBeVisible();
+
+    for (const [index, caseStudy] of caseStudies.entries()) {
+      const related = page.getByRole('region', { name: 'Related case studies' });
+      await expect(related.getByRole('link').nth(index)).toHaveAttribute('href', caseStudy);
+      await related.getByRole('link').nth(index).click();
+      expect(new URL(page.url()).pathname).toBe(caseStudy);
+      await page.getByRole('complementary').locator(`a[href="${service}"]`).click();
+      expect(new URL(page.url()).pathname).toBe(service);
+    }
   });
 }
 
@@ -62,6 +94,28 @@ test('DAYO shows illustrative math and has matching, keyboard-accessible FAQ ans
   await optOut.focus();
   await page.keyboard.press('Enter');
   await expect(answer).toBeVisible();
+});
+
+test('DAYO explains discovery, follow-up, and confirmed outcomes', async ({ page }) => {
+  await page.goto('/dayo/');
+  await expect(page.locator('.intro .lead')).toContainText('one lead recovery service');
+  const steps = page.locator('#how-it-works > .steps > li');
+  await expect(steps).toContainText([
+    /Get found and capture inquiries.*local search and AI assistants.*same workflow/,
+    /Answer and follow up.*owner and a next step/,
+    /See what booked or closed.*only if your team can confirm it/,
+  ]);
+  const walkthrough = page.locator('#inquiry-workflow');
+  await expect(walkthrough.getByRole('heading', { name: 'What happens to an inquiry?' })).toBeVisible();
+  await expect(walkthrough.getByRole('listitem')).toHaveText([
+    /Capture and assign.*source.*contact details.*Notify the owner/,
+    /Acknowledge and follow up.*permission.*no reply/,
+    /Stop and hand off.*reply, booking, closure, or opt-out.*contact history/,
+    /Report the confirmed outcome.*weekly report.*team can verify/,
+  ]);
+  const visibility = page.locator('#faq details').filter({ hasText: 'Can DAYO get me named by ChatGPT or Gemini?' });
+  await visibility.locator('summary').click();
+  await expect(visibility.locator('p')).toContainText('not a promise of rankings or mentions');
 });
 
 test('DAYO shows a fictional buyer journey and a way to book a call without JavaScript', async ({ page }) => {
