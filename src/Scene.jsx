@@ -24,6 +24,25 @@ const LIGHT_BG = '#f0f0f0';
 const LIGHT_BG_DESKTOP = '#c7c7c3';
 const DARK_BG = '#0e0e0e';
 
+function useDevicePixelRatio() {
+  const [ratio, setRatio] = useState(() => window.devicePixelRatio);
+
+  useEffect(() => {
+    let media;
+    function watchResolution() {
+      media?.removeEventListener('change', watchResolution);
+      const current = window.devicePixelRatio;
+      media = window.matchMedia(`(resolution: ${current}dppx)`);
+      media.addEventListener('change', watchResolution);
+      setRatio(current);
+    }
+    watchResolution();
+    return () => media.removeEventListener('change', watchResolution);
+  }, []);
+
+  return ratio;
+}
+
 function SceneScrollRegion() {
   const { el } = useScroll();
 
@@ -67,7 +86,7 @@ export default function Scene({ active, darkMode, setModulation }) {
 
   const bg = darkMode ? DARK_BG : (isMobile ? LIGHT_BG : LIGHT_BG_DESKTOP);
 
-  const maxDpr = Math.min(Math.max(window.devicePixelRatio, 1), isMobile ? 1.75 : 2);
+  const maxDpr = Math.min(Math.max(useDevicePixelRatio(), 1), isMobile ? 1.75 : 2);
   const [dpr, setDpr] = useState(STARTUP_DPR);
   const environmentContent = useMemo(() => <primitive object={roomEnvironment} />, [roomEnvironment]);
 
@@ -76,7 +95,7 @@ export default function Scene({ active, darkMode, setModulation }) {
   return (
     <Canvas
       shadows={!isMobile}
-      dpr={dpr}
+      dpr={Math.min(dpr, maxDpr)}
       frameloop="never"
       className="scene-canvas"
       camera={{

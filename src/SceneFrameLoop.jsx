@@ -10,6 +10,10 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
   const elapsed = useRef(0);
 
   useEffect(() => {
+    if (quality.current.dpr > maxDpr) {
+      quality.current.dpr = maxDpr;
+      onDprChange(maxDpr);
+    }
     if (!active) return;
 
     const { gl, advance } = store.getState();

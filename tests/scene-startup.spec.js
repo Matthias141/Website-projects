@@ -35,6 +35,26 @@ test('repeated pending fences reduce canvas resolution', async ({ page }) => {
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
 });
 
+test('the canvas follows repeated device pixel ratio changes', async ({ page, browserName }) => {
+  test.skip(browserName !== 'chromium', 'Device metrics override requires Chromium CDP');
+  await mockFenceChecks(page, { delay: 55 });
+  const session = await page.context().newCDPSession(page);
+  const setDpr = deviceScaleFactor => session.send('Emulation.setDeviceMetricsOverride', {
+    width: 1440,
+    height: 900,
+    deviceScaleFactor,
+    mobile: false,
+  });
+  await setDpr(2);
+  await page.goto('/');
+  const canvas = page.locator('canvas[data-scene-ready]');
+  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(2, 1);
+  await setDpr(1);
+  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(1, 1);
+  await setDpr(1.5);
+  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(1.5, 1);
+});
+
 test('navigation works before the scene is loaded', async ({ page }) => {
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
   let requested;
