@@ -14,6 +14,8 @@
 - [Cloud CI/CD case study](https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/): How the repository defines API builds, checks, deployments, and rollback.
 - [Interactive 3D portfolio case study](https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/): How a real-time 3D scene sits alongside readable HTML content.
 - [AbiaEats case study](https://ifedayo-idowu.pages.dev/case-studies/abiaeats/): Customer checkout, manual payment confirmation, and restaurant order management in a food ordering marketplace.
+- [DevOps and CI/CD services](https://ifedayo-idowu.pages.dev/services/devops-cicd/): Remote help with GitHub Actions pipelines, container deployments, and AWS infrastructure defined in Terraform.
+- [Web design and development services](https://ifedayo-idowu.pages.dev/services/web-design/): Remote design and development for small-business websites and interactive web experiences.
 - [DAYO missed-lead follow-up](https://ifedayo-idowu.pages.dev/dayo/): How realtors and small businesses can route and track missed inquiries.
 - [AWS CI/CD project](https://github.com/Matthias141/my-cicd-project)
 - [Ifedayo Tech Academy](https://ifedayo-tech-academy.vercel.app/)
