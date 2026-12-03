@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ifedayo Idowu — DevOps, Web Development &amp; DAYO</title>
 
     <meta name="description" content="Ifedayo Idowu builds CI/CD pipelines and small-business websites, and runs DAYO, a revenue recovery service focused on missed-lead follow-up." />
@@ -15,8 +15,15 @@
     <meta property="og:url" content="https://ifedayo-idowu.pages.dev/" />
     <meta property="og:title" content="Ifedayo Idowu — DevOps, Web Development &amp; DAYO" />
     <meta property="og:description" content="Ifedayo Idowu builds CI/CD pipelines and small-business websites, and runs DAYO, a revenue recovery service focused on missed-lead follow-up." />
+    <meta property="og:image" content="https://ifedayo-idowu.pages.dev/share-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ifedayo Idowu — DevOps and cloud engineering, web design and development, and DAYO missed-lead follow-up." />
 
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://ifedayo-idowu.pages.dev/share-image.png" />
+    <meta name="twitter:image:alt" content="Ifedayo Idowu — DevOps and cloud engineering, web design and development, and DAYO missed-lead follow-up." />
     <meta name="twitter:site" content="@Raw_Chrome" />
     <meta name="twitter:title" content="Ifedayo Idowu — DevOps, Web Development &amp; DAYO" />
     <meta name="twitter:description" content="Ifedayo Idowu builds CI/CD pipelines and small-business websites, and runs DAYO, a revenue recovery service focused on missed-lead follow-up." />
@@ -25,6 +32,15 @@
       {
         "@context": "https://schema.org",
         "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://ifedayo-idowu.pages.dev/#webpage",
+            "url": "https://ifedayo-idowu.pages.dev/",
+            "name": "Ifedayo Idowu — DevOps, Web Development & DAYO",
+            "dateModified": "2026-12-03",
+            "about": { "@id": "https://ifedayo-idowu.pages.dev/#person" },
+            "primaryImageOfPage": { "@type": "ImageObject", "url": "https://ifedayo-idowu.pages.dev/share-image.png", "width": 1200, "height": 630 }
+          },
           {
             "@type": "Person",
             "@id": "https://ifedayo-idowu.pages.dev/#person",
@@ -74,44 +90,79 @@
     </script>
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/profile.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-    <noscript>
-      <style>
-        html body { overflow: auto; font-family: "Space Grotesk", sans-serif; }
-        #root { display: none; }
-        .static-profile { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem; line-height: 1.5; }
-        .static-profile > * + * { margin-top: 1rem; }
-        .static-profile ul { padding-inline-start: 1.5rem; }
-      </style>
-    </noscript>
   </head>
   <body>
+    <a class="profile-skip" href="#profile">Skip 3D: services and work</a>
     <div id="root"></div>
-    <noscript>
-      <main class="static-profile">
+    <main id="profile" class="static-profile" tabindex="-1">
+      <header class="profile-intro">
+        <p class="profile-label">Ifedayo Idowu / Engineering &amp; web</p>
         <h1>Ifedayo Idowu</h1>
-        <p>I'm a DevOps engineer, web developer, and founder of DAYO.</p>
-        <p>I build CI/CD pipelines on AWS with Terraform and GitHub Actions, and design and develop websites and interactive web experiences. DAYO helps realtors and small businesses follow up with missed leads and inquiries.</p>
-        <nav aria-label="Case studies and services">
-          <ul>
-            <li><a href="/case-studies/devops-cicd/">Cloud CI/CD case study</a></li>
-            <li><a href="/case-studies/web-3d-portfolio/">Interactive 3D portfolio case study</a></li>
-            <li><a href="/case-studies/abiaeats/">AbiaEats case study</a></li>
-            <li><a href="/dayo/">DAYO missed-lead follow-up</a></li>
-          </ul>
+        <p class="profile-lead">I'm a DevOps engineer, web developer, and founder of DAYO. I build CI/CD pipelines on AWS with Terraform and GitHub Actions, and websites for small businesses.</p>
+        <p>Choose the work you need below. You can read every service and case study without the 3D scene.</p>
+        <p class="profile-updated">Updated <time datetime="2026-12-03">3 December 2026</time></p>
+      </header>
+
+      <section class="profile-section" aria-labelledby="services-title">
+        <div class="profile-section-heading"><p class="profile-label">01 / Services</p><h2 id="services-title">What I can help with</h2></div>
+        <div class="profile-services">
+          <article>
+            <h3>DevOps &amp; cloud engineering</h3>
+            <p><strong>For developers and small engineering teams</strong> that need a repeatable way to check code and deploy changes.</p>
+            <p>I work with AWS, Terraform, and GitHub Actions to define infrastructure and build CI/CD workflows. The cloud pipeline case study explains the repository’s checks, deployment steps, and rollback approach.</p>
+            <a href="/case-studies/devops-cicd/">Read the CI/CD approach →</a>
+          </article>
+          <article>
+            <h3>Web design &amp; development</h3>
+            <p><strong>For small businesses and independent professionals</strong> that need a clear website people can use on a phone or laptop.</p>
+            <p>I design and build websites and interactive web experiences. This portfolio pairs a real-time 3D scene with a plain-HTML reading path; AbiaEats explores a food ordering marketplace.</p>
+            <a href="/case-studies/web-3d-portfolio/">See how this site is built →</a>
+          </article>
+          <article>
+            <h3>DAYO missed-lead follow-up</h3>
+            <p><strong>For realtors and small businesses</strong> that already receive inquiries but sometimes miss a reply or the next follow-up.</p>
+            <p>DAYO helps teams follow up with missed leads and inquiries. Start with one source, agree on who owns each inquiry, and define the next step. DAYO is not an advertising or new-lead generation service.</p>
+            <a href="/dayo/">Explore DAYO →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="profile-section" aria-labelledby="work-title">
+        <div class="profile-section-heading"><p class="profile-label">02 / Work you can inspect</p><h2 id="work-title">The code, not just the description</h2></div>
+        <p>These case studies link to source code and explain what is built, what is not verified, and what I would do next. They are examples of implementation, not claims of client results.</p>
+        <nav aria-label="Case studies and services" class="profile-work">
+          <a href="/case-studies/devops-cicd/"><span>Cloud CI/CD case study</span><span>AWS, Terraform, GitHub Actions. Repository-defined checks and deployment workflows; not a currently running AWS service.</span></a>
+          <a href="/case-studies/web-3d-portfolio/"><span>Interactive 3D portfolio case study</span><span>React Three Fiber and WebGL, with service information and project links available in HTML.</span></a>
+          <a href="/case-studies/abiaeats/"><span>AbiaEats case study</span><span>A Next.js, TypeScript, and Supabase marketplace project. The public landing page is not proof of completed orders.</span></a>
+          <a href="/dayo/"><span>DAYO missed-lead follow-up</span><span>A walkthrough of inquiry ownership, follow-up rules, and human handoff.</span></a>
         </nav>
-        <ul>
+      </section>
+
+      <section class="profile-section" aria-labelledby="questions-title">
+        <div class="profile-section-heading"><p class="profile-label">03 / A few answers</p><h2 id="questions-title">Before we talk</h2></div>
+        <div class="profile-faq">
+          <details><summary>Can I read your work without the 3D experience?</summary><p>Yes. The services, project links, and answers on this page are plain HTML. The case studies and DAYO page also work without JavaScript or WebGL.</p></details>
+          <details><summary>Do you work on websites as well as infrastructure?</summary><p>Yes. I work on web design and development as well as DevOps and cloud engineering. Share what you have today and what needs to change so we can discuss the scope.</p></details>
+          <details><summary>Does DAYO bring in new leads?</summary><p>No. DAYO focuses on following up with inquiries you already receive. It does not promise bookings, sales, or revenue.</p></details>
+          <details><summary>How do I start a project conversation?</summary><p>Email meridanconsult@gmail.com with your website or repository, the problem you want to solve, and any constraints. We can discuss the scope before deciding on access or next steps.</p></details>
+        </div>
+      </section>
+
+      <footer class="profile-contact">
+        <div><p class="profile-label">Have something in mind?</p><h2>Tell me what needs to work better.</h2></div>
+        <ul aria-label="Contact and profiles">
           <li><a href="mailto:meridanconsult@gmail.com">Email</a></li>
           <li><a href="https://github.com/Matthias141">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149">LinkedIn</a></li>
           <li><a href="https://x.com/Raw_Chrome">X</a></li>
         </ul>
-        <p>Enable JavaScript to explore the interactive 3D sculpture.</p>
-      </main>
-    </noscript>
+      </footer>
+    </main>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#111" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#f0f0f0"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g fill="#111" font-family="DejaVu Sans, sans-serif">
+    <rect x="64" y="61" width="14" height="14" fill="#ff9f1c"/>
+    <text x="94" y="76" font-family="DejaVu Sans Mono, monospace" font-size="19" letter-spacing="2">ENGINEERING &amp; WEB</text>
+    <text x="60" y="229" font-size="88" font-weight="bold" letter-spacing="-4">Ifedayo Idowu</text>
+    <path d="M64 280H1136" stroke="#111" stroke-width="2"/>
+    <text x="64" y="345" font-size="31">DevOps &amp; cloud engineering</text>
+    <text x="64" y="396" font-size="31">Web design &amp; development</text>
+    <text x="64" y="447" font-size="31">DAYO · Missed-lead follow-up</text>
+    <text x="64" y="563" font-family="DejaVu Sans Mono, monospace" font-size="23">ifedayo-idowu.pages.dev</text>
+  </g>
+  <g transform="translate(1020 399)">
+    <circle r="98" fill="none" stroke="#aaa"/>
+    <circle r="70" fill="none" stroke="#111" stroke-width="2"/>
+    <circle r="40" fill="#ff9f1c"/>
+    <path d="M-118 0H118M0-118V118" fill="none" stroke="#111"/>
+    <circle r="7" fill="#111"/>
+  </g>
+</svg>

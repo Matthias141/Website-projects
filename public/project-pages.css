@@ -38,6 +38,7 @@ h1 { max-width: 17ch; margin-block: .65rem 1rem; font-size: clamp(2.15rem, 6vw, 
 h2 { font-size: clamp(1.35rem, 3vw, 1.85rem); letter-spacing: -.025em; line-height: 1.15; }
 h3 { font-size: 1rem; }
 .lead { max-width: 62ch; font-size: clamp(1.0625rem, 2vw, 1.275rem); }
+.page-updated { margin-top: 1rem; color: var(--muted); font: .8125rem/1.5 var(--mono); }
 
 .content { display: grid; grid-template-columns: minmax(0, 2fr) minmax(15rem, 1fr); gap: 1.25rem; margin-block: 1.25rem 3rem; align-items: start; }
 .card { padding: clamp(1.125rem, 3vw, 1.75rem); background: var(--paper); border: 1px solid var(--line); }
