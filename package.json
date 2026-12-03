@@ -8,6 +8,7 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
+    "indexnow": "node scripts/indexnow-ping.mjs",
     "postinstall": "patch-package",
     "test:e2e": "playwright test",
     "test:e2e:update-baselines": "playwright test --update-snapshots",

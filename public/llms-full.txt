@@ -1,0 +1,75 @@
+# Ifedayo Idowu
+
+## Profile and services
+
+Source: [Ifedayo Idowu’s portfolio](https://ifedayo-idowu.pages.dev/)
+
+Ifedayo Idowu is a DevOps engineer, web developer, and founder of DAYO. He builds CI/CD pipelines on AWS using Terraform and GitHub Actions and designs websites and interactive experiences for small businesses. He is based in Aba, Abia State, Nigeria, and is relocating to Ibadan. His creative work includes generative sculpture and procedural motion; he also explores systems programming in C++ and Rust.
+
+- DevOps and cloud engineering: For developers and small engineering teams that need repeatable checks and deployments. Ifedayo defines infrastructure in Terraform and creates CI/CD workflows with GitHub Actions. His cloud pipeline case study shows the checks, deployment paths, and rollback logic defined in the repository.
+- Web design and development: Websites and interactive experiences for small businesses and independent professionals, designed to work on phones and laptops. This portfolio pairs a real-time 3D scene with an HTML reading path. AbiaEats explores customer ordering and restaurant operations.
+- DAYO lead recovery: One offer for realtors and small businesses that already receive inquiries. Start with one inquiry source, give each inquiry an owner and next step, and track what follows. This is not advertising or prospecting.
+
+The service information and project links are available without the 3D scene. The case studies explain what was built, what is unverified, and what Ifedayo would do next. They are examples of implementation, not claims of client results.
+
+To discuss a project, [email Ifedayo](mailto:meridanconsult@gmail.com) with your website or repository, the problem and any constraints. Discuss scope before deciding on access or next steps. Find Ifedayo on [GitHub](https://github.com/Matthias141), [LinkedIn](https://www.linkedin.com/in/ifedayo-idowu-a18056149), and [X](https://x.com/Raw_Chrome).
+
+## DAYO lead recovery
+
+Source: [DAYO missed-lead follow-up](https://ifedayo-idowu.pages.dev/dayo/)
+
+DAYO helps realtors and small businesses follow up on missed calls, unanswered inquiries, and estimates that went quiet. A realtor might miss a listing inquiry or a seller’s voicemail while showing a property. An auto repair shop or home-service crew might miss a service call or forget to follow up on an open estimate. A missed lead is a real inquiry that still needs a next step; spam, duplicates, and requests already being handled stay out of the queue.
+
+### Setup and handoff
+
+1. Start with a phone line, listing form, or estimate queue. Find where inquiries get stuck. A new website or CRM is not necessarily needed; first check what can be connected.
+2. Agree on which inquiries are flagged, who owns each one, which channels are permitted, and when follow-up stops. Bring examples with personal details removed, typical replies, consent rules, and the name of the follow-up owner. The team reviews drafts in its preferred tone before use.
+3. Test sample inquiries before going live, including a reply, an opt-out, and an inquiry that needs a person. Check who sees each item and what happens next.
+
+A missed inquiry is recorded with its source, status, and owner. The workflow can prepare an acknowledgment or a reminder under the agreed channel and consent rules. If permission is unclear, hold the message for review. Replies and requests needing judgment go to the assigned person. Routine reminders stop when the owner takes over, the inquiry closes, or the lead opts out.
+
+### Fictional buyer journey
+
+In the site’s example, a public listing page gives a buyer and search tools a place to find a local agent; AI mentions are not guaranteed. The buyer requests a showing on the listing page and agrees to text follow-up. DAYO routes the inquiry and its source to the agent. An approved text asks about the buyer’s availability while the request is still unanswered. A reply pauses reminders and hands the conversation back to the agent; a STOP instead records the opt-out and cancels queued follow-ups. The agent can mark the showing booked and record the eventual outcome separately. This is a fictional scenario, not a client result.
+
+### What a report could show
+
+A weekly report could show inquiries flagged, contacted, replied to, booked, or still waiting, grouped by source where available. Use the open list to decide who needs attention. Count closed work separately only when the team can confirm it. A reply or booking is not a sale, and follow-up does not guarantee bookings or revenue.
+
+[Book a call](mailto:meridanconsult@gmail.com?subject=DAYO%20missed-lead%20follow-up) to discuss one channel, where leads are missed, who will handle replies, and how to review next steps in a weekly summary.
+
+## Case study: Building a cloud CI/CD pipeline
+
+Source: [Cloud CI/CD case study](https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/)
+
+The [repository](https://github.com/Matthias141/my-cicd-project) defines a repeatable path from code to a containerized API. It separates development, staging, and production workflows so it is clear which environment a change targets.
+
+- Pull requests run automated tests, infrastructure validation, dependency and application security scans, and a container image scan. Some scans report findings without blocking the workflow.
+- Deployment workflows build and push an image to a registry, then update the serverless function. The production workflow is triggered manually.
+- Terraform defines the serverless function and the gateway that routes HTTP requests to it. A separate manually triggered workflow contains rollback logic; that is not proof of tested production recovery.
+
+Next steps are to switch deployment to short-lived credentials, review which findings should block a release, and test deployment and rollback in a non-production environment. The case study describes repository code, not a currently running cloud service.
+
+## Case study: Designing an interactive 3D portfolio
+
+Source: [Interactive 3D portfolio case study](https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/)
+
+The [portfolio project](https://github.com/Matthias141/Website-projects) uses a live, draggable sculpture for its visual identity while leaving service information and project links readable without the canvas.
+
+- The browser renders the sculpture, particles, lighting, and post-processing in real time using Three.js, React Three Fiber, and WebGL.
+- Mobile uses a different camera position and disables scene shadows. Reduced-motion settings change the hero animation, and ambient sound has a separate control.
+- HTML overlays provide navigation and project information. The no-JavaScript reading path introduces the services and links to standalone pages.
+
+Next steps are to measure load time and interaction on lower-powered phones, decide whether to load the scene later, and verify the reading and contact paths separately from the canvas.
+
+## Case study: Building a food ordering marketplace
+
+Source: [AbiaEats case study](https://ifedayo-idowu.pages.dev/case-studies/abiaeats/)
+
+AbiaEats is a marketplace project designed for Aba and Umuahia. It separates customer ordering, transfer confirmation by an administrator, and restaurant order handling so each step has an owner.
+
+1. Customers browse restaurants and menus, add items to a cart, and submit an order from checkout. A database function creates the order.
+2. An administrator records a transfer reference and confirms an order awaiting payment. The code records who confirmed it and writes an audit entry.
+3. The restaurant dashboard advances orders through permitted statuses. The database checks restaurant ownership and valid status transitions.
+
+The stack includes Next.js, TypeScript, Supabase, PostgreSQL, and Tailwind CSS. Next is to verify the end-to-end order flow in a test environment before adding automated payment verification. The [public landing page](https://abia-eats.vercel.app/) shows examples; it does not establish that customers place orders or that restaurants fulfill them. [View the source](https://github.com/Matthias141/AbiaEats).

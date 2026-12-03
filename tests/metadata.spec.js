@@ -1,4 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 
 // Inspect HTTP responses rather than the hydrated app: crawlers and social
 // previews must receive these fields before any JavaScript executes.
@@ -83,7 +85,7 @@ test.describe('Cloudflare Pages routing', () => {
   // Vite preview is an SPA server, not the Pages edge. Run this suite against
   // `wrangler pages dev dist` to exercise Pages' real static routing rules.
   test.skip(process.env.E2E_PAGES_ROUTING !== '1', 'Requires the local Cloudflare Pages runtime');
-  for (const path of ['/pricing', '/llms-full.txt', '/not-a-real-page-portfolio-check', '/case-studies/missing/']) {
+  for (const path of ['/pricing', '/not-a-real-page-portfolio-check', '/case-studies/missing/']) {
     test(`${path} returns a real 404 instead of the homepage`, async ({ request }) => {
       const response = await request.get(path);
       expect(response.status()).toBe(404);
