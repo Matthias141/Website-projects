@@ -55,6 +55,20 @@ test('the canvas follows repeated device pixel ratio changes', async ({ page, br
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(1.5, 1);
 });
 
+test('the ready canvas fades in only when motion is allowed', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
+  await page.goto('/');
+  const canvas = page.locator('.scene-canvas canvas');
+  await expect(canvas).toHaveCSS('opacity', '0');
+  await canvas.evaluate(element => element.setAttribute('data-scene-ready', ''));
+  await expect(canvas).toHaveCSS('transition-property', 'opacity');
+  await expect(canvas).toHaveCSS('transition-duration', '0.24s');
+  await expect(canvas).toHaveCSS('opacity', '1');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await expect(canvas).toHaveCSS('transition-property', 'all');
+});
+
 test('navigation works before the scene is loaded', async ({ page }) => {
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
   let requested;
