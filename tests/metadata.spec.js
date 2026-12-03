@@ -114,7 +114,12 @@ for (const [slug, source] of questionPages) {
     const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
     const article = graph.find((entry) => entry['@type'] === 'Article');
     await expect(headline).toHaveText(article.headline);
-    expect(article.author).toMatchObject({ '@type': 'Person', name: 'Ifedayo Idowu' });
+    expect(article.author).toMatchObject({
+      '@type': 'Person',
+      '@id': 'https://ifedayo-idowu.pages.dev/#person',
+      name: 'Ifedayo Idowu',
+      url: 'https://ifedayo-idowu.pages.dev/about/',
+    });
     const faq = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
     expect(faq.length).toBeGreaterThanOrEqual(4);
     expect(faq.length).toBeLessThanOrEqual(6);
