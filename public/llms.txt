@@ -6,7 +6,7 @@
 
 - DevOps and cloud engineering: CI/CD pipelines using AWS, Terraform, and GitHub Actions.
 - Web design and development: small-business websites and interactive web experiences.
-- DAYO revenue recovery: helping realtors and small businesses follow up with missed leads and inquiries.
+- DAYO lead recovery: helping realtors and small businesses check how customers find them, follow up on inquiries, and report confirmed bookings and closed work.
 
 ## Portfolio and profiles
 
@@ -14,9 +14,15 @@
 - [Cloud CI/CD case study](https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/): How the repository defines API builds, checks, deployments, and rollback.
 - [Interactive 3D portfolio case study](https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/): How a real-time 3D scene sits alongside readable HTML content.
 - [AbiaEats case study](https://ifedayo-idowu.pages.dev/case-studies/abiaeats/): Customer checkout, manual payment confirmation, and restaurant order management in a food ordering marketplace.
-- [DAYO missed-lead follow-up](https://ifedayo-idowu.pages.dev/dayo/): How realtors and small businesses can route and track missed inquiries.
+- [DAYO lead recovery](https://ifedayo-idowu.pages.dev/dayo/): Check local search and AI visibility, capture and follow up on inquiries, and track confirmed bookings or closed work.
 - [AWS CI/CD project](https://github.com/Matthias141/my-cicd-project)
 - [Ifedayo Tech Academy](https://ifedayo-tech-academy.vercel.app/)
 - [GitHub](https://github.com/Matthias141)
 - [LinkedIn](https://www.linkedin.com/in/ifedayo-idowu-a18056149)
 - [X](https://x.com/Raw_Chrome)
+
+## DAYO use cases
+
+- [DAYO for realtors](https://ifedayo-idowu.pages.dev/dayo/realtors/): Check how buyers find an agent, capture showing requests on a standalone listing page, and see the steps for agent notification, follow-up, handoff, and confirmed outcomes.
+- [DAYO for home services](https://ifedayo-idowu.pages.dev/dayo/home-services/): See how plumbing, HVAC, and roofing teams capture local requests, route missed calls to dispatch, follow up on open estimates, and report bookings and completed jobs.
+- [DAYO for auto repair](https://ifedayo-idowu.pages.dev/dayo/auto-repair/): See how repair shops capture appointment requests, hand callbacks and declined-work tasks to service advisors, and track confirmed appointments separately from completed repairs.
