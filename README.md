@@ -2,6 +2,10 @@
 
 R3F rewrite of the vanilla Three.js sculpture, with GTAO + SSR postprocessing.
 
+## Portfolio
+
+Built by [Ifedayo Idowu](https://ifedayo-idowu.pages.dev/), DevOps engineer and web developer. Read the [3D web portfolio case study](https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/).
+
 ## Setup
 ```bash
 npm install   # postinstall runs patch-package automatically — required,
