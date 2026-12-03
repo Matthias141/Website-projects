@@ -20,3 +20,9 @@
 - [GitHub](https://github.com/Matthias141)
 - [LinkedIn](https://www.linkedin.com/in/ifedayo-idowu-a18056149)
 - [X](https://x.com/Raw_Chrome)
+
+## DAYO use cases
+
+- [DAYO for realtors](https://ifedayo-idowu.pages.dev/dayo/realtors/): Follow up on unanswered listing inquiries and seller calls.
+- [DAYO for home services](https://ifedayo-idowu.pages.dev/dayo/home-services/): Route missed calls and follow up on open estimates for plumbing, HVAC, and roofing.
+- [DAYO for auto repair](https://ifedayo-idowu.pages.dev/dayo/auto-repair/): Assign missed booking calls and follow up on declined work.

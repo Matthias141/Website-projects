@@ -1,0 +1,54 @@
+import { expect, test } from '@playwright/test';
+
+test.use({ javaScriptEnabled: false });
+
+const useCases = [
+  ['realtors', 'Follow up on missed real estate inquiries', 'web-3d-portfolio'],
+  ['home-services', 'Follow up on missed calls and estimates', 'abiaeats'],
+  ['auto-repair', 'Follow up on missed calls at your repair shop', 'devops-cicd'],
+];
+
+for (const [slug, heading, study] of useCases) {
+  test(`DAYO ${slug} is readable and cross-linked without JavaScript`, async ({ page, request }) => {
+    const path = `/dayo/${slug}/`;
+    const caseStudy = `/case-studies/${study}/`;
+    const canonical = `https://ifedayo-idowu.pages.dev${path}`;
+
+    await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading);
+    await expect(page.getByRole('heading', { name: 'How DAYO works' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Book a call' })).toHaveAttribute('href', /^mailto:/);
+    const description = await page.locator('meta[name="description"]').getAttribute('content');
+    expect(description).toBeTruthy();
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', canonical);
+    await expect(page.locator('main section p a[href="/dayo/"]')).toBeVisible();
+    await expect(page.locator(`main section p a[href="${caseStudy}"]`)).toBeVisible();
+
+    const { '@graph': schema } = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+    const service = schema.find((entry) => entry['@type'] === 'Service');
+    expect(service.url).toBe(canonical);
+    const breadcrumbs = schema.find((entry) => entry['@type'] === 'BreadcrumbList');
+    expect(breadcrumbs.itemListElement.map((entry) => entry.item)).toEqual([
+      'https://ifedayo-idowu.pages.dev/',
+      'https://ifedayo-idowu.pages.dev/dayo/',
+      canonical,
+    ]);
+    const questions = schema.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
+    const summaries = page.locator('#faq summary');
+    await expect(summaries).toHaveText(questions.map((question) => question.name));
+    await expect(page.locator('#faq details p')).toHaveText(questions.map((question) => question.acceptedAnswer.text));
+    const firstAnswer = page.locator('#faq details p').first();
+    await expect(firstAnswer).toBeHidden();
+    await summaries.first().focus();
+    await summaries.first().press('Enter');
+    await expect(firstAnswer).toBeVisible();
+
+    for (const index of ['/sitemap.xml', '/llms.txt']) {
+      expect(await (await request.get(index)).text()).toContain(canonical);
+    }
+    for (const from of ['/dayo/', caseStudy]) {
+      await page.goto(from);
+      await expect(page.locator(`main section p a[href="${path}"]`)).toBeVisible();
+    }
+  });
+}
