@@ -71,6 +71,7 @@
               <li><strong>Package the API.</strong> Deployment workflows build the container image, push it to a registry, and update the serverless function. The production workflow is manually triggered.</li>
               <li><strong>Describe the infrastructure in code.</strong> The infrastructure code defines a serverless function and a gateway that routes HTTP requests to it. A separate manually triggered workflow contains rollback logic; that is not proof of a tested production recovery.</li>
             </ol>
+            <p>Testing a workflow before it goes live also applies to customer follow-up. <a href="/dayo/auto-repair/">DAYO for auto repair shops</a> describes how to scope a callback queue before using it with customers.</p>
           </section>
           <section class="card">
             <h2>What I’d do next</h2>
