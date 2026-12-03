@@ -17,7 +17,8 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
     const canvas = gl.domElement;
     let raf;
     let fence;
-    let submittedAt;
+    let frameSubmitted = false;
+    let missedFenceCheck = false;
     let previousFrame;
     let lastFrameWasWarmup = !canvas.hasAttribute('data-scene-ready');
     let fastFrames = 0;
@@ -27,23 +28,29 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
       raf = requestAnimationFrame(draw);
       if (context.isContextLost()) return;
 
-      if (submittedAt !== undefined) {
+      if (frameSubmitted) {
+        let gpuKeptUp;
         if (fence) {
           const status = context.clientWaitSync(fence, 0, 0);
-          if (status === context.TIMEOUT_EXPIRED) return;
+          if (status === context.TIMEOUT_EXPIRED) {
+            missedFenceCheck = true;
+            return;
+          }
+          if (status === context.ALREADY_SIGNALED || status === context.CONDITION_SATISFIED) {
+            gpuKeptUp = !missedFenceCheck;
+          }
           context.deleteSync(fence);
           fence = undefined;
         }
 
-        const frameMs = performance.now() - submittedAt;
-        submittedAt = undefined;
+        frameSubmitted = false;
         if (lastFrameWasWarmup) {
           canvas.setAttribute('data-scene-ready', '');
           lastFrameWasWarmup = false;
         } else {
           const settings = quality.current;
-          fastFrames = frameMs < 28 ? fastFrames + 1 : 0;
-          slowFrames = frameMs > 48 ? slowFrames + 1 : 0;
+          fastFrames = gpuKeptUp === true ? fastFrames + 1 : 0;
+          slowFrames = gpuKeptUp === false ? slowFrames + 1 : 0;
           if (slowFrames >= 3) {
             settings.canPromote = false;
             settings.interval = 66;
@@ -63,8 +70,9 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
       if (previousFrame !== undefined && now - previousFrame < quality.current.interval) return;
       if (previousFrame !== undefined) elapsed.current += Math.min(100, now - previousFrame) / 1000;
       previousFrame = now;
-      submittedAt = performance.now();
       advance(elapsed.current, false);
+      frameSubmitted = true;
+      missedFenceCheck = false;
       // Keep at most one frame's work in flight, including before revealing the canvas.
       fence = context.fenceSync(context.SYNC_GPU_COMMANDS_COMPLETE, 0);
       if (fence) context.flush();
@@ -74,7 +82,7 @@ export default function SceneFrameLoop({ active, onDprChange, maxDpr }) {
       cancelAnimationFrame(raf);
       if (fence) context.deleteSync(fence);
       fence = undefined;
-      submittedAt = undefined;
+      frameSubmitted = false;
       previousFrame = undefined;
       fastFrames = 0;
       slowFrames = 0;

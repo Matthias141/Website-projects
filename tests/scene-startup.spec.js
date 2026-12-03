@@ -2,6 +2,39 @@ import { expect, test } from '@playwright/test';
 
 const sceneModule = /\/(?:src\/Scene\.jsx|assets\/Scene-[^/]+\.js)(?:\?.*)?$/;
 
+async function mockFenceChecks(page, { delay, firstCheckPending = false }) {
+  await page.addInitScript(({ delay, firstCheckPending }) => {
+    window.requestAnimationFrame = callback => window.setTimeout(() => callback(performance.now()), delay);
+    window.cancelAnimationFrame = window.clearTimeout.bind(window);
+    const pending = new WeakSet();
+    WebGL2RenderingContext.prototype.clientWaitSync = function (fence) {
+      if (firstCheckPending && !pending.has(fence)) {
+        pending.add(fence);
+        return this.TIMEOUT_EXPIRED;
+      }
+      return this.ALREADY_SIGNALED;
+    };
+  }, { delay, firstCheckPending });
+}
+
+function canvasDpr(canvas) {
+  return canvas.evaluate(element => element.width / element.clientWidth);
+}
+
+test('delayed animation callbacks do not degrade a GPU whose fences are ready', async ({ page }) => {
+  await mockFenceChecks(page, { delay: 55 });
+  await page.goto('/');
+  const canvas = page.locator('canvas[data-scene-ready]');
+  await expect.poll(() => canvasDpr(canvas)).toBeGreaterThanOrEqual(0.99);
+});
+
+test('repeated pending fences reduce canvas resolution', async ({ page }) => {
+  await mockFenceChecks(page, { delay: 16, firstCheckPending: true });
+  await page.goto('/');
+  const canvas = page.locator('canvas[data-scene-ready]');
+  await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(0.5, 1);
+});
+
 test('navigation works before the scene is loaded', async ({ page }) => {
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
   let requested;
