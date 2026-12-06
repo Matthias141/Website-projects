@@ -48,6 +48,12 @@ In the site’s example, a public listing page gives a buyer and search tools a 
 
 A weekly report could show inquiries flagged, contacted, replied to, booked, or still waiting, grouped by source where available. Use the open list to decide who needs attention. Count closed work separately only when the team can confirm it. A reply or booking is not a sale, and follow-up does not guarantee bookings or revenue.
 
+### Guides for service businesses
+
+- [Route missed service calls to the right technician](https://ifedayo-idowu.pages.dev/questions/route-missed-service-calls/): Assign the callback using service type, location, and on-call coverage. Send unclear requests or unaccepted assignments to dispatch. The service team, not DAYO, decides whether to send a technician.
+- [Compare Pipedrive and Close CRM for capturing service inquiries](https://ifedayo-idowu.pages.dev/questions/pipedrive-vs-close-service-inquiries/): Both document embeddable forms. Test your own phone number and follow-up workflow before choosing; DAYO can help set up the handoff without replacing the CRM.
+- [Track missed-appointment callbacks to booked jobs](https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/): Link each distinct callback request to its original appointment and confirmed new job ID, and use the same observation window when comparing booking rates.
+
 [Book a call](mailto:meridanconsult@gmail.com?subject=DAYO%20Revenue%20Recovery%20missed-lead%20follow-up) to discuss one channel, where leads are missed, who will handle replies, and how to review next steps in a weekly summary.
 
 ## Case study: Building a cloud CI/CD pipeline
