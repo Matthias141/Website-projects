@@ -10,6 +10,9 @@
 - [How do you route missed service calls to the right technician?](https://ifedayo-idowu.pages.dev/questions/route-missed-service-calls/): Assign callbacks by job type, coverage area, and availability; send exceptions to dispatch.
 - [Pipedrive vs. Close CRM: which is better for capturing service inquiries?](https://ifedayo-idowu.pages.dev/questions/pipedrive-vs-close-service-inquiries/): Compare web forms and phone and text setups, then test who gets the callback.
 - [How do you track which missed-appointment callbacks become booked jobs?](https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/): Link distinct requests to confirmed jobs and measure rebooking without confusing it with revenue.
+- [Close CRM vs. Conversica for lost-lead follow-up](https://ifedayo-idowu.pages.dev/questions/close-vs-conversica-lost-leads/): Compare CRM workflows and conversational reengagement, and test replies, opt-outs, and owner handoff.
+- [HubSpot Sales Hub vs. Pipedrive for field-agent routing](https://ifedayo-idowu.pages.dev/questions/hubspot-vs-pipedrive-field-agent-routing/): Compare territory rules, paid-plan requirements, and the fallback for unassigned leads.
+- [How much do callback and estimate follow-up tools cost per month?](https://ifedayo-idowu.pages.dev/questions/callback-follow-up-software-cost/): Compare published US vendor prices, billing periods, users, and additional charges.
 
 ## Services
 

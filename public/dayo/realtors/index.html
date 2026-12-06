@@ -31,7 +31,7 @@
           "@id": "https://ifedayo-idowu.pages.dev/dayo/realtors/#webpage",
           "url": "https://ifedayo-idowu.pages.dev/dayo/realtors/",
           "name": "Listing Pages and Lead Recovery for Realtors | DAYO Revenue Recovery",
-          "dateModified": "2026-12-03",
+          "dateModified": "2026-12-06",
           "mainEntity": { "@id": "https://ifedayo-idowu.pages.dev/dayo/realtors/#service" },
           "primaryImageOfPage": { "@type": "ImageObject", "url": "https://ifedayo-idowu.pages.dev/share-image.png", "width": 1200, "height": 630 }
         },
@@ -56,6 +56,7 @@
           "@type": "FAQPage",
           "@id": "https://ifedayo-idowu.pages.dev/dayo/realtors/#faq",
           "mainEntity": [
+            { "@type": "Question", "name": "When does a showing request count as a closed deal?", "acceptedAnswer": { "@type": "Answer", "text": "Only after the brokerage confirms the transaction and links it to the original request. An inquiry or a confirmed showing can be counted separately, but neither is a sale." } },
             { "@type": "Question", "name": "Do I need to replace my real estate CRM?", "acceptedAnswer": { "@type": "Answer", "text": "No. A standalone listing page can sit alongside your existing site. We check where its showing requests should go and what your CRM can receive without duplicating leads your team already handles." } },
             { "@type": "Question", "name": "Can DAYO promise that search or AI assistants will mention me?", "acceptedAnswer": { "@type": "Answer", "text": "No. We can check whether search engines and tools such as ChatGPT or Gemini name you for example searches. Those results can change. The listing page gives buyers a place to inquire when they find it." } },
             { "@type": "Question", "name": "Can DAYO message every listing inquiry?", "acceptedAnswer": { "@type": "Answer", "text": "No. Follow up only through channels that are permitted. If permission is unclear, hold the message for review. An opt-out stops routine follow-up." } },
@@ -74,7 +75,7 @@
       <div class="section-label">DAYO Revenue Recovery / Realtors</div>
       <h1>Give buyers a place to request a showing</h1>
       <p class="lead">Check how buyers find you and give them a standalone listing page to request a showing. DAYO Revenue Recovery connects that page to the agent’s follow-up and to the team’s record of confirmed showings and closed sales.</p>
-      <p class="page-updated">Updated <time datetime="2026-12-03">3 December 2026</time></p>
+      <p class="page-updated">Updated <time datetime="2026-12-06">6 December 2026</time></p>
     </header>
     <div class="content">
       <div>
@@ -119,12 +120,19 @@
         </section>
         <section class="card">
           <h2>Example: an after-hours showing request</h2>
-          <p>A buyer uses the listing page to ask for a Saturday showing. The listing agent receives the property address and request, checks availability, and marks the showing booked only after the buyer confirms. A showing is not a sale.</p>
+          <p>Give each showing request an ID, link it to the listing and assigned agent, and record the confirmed showing and closed transaction separately in the brokerage CRM. DAYO helps set up that handoff; the agent confirms the showing and the brokerage records the close.</p>
+          <ol class="steps" id="showing-to-close">
+            <li><strong>Request:</strong> A buyer asks for a Saturday showing of listing L-104. Store the listing ID, request ID and source on the buyer’s existing CRM record if there is one, then assign the agent.</li>
+            <li><strong>Showing:</strong> The agent checks access and availability and records a confirmed showing only after the buyer agrees to a time. A request or acknowledgment is not a booking.</li>
+            <li><strong>Close:</strong> If the buyer purchases the property, the brokerage links the confirmed transaction to the original request and records the close date. If the buyer tours but doesn’t buy, count the showing and not a sale. If the buyer buys another property, distinguish the originating listing from the property sold.</li>
+          </ol>
+          <p>This is a fictional example, not a customer outcome. See <a href="/questions/hubspot-vs-pipedrive-field-agent-routing/">how to compare CRM assignment rules</a> if inquiries reach your CRM but still sit unassigned.</p>
           <p>The <a href="/case-studies/web-3d-portfolio/">interactive portfolio case study</a> shows how a website can give visitors a readable path to services and contact information. For a listing, the same principle means giving the buyer a clear way to request a showing and making it clear who should reply.</p>
         </section>
         <section class="card" id="faq">
           <h2>Frequently asked questions</h2>
           <div class="faq">
+            <details><summary>When does a showing request count as a closed deal?</summary><p>Only after the brokerage confirms the transaction and links it to the original request. An inquiry or a confirmed showing can be counted separately, but neither is a sale.</p></details>
             <details><summary>Do I need to replace my real estate CRM?</summary><p>No. A standalone listing page can sit alongside your existing site. We check where its showing requests should go and what your CRM can receive without duplicating leads your team already handles.</p></details>
             <details><summary>Can DAYO promise that search or AI assistants will mention me?</summary><p>No. We can check whether search engines and tools such as ChatGPT or Gemini name you for example searches. Those results can change. The listing page gives buyers a place to inquire when they find it.</p></details>
             <details><summary>Can DAYO message every listing inquiry?</summary><p>No. Follow up only through channels that are permitted. If permission is unclear, hold the message for review. An opt-out stops routine follow-up.</p></details>

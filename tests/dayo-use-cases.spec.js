@@ -7,20 +7,20 @@ const useCases = [
     /ChatGPT or Gemini.*standalone listing page/,
     /showing request.*assigned agent.*reply and follow up/,
     /showings your team confirms.*closes on a property/,
-  ], 'What happens to a showing request?', 'Follow Up Boss'],
+  ], 'What happens to a showing request?', 'Follow Up Boss', '#showing-to-close', 'links the confirmed transaction to the original request'],
   ['home-services', 'Follow up on missed calls and estimates', 'abiaeats', [
     /local search and AI assistants.*service landing page.*same team/,
     /missed calls.*office or dispatcher.*open estimate/,
     /office confirms it.*team verifies the outcome/,
-  ], 'What happens to a missed call or open estimate?', 'Jobber, Housecall Pro, or ServiceTitan'],
+  ], 'What happens to a missed call or open estimate?', 'Jobber, Housecall Pro, or ServiceTitan', '#inquiry-channels', 'Facebook Messenger'],
   ['auto-repair', 'Follow up on missed calls at your repair shop', 'devops-cicd', [
     /local search and AI assistants.*service landing page.*same advisor/,
     /missed call.*declined work.*repair order/,
     /shop confirms a completed repair order.*amount is verified/,
-  ], 'What happens to a missed call or declined repair?', 'Tekmetric or Shopmonkey'],
+  ], 'What happens to a missed call or declined repair?', 'Tekmetric or Shopmonkey', '#callback-queue', 'Declined Service Reminder'],
 ];
 
-for (const [slug, heading, study, workflow, walkthroughHeading, software] of useCases) {
+for (const [slug, heading, study, workflow, walkthroughHeading, software, guide, guideText] of useCases) {
   test(`DAYO ${slug} is readable and cross-linked without JavaScript`, async ({ page, request }) => {
     const path = `/dayo/${slug}/`;
     const caseStudy = `/case-studies/${study}/`;
@@ -41,6 +41,8 @@ for (const [slug, heading, study, workflow, walkthroughHeading, software] of use
     ]);
     await expect(walkthrough.getByRole('heading', { name: 'What goes into the weekly report?' })).toBeVisible();
     await expect(walkthrough.getByRole('listitem').nth(1)).toContainText(software);
+    await expect(page.locator(guide)).toBeVisible();
+    await expect(page.locator(guide)).toContainText(guideText);
     await expect(page.getByRole('link', { name: 'Book a call' })).toHaveAttribute('href', /^mailto:/);
     const description = await page.locator('meta[name="description"]').getAttribute('content');
     expect(description).toBeTruthy();

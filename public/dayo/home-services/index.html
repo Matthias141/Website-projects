@@ -56,6 +56,7 @@
           "@type": "FAQPage",
           "@id": "https://ifedayo-idowu.pages.dev/dayo/home-services/#faq",
           "mainEntity": [
+            { "@type": "Question", "name": "Can one queue capture phone, text, and Facebook inquiries?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, if your tools and permissions support the sources. Keep the original channel and one owner per request. If a source cannot connect, assign someone to check it and log new requests manually." } },
             { "@type": "Question", "name": "Is DAYO an emergency dispatch service?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your team sets how urgent requests are flagged and who handles them. DAYO does not diagnose problems, give emergency advice, or dispatch a technician." } },
             { "@type": "Question", "name": "Can I keep my phone and job software?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We review which missed-call or estimate records can be connected before agreeing on the workflow. You can also add a service page without replacing your existing site." } },
             { "@type": "Question", "name": "When does an estimate reminder stop?", "acceptedAnswer": { "@type": "Answer", "text": "Stop routine reminders when the customer replies or opts out, your team takes over, or the estimate is closed. If permission to contact the customer is unclear, hold the message for review." } },
@@ -122,9 +123,20 @@
           <p>A roofer sends an estimate after inspecting a leak. If there’s no reply by the follow-up date the team set, the estimate owner can check whether the homeowner has questions or wants to schedule. Keep the estimate open until the office records the outcome. A scheduled visit and a completed job are two different outcomes.</p>
           <p>The <a href="/case-studies/abiaeats/">AbiaEats order management case study</a> shows how a separate project gives each status change an owner. Here, that same principle helps distinguish requests waiting for dispatch from estimates waiting for an office callback.</p>
         </section>
+        <section class="card" id="inquiry-channels">
+          <h2>How do you capture inquiries from phone, text, and Facebook?</h2>
+          <p>Give all three channels one office queue. Record the original channel, time, contact details, service request, and callback owner. DAYO helps set up the handoff using sources your tools and permissions support.</p>
+          <ul class="steps">
+            <li><strong>Phone:</strong> Review voicemail or the missed-call log. Create a callback task from the caller’s number and any service details you have; don’t assume a missed call gives permission to text.</li>
+            <li><strong>Inbound text:</strong> Record the message and contact details from the business SMS inbox. Keep replies in the approved channel and carry any opt-out into the queue so staff don’t start another routine reminder.</li>
+            <li><strong>Facebook Messenger:</strong> Assign business-page messages from the page inbox or an approved connection. Reply in Messenger when allowed; don’t move the conversation to SMS or email unless the customer has agreed to that channel.</li>
+          </ul>
+          <p>If the homeowner calls and sends a message about the same job, attach both to one request once you can confirm they match. If a source can’t connect, give a person responsibility for checking its inbox and logging the request manually. Test one inquiry from each channel and one duplicate before relying on the queue.</p>
+        </section>
         <section class="card" id="faq">
           <h2>Frequently asked questions</h2>
           <div class="faq">
+            <details><summary>Can one queue capture phone, text, and Facebook inquiries?</summary><p>Yes, if your tools and permissions support the sources. Keep the original channel and one owner per request. If a source cannot connect, assign someone to check it and log new requests manually.</p></details>
             <details><summary>Is DAYO an emergency dispatch service?</summary><p>No. Your team sets how urgent requests are flagged and who handles them. DAYO does not diagnose problems, give emergency advice, or dispatch a technician.</p></details>
             <details><summary>Can I keep my phone and job software?</summary><p>Yes. We review which missed-call or estimate records can be connected before agreeing on the workflow. You can also add a service page without replacing your existing site.</p></details>
             <details><summary>When does an estimate reminder stop?</summary><p>Stop routine reminders when the customer replies or opts out, your team takes over, or the estimate is closed. If permission to contact the customer is unclear, hold the message for review.</p></details>
@@ -139,6 +151,7 @@
         <ul class="steps">
           <li><a href="/questions/route-missed-service-calls/">Route missed service calls to the right technician</a></li>
           <li><a href="/questions/track-callbacks-to-booked-jobs/">Track callbacks from missed appointments to booked jobs</a></li>
+          <li><a href="/questions/callback-follow-up-software-cost/">Compare callback and estimate follow-up software costs</a></li>
         </ul>
         <nav class="contact-options" aria-label="Contact Ifedayo">
           <a class="action" href="mailto:meridanconsult@gmail.com?subject=DAYO%20Revenue%20Recovery%20for%20home%20services">Book a call</a>

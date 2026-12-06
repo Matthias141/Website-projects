@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 test('every sitemap page serves matching update dates and a fetchable share image', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text();
   const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)];
-  expect(entries).toHaveLength(17);
+  expect(entries).toHaveLength(20);
 
   for (const [, url, date] of entries) {
     expect(Number.isNaN(Date.parse(date))).toBe(false);
@@ -140,9 +140,17 @@ const recoveryQuestionPages = [
   ['track-callbacks-to-booked-jobs', '/dayo/home-services/'],
 ];
 
+const followUpQuestionPages = [
+  ['close-vs-conversica-lost-leads', '/questions/missed-lead-follow-up-options/'],
+  ['hubspot-vs-pipedrive-field-agent-routing', '/dayo/realtors/'],
+  ['callback-follow-up-software-cost', '/dayo/home-services/'],
+];
+
 const staticQuestionTest = test.extend({ javaScriptEnabled: false });
 
-for (const [slug, source] of [...questionPages, ...recoveryQuestionPages]) {
+const recoveryGroups = [recoveryQuestionPages, followUpQuestionPages];
+
+for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
   staticQuestionTest(`question page ${slug} is discoverable and its FAQ schema matches the page`, async ({ page, request }) => {
     const path = `/questions/${slug}/`;
     const url = `https://ifedayo-idowu.pages.dev${path}`;
@@ -181,12 +189,12 @@ for (const [slug, source] of [...questionPages, ...recoveryQuestionPages]) {
       await expect(answer).toBeVisible();
       await expect(answer).toHaveText(entry.acceptedAnswer.text);
     }
-    const recoveryPage = recoveryQuestionPages.some(([recoverySlug]) => recoverySlug === slug);
-    const relatedPages = recoveryPage ? [...recoveryQuestionPages, ['missed-lead-follow-up-options']] : questionPages;
+    const recoveryGroup = recoveryGroups.find((group) => group.some(([recoverySlug]) => recoverySlug === slug));
+    const relatedPages = recoveryGroup ? [...recoveryGroup, ['missed-lead-follow-up-options']] : questionPages;
     for (const [otherSlug] of relatedPages.filter(([otherSlug]) => otherSlug !== slug)) {
       await expect(page.locator(`a[href="/questions/${otherSlug}/"]`)).toBeVisible();
     }
-    if (recoveryPage) {
+    if (recoveryGroup) {
       const llmsFull = await request.get('/llms-full.txt');
       expect(await llmsFull.text()).toContain(`](${url})`);
       await expect(page.locator('h1 + p')).toContainText('DAYO Revenue Recovery');

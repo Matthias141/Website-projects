@@ -31,7 +31,7 @@
           "@id": "https://ifedayo-idowu.pages.dev/dayo/auto-repair/#webpage",
           "url": "https://ifedayo-idowu.pages.dev/dayo/auto-repair/",
           "name": "Missed-Call and Declined-Work Follow-Up for Auto Repair | DAYO Revenue Recovery",
-          "dateModified": "2026-12-03",
+          "dateModified": "2026-12-06",
           "mainEntity": { "@id": "https://ifedayo-idowu.pages.dev/dayo/auto-repair/#service" },
           "primaryImageOfPage": { "@type": "ImageObject", "url": "https://ifedayo-idowu.pages.dev/share-image.png", "width": 1200, "height": 630 }
         },
@@ -56,6 +56,7 @@
           "@type": "FAQPage",
           "@id": "https://ifedayo-idowu.pages.dev/dayo/auto-repair/#faq",
           "mainEntity": [
+            { "@type": "Question", "name": "Does a declined repair need its own callback queue?", "acceptedAnswer": { "@type": "Answer", "text": "Not usually. Keep the follow-up tied to the existing repair order. Use the callback queue to give missed calls an owner, and link back to the order if the caller is asking about a declined repair." } },
             { "@type": "Question", "name": "Does DAYO replace my shop management software?", "acceptedAnswer": { "@type": "Answer", "text": "No. Keep your repair orders and scheduling in your shop system. We check how to connect service-page requests, callbacks, and declined-work follow-up to the records your shop already keeps." } },
             { "@type": "Question", "name": "Does DAYO diagnose vehicles or quote repairs?", "acceptedAnswer": { "@type": "Answer", "text": "No. It can flag an inquiry or prepare an approved reminder. Your service advisor and technicians handle diagnosis, estimates, authorization, and scheduling." } },
             { "@type": "Question", "name": "How are callbacks and declined-work follow-ups tracked?", "acceptedAnswer": { "@type": "Answer", "text": "The service advisor owns the next step for both. A callback may lead to an appointment; a declined-work follow-up goes back to the existing repair order. Contact customers only on permitted channels and stop routine messages after an opt-out." } },
@@ -74,7 +75,7 @@
       <div class="section-label">DAYO Revenue Recovery / Auto repair</div>
       <h1>Follow up on missed calls at your repair shop</h1>
       <p class="lead">DAYO Revenue Recovery helps independent repair shops follow up on missed booking calls and declined work. The same workflow connects how drivers find the shop to the service advisor’s reply, confirmed appointments, and completed repairs.</p>
-      <p class="page-updated">Updated <time datetime="2026-12-03">3 December 2026</time></p>
+      <p class="page-updated">Updated <time datetime="2026-12-06">6 December 2026</time></p>
     </header>
     <div class="content">
       <div>
@@ -122,9 +123,16 @@
           <p>A customer declines a recommended repair at pickup. If the shop has permission to follow up, the advisor can review the repair order on the shop’s chosen follow-up date and ask whether the customer wants to discuss it. The advisor confirms what the vehicle needs, records any appointment, and links it to the completed repair order if the work goes ahead.</p>
           <p>My <a href="/case-studies/devops-cicd/">cloud CI/CD case study</a> shows how I build checks into a separate workflow before release. For a repair shop, the checks are different: test sample calls, replies, and opt-outs before using the follow-up process with customers.</p>
         </section>
+        <section class="card" id="callback-queue">
+          <h2>When do you need a separate callback queue?</h2>
+          <p>Use the shop system for reminders about work already tied to a repair order. Use a callback queue for missed calls and web inquiries that don’t have a repair order yet. DAYO can help give each request one owner and tie it to the eventual appointment or repair order without replacing the shop system.</p>
+          <p>For example, <a href="https://support.tekmetric.com/hc/en-us/articles/33212380922007-Marketing-Automations">Tekmetric’s Declined Service Reminder</a> uses past repair orders marked as marketable and respects marketing opt-ins. The shop can keep that reminder in Tekmetric while assigning a missed booking call to an advisor. If the same customer calls about a declined repair, attach the callback to the existing order and make sure the advisor and the reminder aren’t both following up.</p>
+          <p>Test one missed call and one declined job. Verify who sees each task, that an opt-out prevents routine messages, and that the advisor can distinguish confirmed appointments from finished repairs. See <a href="/questions/track-callbacks-to-booked-jobs/">how to link callbacks to booked work</a>.</p>
+        </section>
         <section class="card" id="faq">
           <h2>Frequently asked questions</h2>
           <div class="faq">
+            <details><summary>Does a declined repair need its own callback queue?</summary><p>Not usually. Keep the follow-up tied to the existing repair order. Use the callback queue to give missed calls an owner, and link back to the order if the caller is asking about a declined repair.</p></details>
             <details><summary>Does DAYO replace my shop management software?</summary><p>No. Keep your repair orders and scheduling in your shop system. We check how to connect service-page requests, callbacks, and declined-work follow-up to the records your shop already keeps.</p></details>
             <details><summary>Does DAYO diagnose vehicles or quote repairs?</summary><p>No. It can flag an inquiry or prepare an approved reminder. Your service advisor and technicians handle diagnosis, estimates, authorization, and scheduling.</p></details>
             <details><summary>How are callbacks and declined-work follow-ups tracked?</summary><p>The service advisor owns the next step for both. A callback may lead to an appointment; a declined-work follow-up goes back to the existing repair order. Contact customers only on permitted channels and stop routine messages after an opt-out.</p></details>
