@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How do you track which missed-appointment callbacks become booked jobs? | Ifedayo Idowu</title>
+  <meta name="description" content="Link callback requests to confirmed job IDs to measure rebooking from missed appointments. Includes a worked example and a simple conversion formula.">
+  <link rel="canonical" href="https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/">
+  <meta property="og:title" content="How do you track which missed-appointment callbacks become booked jobs? | Ifedayo Idowu">
+  <meta property="og:description" content="Link callback requests to confirmed job IDs to measure rebooking from missed appointments. Includes a worked example and a simple conversion formula.">
+  <meta property="og:image" content="https://ifedayo-idowu.pages.dev/share-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ifedayo Idowu — DevOps and cloud engineering, web design and development, and missed-lead follow-up from DAYO Revenue Recovery.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Raw_Chrome">
+  <meta name="twitter:image" content="https://ifedayo-idowu.pages.dev/share-image.png">
+  <meta name="twitter:image:alt" content="Ifedayo Idowu — DevOps and cloud engineering, web design and development, and missed-lead follow-up from DAYO Revenue Recovery.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="/project-pages.css">
+  <link rel="stylesheet" href="/question-pages.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/#article",
+          "url": "https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/",
+          "headline": "How do you track which missed-appointment callbacks become booked jobs?",
+          "dateModified": "2026-12-06",
+          "image": "https://ifedayo-idowu.pages.dev/share-image.png",
+          "author": {
+            "@type": "Person",
+            "@id": "https://ifedayo-idowu.pages.dev/#person",
+            "name": "Ifedayo Idowu",
+            "url": "https://ifedayo-idowu.pages.dev/about/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What counts in the callback-to-booking rate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Divide the number of unique eligible callback requests linked to a confirmed booking within your chosen window by the total number of eligible requests in that batch."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I handle duplicate calls?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Combine calls about the same missed appointment under one callback ID. Keep a separate ID for a different appointment or service request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if a confirmed job is later canceled?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Keep the original booking event and record the cancellation separately. If you report bookings still on the schedule, exclude cancellations from that separate count."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does DAYO check which requests became jobs?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DAYO can help set up the queue and decide where to record the linked job ID. Your team checks the scheduler and confirms the booking or later outcome."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar"><div class="frame"><a class="brand" href="/">Ifedayo’s Projects</a><a href="/dayo/">DAYO Revenue Recovery overview</a></div></header>
+  <main class="frame">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Portfolio</a></li><li aria-current="page">Booking attribution</li></ol></nav>
+    <article>
+      <header class="intro">
+        <div class="section-label">Questions / DAYO Revenue Recovery / Booking attribution</div>
+        <h1>How do you track which missed-appointment callbacks become booked jobs?</h1>
+        <p class="lead">Give each callback request from a missed appointment an ID, link it to the original appointment, and attach the new job or appointment ID once the office confirms a booking. Count unique requests, not calls or texts. DAYO Revenue Recovery can help set up the handoff and status tracking; your team confirms the booking in its scheduler.</p>
+        <p class="page-updated">Last updated <time datetime="2026-12-06">6 December 2026</time> · <a href="/about/" rel="author">Ifedayo Idowu</a></p>
+      </header>
+      <div class="content">
+        <div>
+          <section class="card">
+            <h2>Keep the callback and booking linked</h2>
+            <ol class="steps">
+              <li><strong>Log the request.</strong> Store a callback ID, original appointment ID, request date, source, and owner. If the customer calls twice about the same missed appointment, add the second call to the same request.</li>
+              <li><strong>Record the next step.</strong> Mark the request as waiting, attempted, reached, booked, or closed without booking. A voicemail or a customer asking about availability isn’t a booking.</li>
+              <li><strong>Record the confirmed booking.</strong> Add the new job or appointment ID and confirmation date. Keep later cancellations, completed work and paid invoices separate so a booking isn’t mistaken for revenue.</li>
+            </ol>
+          </section>
+          <section class="card">
+            <h2>Example: measure a weekly batch</h2>
+            <p>Five distinct requests arrive from missed appointments in one week. Two are linked to confirmed jobs within 14 days, one customer leaves a voicemail but never confirms, and two requests close without a booking. The 14-day callback-to-booking rate for that week is <strong>2 ÷ 5 = 40%</strong>. This is a made-up example, not a DAYO result.</p>
+            <p>Pick an observation window that fits your business and compare only batches that have had the same time to rebook. If the callback and scheduling tools can’t sync, staff can record the job ID in the callback queue and reconcile the two lists weekly.</p>
+          </section>
+          <section class="card" id="faq">
+            <h2>Frequently asked questions</h2>
+            <div class="faq">
+              <details><summary>What counts in the callback-to-booking rate?</summary><p>Divide the number of unique eligible callback requests linked to a confirmed booking within your chosen window by the total number of eligible requests in that batch.</p></details>
+              <details><summary>How do I handle duplicate calls?</summary><p>Combine calls about the same missed appointment under one callback ID. Keep a separate ID for a different appointment or service request.</p></details>
+              <details><summary>What if a confirmed job is later canceled?</summary><p>Keep the original booking event and record the cancellation separately. If you report bookings still on the schedule, exclude cancellations from that separate count.</p></details>
+              <details><summary>How does DAYO check which requests became jobs?</summary><p>DAYO can help set up the queue and decide where to record the linked job ID. Your team checks the scheduler and confirms the booking or later outcome.</p></details>
+            </div>
+          </section>
+        </div>
+        <aside class="card" aria-labelledby="related-questions">
+          <h2 id="related-questions">Related questions</h2>
+          <ul class="steps">
+            <li><a href="/questions/route-missed-service-calls/">How do you route missed service calls to the right technician?</a></li>
+            <li><a href="/questions/pipedrive-vs-close-service-inquiries/">Pipedrive vs. Close CRM: which is better for capturing service inquiries?</a></li>
+            <li><a href="/questions/missed-lead-follow-up-options/">Missed-lead follow-up: DAYO Revenue Recovery vs an ISA vs DIY CRM</a></li>
+          </ul>
+          <p><a href="/dayo/home-services/">How DAYO helps home-service teams recover missed leads</a></p>
+          <a class="action" href="mailto:meridanconsult@gmail.com?subject=DAYO%20Revenue%20Recovery%20missed-lead%20follow-up">Book a call</a>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer><div class="frame"><a href="/">Back to Ifedayo’s portfolio →</a></div></footer>
+</body>
+</html>
