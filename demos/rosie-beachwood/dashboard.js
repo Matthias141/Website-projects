@@ -7,8 +7,14 @@ const dateTime = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeSty
 const replyStates = new Set(['Replied', 'Consultation booked', 'Listing signed']);
 const terminalStates = new Set(['Listing signed', 'Closed']);
 
+function isFollowUpDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value) || value.startsWith('0000-')) return false;
+  const date = new Date(value);
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value;
+}
+
 function reminder(lead, today) {
-  if (terminalStates.has(lead.status) || !lead.due) return '';
+  if (terminalStates.has(lead.status) || !isFollowUpDate(lead.due)) return '';
   if (lead.due < today) return 'Overdue';
   if (lead.due === today) return 'Due today';
   return `Due ${shortDate.format(new Date(`${lead.due}T00:00:00`))}`;
@@ -31,7 +37,7 @@ function updateSummary(leads) {
   const start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 29);
   const recent = leads.filter(lead => lead.createdAt >= start.getTime() && lead.createdAt <= now.getTime());
   const signed = recent.filter(lead => lead.status === 'Listing signed').length;
-  const due = leads.filter(lead => lead.due && lead.due <= today && !terminalStates.has(lead.status)).length;
+  const due = leads.filter(lead => !terminalStates.has(lead.status) && isFollowUpDate(lead.due) && lead.due <= today).length;
   $('#report-dates').textContent = `${shortDate.format(start)} – ${shortDate.format(now)}`;
   $('#inquiry-count').textContent = recent.length;
   $('#response-time').textContent = responseTime(recent);
@@ -78,13 +84,18 @@ function renderLead(lead) {
   updateLeadSummary(lead, item);
   const form = $('form', item);
   form.elements.status.value = lead.status;
-  form.elements.due.value = lead.due;
+  form.elements.due.value = isFollowUpDate(lead.due) ? lead.due : '';
   form.addEventListener('submit', event => {
     event.preventDefault();
     const result = $('.lead-result', item);
     const values = new FormData(form);
     const nextStatus = values.get('status');
     const due = terminalStates.has(nextStatus) ? '' : values.get('due');
+    if (due !== '' && !isFollowUpDate(due)) {
+      result.textContent = 'Enter a valid follow-up date with a four-digit year.';
+      form.elements.due.focus();
+      return;
+    }
     try {
       const leads = readLeads();
       const current = leads.find(record => record.id === lead.id);

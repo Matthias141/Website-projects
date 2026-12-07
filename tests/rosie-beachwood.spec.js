@@ -84,3 +84,30 @@ test('an inquiry moves from the seller form into follow-up and the 30-day report
   await expect(summary).not.toContainText('Due today');
   await expect(page.locator('#signed-count')).toHaveText('2');
 });
+
+test('invalid follow-up dates cannot be saved and do not break the queue on reload', async ({ page }) => {
+  await page.goto(new URL('/dashboard.html', url).href);
+  const inquiry = page.locator('#inquiry-list details').filter({ hasText: 'Morgan Sample' });
+  const summary = inquiry.locator('summary');
+  await summary.click();
+  const due = inquiry.getByLabel('Next follow-up');
+  await due.evaluate(input => { input.value = '20260-06-15'; });
+  await expect(due).toHaveValue('20260-06-15');
+  await inquiry.getByRole('button', { name: 'Save follow-up' }).click();
+  await expect(inquiry.getByRole('status')).toHaveText('Enter a valid follow-up date with a four-digit year.');
+  await page.reload();
+  await expect(summary).toContainText('Overdue');
+
+  await page.evaluate(() => {
+    const key = 'beachwood-demo-inquiries-v1';
+    const records = JSON.parse(localStorage.getItem(key));
+    records[0].due = '20260-06-15';
+    records[3].due = '2000-02-30';
+    localStorage.setItem(key, JSON.stringify(records));
+  });
+  await page.reload();
+  await expect(page.locator('#inquiry-list details')).toHaveCount(5);
+  await expect(page.locator('#due-count')).toHaveText('0 due or overdue');
+  await summary.click();
+  await expect(due).toHaveValue('');
+});
