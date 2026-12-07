@@ -77,6 +77,8 @@ test('an inquiry moves from the seller form into follow-up and the 30-day report
 
   await status.selectOption('Listing signed');
   await inquiry.getByRole('button', { name: 'Save follow-up' }).click();
+  await expect(inquiry.getByRole('status')).toHaveText('Status saved. No follow-up needed for this inquiry.');
+  await expect(inquiry.getByLabel('Next follow-up')).toHaveValue('');
   await expect(page.locator('#conversion-rate')).toHaveText('33%');
   await expect(queue.getByText('2 due or overdue')).toBeVisible();
   await page.reload();
@@ -109,5 +111,17 @@ test('invalid follow-up dates cannot be saved and do not break the queue on relo
   await expect(page.locator('#inquiry-list details')).toHaveCount(5);
   await expect(page.locator('#due-count')).toHaveText('0 due or overdue');
   await summary.click();
+  await expect(due).toHaveValue('');
+});
+
+test('closing an inquiry reports that its follow-up is not needed', async ({ page }) => {
+  await page.goto(new URL('/dashboard.html', url).href);
+  const inquiry = page.locator('#inquiry-list details').filter({ hasText: 'Morgan Sample' });
+  await inquiry.locator('summary').click();
+  await inquiry.getByRole('combobox', { name: 'Status', exact: true }).selectOption('Closed');
+  const due = inquiry.getByLabel('Next follow-up');
+  await expect(due).not.toHaveValue('');
+  await inquiry.getByRole('button', { name: 'Save follow-up' }).click();
+  await expect(inquiry.getByRole('status')).toHaveText('Status saved. No follow-up needed for this inquiry.');
   await expect(due).toHaveValue('');
 });

@@ -90,7 +90,8 @@ function renderLead(lead) {
     const result = $('.lead-result', item);
     const values = new FormData(form);
     const nextStatus = values.get('status');
-    const due = terminalStates.has(nextStatus) ? '' : values.get('due');
+    const needsFollowUp = !terminalStates.has(nextStatus);
+    const due = needsFollowUp ? values.get('due') : '';
     if (due !== '' && !isFollowUpDate(due)) {
       result.textContent = 'Enter a valid follow-up date with a four-digit year.';
       form.elements.due.focus();
@@ -110,7 +111,9 @@ function renderLead(lead) {
       form.elements.due.value = due;
       updateLeadSummary(current, item);
       updateSummary(leads);
-      result.textContent = 'Follow-up saved. No message was sent.';
+      result.textContent = needsFollowUp
+        ? 'Follow-up saved. No message was sent.'
+        : 'Status saved. No follow-up needed for this inquiry.';
     } catch {
       result.textContent = 'This browser could not save the follow-up.';
     }
