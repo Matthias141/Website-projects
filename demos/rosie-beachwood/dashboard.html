@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Try the Beachwood Court seller inquiry workflow and a sample 30-day report.">
+  <title>Lead Dashboard | Beachwood Court Working Example</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="preview-bar" aria-label="Working example navigation"><div class="wrap"><span>Beachwood Court working example</span><nav aria-label="Example pages"><a href="./">Seller page</a><a href="./discoverability.html">AI discoverability</a></nav></div></aside>
+  <main id="main" class="wrap dashboard">
+    <div class="dashboard-top">
+      <div><p class="kicker">Lake Harmony seller inquiries</p><h1>Lead dashboard</h1><p>See what came in, who needs a follow-up, and what turned into a signed listing.</p></div>
+      <a class="button outline" href="./#inquiry">Try the inquiry form</a>
+    </div>
+    <p class="demo-notice"><strong>Demo data only.</strong> Sample leads and test inquiries stay in this browser. Status changes and due dates do not send emails, texts, or notifications.</p>
+    <p role="status" id="dashboard-status"></p>
+    <section class="report" aria-labelledby="report-heading">
+      <div class="section-line"><div><h2 id="report-heading">30-day report preview</h2><p id="report-dates"></p></div><span class="pill">Illustrative metrics</span></div>
+      <dl class="stats">
+        <div><dt>Inquiries</dt><dd id="inquiry-count">—</dd></div>
+        <div><dt>Avg. first response</dt><dd id="response-time">—</dd></div>
+        <div><dt>Signed listings</dt><dd id="signed-count">—</dd></div>
+        <div><dt>Inquiry-to-signed rate</dt><dd id="conversion-rate">—</dd></div>
+      </dl>
+      <div class="report-sources">
+        <h3>Where inquiries came from</h3><ul id="source-list"></ul>
+        <p>Sources are self-reported. Response time excludes inquiries without a recorded reply. The signed rate uses only inquiries received in this 30-day window.</p>
+      </div>
+    </section>
+    <section class="pipeline" aria-labelledby="pipeline-heading">
+      <div class="section-line"><div><h2 id="pipeline-heading">Inquiry queue</h2><p>Open an inquiry to view the seller’s details or log a next step.</p></div><span id="due-count" class="pill"></span></div>
+      <div id="inquiry-list"></div>
+    </section>
+    <template id="inquiry-template">
+      <details class="lead">
+        <summary><span class="lead-name"></span><span class="lead-source"></span><span class="lead-status"></span><span class="lead-due"></span></summary>
+        <div class="lead-body">
+          <dl>
+            <div><dt>Email</dt><dd class="lead-email"></dd></div>
+            <div><dt>Property</dt><dd class="lead-address"></dd></div>
+            <div><dt>Timeline</dt><dd class="lead-timeline"></dd></div>
+            <div><dt>Received</dt><dd class="lead-received"></dd></div>
+          </dl>
+          <form method="post">
+            <label>Status <select name="status"><option>New</option><option>Replied</option><option>Consultation booked</option><option>Listing signed</option><option>Closed</option></select></label>
+            <label>Next follow-up <input type="date" name="due"></label>
+            <button class="button" type="submit">Save follow-up</button>
+            <p role="status" class="lead-result"></p>
+          </form>
+        </div>
+      </details>
+    </template>
+    <noscript><p>Turn on JavaScript to try the dashboard.</p></noscript>
+  </main>
+  <footer class="site-footer"><div class="wrap"><span>Beachwood Court working example</span><span>Independent demo · Not Rosie’s official website</span></div></footer>
+  <script type="module" src="./dashboard.js"></script>
+</body>
+</html>

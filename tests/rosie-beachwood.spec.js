@@ -1,0 +1,86 @@
+import { test, expect } from '@playwright/test';
+import { createServer } from 'vite';
+import { fileURLToPath } from 'node:url';
+
+const previewRoot = fileURLToPath(new URL('../demos/rosie-beachwood/', import.meta.url));
+let server;
+let url;
+
+test.beforeAll(async () => {
+  url = process.env.BEACHWOOD_DEMO_URL;
+  if (!url) {
+    server = await createServer({
+      root: previewRoot,
+      configFile: false,
+      appType: 'mpa',
+      server: { host: '127.0.0.1', port: 0 },
+    });
+    await server.listen();
+    url = `http://127.0.0.1:${server.httpServer.address().port}`;
+  }
+});
+
+test.afterAll(async () => {
+  await server?.close();
+});
+
+test('seller page references the verified listing and answer-engine preview', async ({ page }) => {
+  await page.goto(url);
+  await expect(page.getByRole('heading', { name: 'Selling your Lake Harmony home?' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'See the original listing and photos' })).toHaveAttribute('href', /^https:\/\/poconorose\.com\/properties\/12-beachwood-court-/);
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow');
+  const schema = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+  expect(schema['@graph'].map(entry => entry['@type'])).toEqual(['RealEstateAgent', 'SingleFamilyResidence', 'FAQPage']);
+
+  await page.getByRole('link', { name: 'AI discoverability' }).click();
+  await expect(page.getByRole('heading', { name: 'Make it easy to connect Rosie to Lake Harmony.' })).toBeVisible();
+  const reference = page.getByRole('link', { name: 'llms.txt-style reference' });
+  await expect(reference).toBeVisible();
+  const llms = await page.request.get(new URL(await reference.getAttribute('href'), page.url()).href);
+  expect(llms.ok()).toBe(true);
+  expect(await llms.text()).toContain('12 Beachwood Court in Lake Harmony, PA 18624');
+});
+
+test('an inquiry moves from the seller form into follow-up and the 30-day report', async ({ page }) => {
+  await page.goto(url);
+  await page.getByRole('link', { name: 'Start a seller inquiry' }).click();
+  await page.getByLabel('Name', { exact: true }).fill('Jamie Example');
+  await page.getByLabel('Email', { exact: true }).fill('jamie@example.com');
+  await page.getByLabel('Property address').fill('123 Fictional Lane');
+  await page.getByLabel('Selling timeline').selectOption('Within 3 months');
+  await page.getByLabel('How did you hear about Rosie?').selectOption('Other');
+  await page.getByRole('button', { name: 'Save demo inquiry' }).click();
+  await expect(page.getByRole('status')).toHaveText('Demo inquiry saved in this browser. Nothing was sent.');
+
+  await page.getByRole('link', { name: 'View your inquiry in the dashboard' }).click();
+  await expect(page.getByRole('heading', { name: '30-day report preview' })).toBeVisible();
+  const queue = page.getByRole('region', { name: 'Inquiry queue' });
+  const summary = queue.locator('summary').filter({ hasText: 'Jamie Example' });
+  await expect(summary).toContainText('Test inquiry · Other');
+  await expect(summary).toContainText('Due today');
+  await expect(page.locator('#inquiry-count')).toHaveText('6');
+  await expect(page.locator('#response-time')).toHaveText('1 hr 30 min');
+  await expect(page.locator('#conversion-rate')).toHaveText('17%');
+  await expect(page.locator('#source-list li').filter({ hasText: 'Other' })).toContainText('1');
+  await expect(queue.getByText('3 due or overdue')).toBeVisible();
+
+  await summary.press('Enter');
+  const inquiry = queue.locator('details').filter({ has: page.locator('summary').filter({ hasText: 'Jamie Example' }) });
+  await expect(inquiry.getByText('123 Fictional Lane')).toBeVisible();
+  const status = inquiry.getByRole('combobox', { name: 'Status', exact: true });
+  await status.selectOption('Replied');
+  await inquiry.getByLabel('Next follow-up').fill('2099-06-15');
+  await inquiry.getByRole('button', { name: 'Save follow-up' }).click();
+  await expect(inquiry.getByRole('status')).toHaveText('Follow-up saved. No message was sent.');
+  await expect(summary).toContainText('Due Jun 15, 2099');
+  await expect(page.locator('#response-time')).toHaveText('1 hr 12 min');
+
+  await status.selectOption('Listing signed');
+  await inquiry.getByRole('button', { name: 'Save follow-up' }).click();
+  await expect(page.locator('#conversion-rate')).toHaveText('33%');
+  await expect(queue.getByText('2 due or overdue')).toBeVisible();
+  await page.reload();
+  await expect(summary).toContainText('Listing signed');
+  await expect(summary).not.toContainText('Due today');
+  await expect(page.locator('#signed-count')).toHaveText('2');
+});
