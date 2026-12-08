@@ -17,7 +17,7 @@ The first visit seeds fictional inquiries relative to that day. Subsequent visit
 
 Direct-upload only this directory to a separate Cloudflare Pages project for the demo; do not deploy it over the portfolio. The preview carries noindex in HTML and the Pages headers. Noindex is not authentication. No production analytics, sitemap submissions, MLS feed, or AI visibility claims are part of the preview. Before a real launch, Rosie would approve the copy and imagery, verify listing and agent details, and confirm the CRM, privacy notice, tracking, and follow-up workflow.
 
-Sources: [official agent profile](https://poconorose.com/about), [brokerage directory profile](https://my.flexmls.com/rosieninman), and [Rosie’s listing](https://poconorose.com/properties/12-beachwood-court-lake-harmony-pa-us-18624-20260928224637259908000000). The reference links provide current price, status, and photos. The lake art is an original illustration, not a photo of the property.
+Sources: [official agent profile](https://poconorose.com/about), [brokerage directory profile](https://my.flexmls.com/rosieninman), and [Rosie’s listing](https://poconorose.com/properties/12-beachwood-court-lake-harmony-pa-us-18624-20260928224637259908000000). The reference links provide current price, status, and photos. The demo uses source-listing photography with its embedded copyright watermark for evaluation only; production use would require Rosie's approval and confirmation of photo usage rights.
 
 ## Pitch angle
 

@@ -7,6 +7,9 @@
   <meta name="description" content="A working seller-page preview for Rosie Bliss Inman, featuring 12 Beachwood Court in Lake Harmony, Pennsylvania.">
   <title>Lake Harmony Home Sellers | Rosie Inman Preview</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="./site.css">
   <script type="application/ld+json">
@@ -64,7 +67,7 @@
   }
   </script>
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
   <aside class="preview-bar" aria-label="Working example navigation">
     <div class="wrap"><span>Beachwood Court working example</span><nav aria-label="Example pages"><a href="./discoverability.html">AI discoverability</a><a href="./dashboard.html">Lead dashboard</a></nav></div>
@@ -73,23 +76,34 @@
     <div class="wrap"><a class="brand" href="./"><img src="./mark.svg" width="37" height="37" alt=""><span>Rosie Inman<small>Smart Way America Realty</small></span></a><a class="button outline" href="#inquiry">Talk about selling</a></div>
   </header>
   <main id="main">
-    <section class="hero wrap">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span></span>Working example for Rosie Inman</p>
-        <p class="kicker">Lake Harmony, Pennsylvania</p>
-        <h1>Selling your Lake Harmony home?</h1>
-        <p class="hero-proof">A seller page, AI-readable proof, and follow-up system in one polished preview.</p>
-        <p class="intro">I’m Rosie Inman, the associate broker who listed 12 Beachwood Court. Let’s talk about what makes your Pocono home stand out and what to get ready before you list it.</p>
-        <div class="hero-actions"><a class="button magnetic" href="#inquiry">Start a seller inquiry</a>
-        <a class="quiet-link" href="#beachwood">See the Beachwood Court example</a></div>
-        <dl class="hero-metrics" aria-label="Working example highlights"><div><dt>3</dt><dd>connected systems</dd></div><div><dt>30</dt><dd>day report preview</dd></div><div><dt>0</dt><dd>real messages sent</dd></div></dl>
+    <section class="hero">
+      <img class="hero-photo" src="./beachwood-hero.webp" alt="12 Beachwood Court illuminated at dusk" width="1536" height="1024" fetchpriority="high">
+      <div class="hero-scrim"></div>
+      <div class="hero-content wrap">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span>Working example for Rosie Inman</p>
+          <p class="kicker">12 Beachwood Court · Lake Harmony, Pennsylvania</p>
+          <h1>Selling your Lake Harmony home?</h1>
+          <p class="hero-proof">A seller page, AI-readable proof, and follow-up system in one polished preview.</p>
+          <p class="intro">I’m Rosie Inman, the associate broker who listed 12 Beachwood Court. Let’s talk about what makes your Pocono home stand out and what to get ready before you list it.</p>
+          <div class="hero-actions"><a class="button magnetic" href="#inquiry">Start a seller inquiry</a>
+          <a class="quiet-link" href="#beachwood">See the Beachwood Court example</a></div>
+        </div>
+        <aside class="hero-card reveal" aria-label="Featured listing proof">
+          <span>Featured proof</span>
+          <strong>12 Beachwood Court</strong>
+          <p>$599,900 · Pending · Listed by Rosie</p>
+          <a href="https://poconorose.com/properties/12-beachwood-court-lake-harmony-pa-us-18624-20260928224637259908000000">View source listing</a>
+        </aside>
       </div>
-      <figure class="hero-art reveal" data-tilt>
-        <img src="./lake.svg" alt="" width="840" height="720" fetchpriority="high">
-        <figcaption>Illustration inspired by the Poconos. Not a property photo.</figcaption>
-        <div class="floating-card ai-card" aria-hidden="true"><span>AI-readable facts</span><strong>Rosie ↔ Lake Harmony</strong></div>
-        <div class="floating-card lead-card" aria-hidden="true"><span>New seller inquiry</span><strong>Follow-up due today</strong></div>
-      </figure>
+    </section>
+    <section class="facts-strip" aria-label="12 Beachwood Court facts">
+      <div class="wrap facts-grid">
+        <div><span>Bedrooms</span><strong>6</strong></div>
+        <div><span>Bathrooms</span><strong>3 full, 1 half</strong></div>
+        <div><span>Living space</span><strong>2,700 sq. ft.</strong></div>
+        <div><span>Positioning</span><strong>Vacation rental or second home</strong></div>
+      </div>
     </section>
     <section class="listing wrap reveal" id="beachwood">
       <div class="listing-copy">
@@ -108,6 +122,10 @@
         <h3>Show buyers how they’d use the home.</h3>
         <p>Beachwood Court’s listing puts the tennis courts and picnic area across the street in context and explains the Big Boulder Lake Club membership opportunity. For your own home, that might mean highlighting a different set of details and verifying what amenities are available to the next owner.</p>
       </div>
+    </section>
+    <section class="gallery wrap reveal" aria-label="Beachwood Court photography">
+      <figure class="gallery-main"><img src="./beachwood-interior.webp" alt="Vaulted living room inside 12 Beachwood Court" width="1200" height="799" loading="lazy"><figcaption>Interior volume, fireplace, and entertaining space.</figcaption></figure>
+      <figure><img src="./beachwood-exterior.webp" alt="Rear exterior and deck at 12 Beachwood Court" width="1200" height="900" loading="lazy"><figcaption>Outdoor space and Pocono setting.</figcaption></figure>
     </section>
     <section class="system wrap reveal" aria-labelledby="system-heading">
       <p class="eyebrow"><span></span>The pitch in one view</p>
