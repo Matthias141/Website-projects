@@ -256,22 +256,22 @@ body:not(.home) .site-header .button.outline, .inquiry-band .button.outline { bo
   padding-block: clamp(3rem, 7vw, 6rem);
   border-top: 1px solid var(--line);
 }
-.agent-photo { position: relative; width: min(100%, 24rem); margin: 0 auto; }
+.agent-photo { position: relative; width: 43vw; max-width: 24rem; margin: 0 auto; }
 .agent-photo::before {
   content: '';
   position: absolute;
-  inset: 1.1rem -1.1rem -1.1rem 1.1rem;
+  inset: -.8rem;
   border: 1px solid rgba(178,138,72,.52);
-  border-radius: 11rem 11rem 1.35rem 1.35rem;
+  border-radius: 50%;
 }
 .agent-photo img {
   position: relative;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
   object-fit: cover;
   object-position: center 30%;
-  border-radius: 11rem 11rem 1.25rem 1.25rem;
+  border-radius: 50%;
   box-shadow: var(--shadow-lg);
 }
 .agent-copy .intro { margin-bottom: 1.45rem; }
