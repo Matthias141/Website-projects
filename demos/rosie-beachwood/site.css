@@ -492,7 +492,9 @@ meter::-moz-meter-bar { background: linear-gradient(90deg, var(--gold), var(--pi
 
 @media (max-width: 31rem) {
   .wrap { width: min(100% - 1.25rem, 78rem); }
-  .preview-bar .wrap { padding-top: .4rem; }
+  .preview-bar .wrap { padding-top: .35rem; }
+  .preview-bar nav { width: 100%; justify-content: space-between; flex-wrap: nowrap; gap: .5rem; }
+  .preview-bar a { min-height: 2rem; font-size: .72rem; white-space: nowrap; }
   .form-grid, .listing-facts, .facts-grid { grid-template-columns: 1fr; }
   .facts-grid div + div { border-left: 0; border-top: 1px solid var(--line); }
   .brand { font-size: 1.05rem; gap: .45rem; }

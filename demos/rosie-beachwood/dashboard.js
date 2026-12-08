@@ -76,7 +76,7 @@ function updateLeadSummary(lead, item) {
 function renderLead(lead) {
   const item = $('#inquiry-template').content.firstElementChild.cloneNode(true);
   $('.lead-name', item).textContent = lead.name;
-  $('.lead-source', item).textContent = `${lead.sample ? 'Sample' : 'Test inquiry'} · ${lead.source}`;
+  $('.lead-source', item).textContent = `${lead.sample ? 'Sample' : 'Preview inquiry'} · ${lead.source}`;
   $('.lead-email', item).textContent = lead.email;
   $('.lead-address', item).textContent = lead.address;
   $('.lead-timeline', item).textContent = lead.timeline;
@@ -128,5 +128,5 @@ try {
   updateSummary(leads);
   $('#inquiry-list').replaceChildren(...leads.sort((a, b) => b.createdAt - a.createdAt).map(renderLead));
 } catch {
-  status.textContent = 'The demo dashboard could not read inquiry data. Check that site storage is enabled.';
+  status.textContent = 'The preview dashboard could not read inquiry data. Check that site storage is enabled.';
 }

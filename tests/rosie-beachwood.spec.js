@@ -42,9 +42,9 @@ test('seller page references the verified listing and answer-engine preview', as
   expect(await llms.text()).toContain('12 Beachwood Court in Lake Harmony, PA 18624');
 
   await page.getByRole('link', { name: 'See the dated evidence.' }).click();
-  await expect(page.getByRole('heading', { name: 'Prove the visibility gap before asking Rosie to believe it.' })).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'ChatGPT knows what matters — but recommends other agents.' })).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Gemini describes the same market — without naming Rosie.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Your local proof is real. AI tools aren’t connecting it to you.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'ChatGPT understands what sellers need — but recommends other agents.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Gemini describes the same market — without naming you.' })).toBeVisible();
   await expect(page.getByAltText('Signed-out ChatGPT answer recommending other Lake Harmony agents')).toBeVisible();
 });
 
@@ -58,14 +58,14 @@ test('an inquiry moves from the seller form into follow-up and the 30-day report
   await page.getByLabel('Property type').selectOption('Short-term rental or investment property');
   await page.getByLabel('How did you hear about Rosie?').selectOption('Other');
   await page.getByLabel('What would help most?').fill('Understand rental potential and what to fix before listing.');
-  await page.getByRole('button', { name: 'Save demo inquiry' }).click();
-  await expect(page.getByRole('status')).toHaveText('Demo inquiry saved in this browser. Nothing was sent.');
+  await page.getByRole('button', { name: 'Save preview inquiry' }).click();
+  await expect(page.getByRole('status')).toHaveText('Preview inquiry saved in this browser. Nothing was sent.');
 
   await page.getByRole('link', { name: 'View your inquiry in the dashboard' }).click();
   await expect(page.getByRole('heading', { name: '30-day report preview' })).toBeVisible();
   const queue = page.getByRole('region', { name: 'Inquiry queue' });
   const summary = queue.locator('summary').filter({ hasText: 'Jamie Example' });
-  await expect(summary).toContainText('Test inquiry · Other');
+  await expect(summary).toContainText('Preview inquiry · Other');
   await expect(summary).toContainText('Due today');
   await expect(page.locator('#inquiry-count')).toHaveText('6');
   await expect(page.locator('#response-time')).toHaveText('1 hr 30 min');

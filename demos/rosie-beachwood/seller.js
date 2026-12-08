@@ -74,10 +74,10 @@ form.addEventListener('submit', event => {
     });
     writeLeads(leads);
     form.reset();
-    result.textContent = 'Demo inquiry saved in this browser. Nothing was sent.';
+    result.textContent = 'Preview inquiry saved in this browser. Nothing was sent.';
     viewDashboard.hidden = false;
   } catch {
-    result.textContent = 'This browser could not save the demo inquiry. Check that site storage is enabled.';
+    result.textContent = 'This browser could not save the preview inquiry. Check that site storage is enabled.';
   }
 });
 
