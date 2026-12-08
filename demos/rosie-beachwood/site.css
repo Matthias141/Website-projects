@@ -256,22 +256,22 @@ body:not(.home) .site-header .button.outline, .inquiry-band .button.outline { bo
   padding-block: clamp(3rem, 7vw, 6rem);
   border-top: 1px solid var(--line);
 }
-.agent-photo { position: relative; width: min(100%, 24rem); margin: 0 auto; }
+.agent-photo { position: relative; width: 43vw; max-width: 24rem; margin: 0 auto; }
 .agent-photo::before {
   content: '';
   position: absolute;
-  inset: 1.1rem -1.1rem -1.1rem 1.1rem;
+  inset: -.8rem;
   border: 1px solid rgba(178,138,72,.52);
-  border-radius: 11rem 11rem 1.35rem 1.35rem;
+  border-radius: 50%;
 }
 .agent-photo img {
   position: relative;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
   object-fit: cover;
   object-position: center 30%;
-  border-radius: 11rem 11rem 1.25rem 1.25rem;
+  border-radius: 50%;
   box-shadow: var(--shadow-lg);
 }
 .agent-copy .intro { margin-bottom: 1.45rem; }
@@ -462,7 +462,7 @@ meter::-moz-meter-bar { background: linear-gradient(90deg, var(--gold), var(--pi
   .js .reveal { opacity: 1; transform: none; }
 }
 
-@media (max-width: 58rem) {
+@media (max-width: 928px) {
   .home .site-header { position: sticky; inset: auto; top: 0; background: #102b24; }
   .hero { margin-top: 0; }
   .listing, .inquiry-layout, .faq, .gallery, .agent-proof, .answer-preview { grid-template-columns: 1fr; }
@@ -478,7 +478,7 @@ meter::-moz-meter-bar { background: linear-gradient(90deg, var(--gold), var(--pi
   .system-grid h3 { margin-top: 2.4rem; }
 }
 
-@media (max-width: 48rem) {
+@media (max-width: 768px) {
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats > div:nth-child(3) { border-inline-start: 0; }
   .stats > div:nth-child(n + 3) { border-top: 1px solid var(--line); }
@@ -486,12 +486,12 @@ meter::-moz-meter-bar { background: linear-gradient(90deg, var(--gold), var(--pi
   .lead-source { grid-row: 2; grid-column: 1; }
 }
 
-@media (max-width: 22rem) {
+@media (max-width: 352px) {
   .credential-grid { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 31rem) {
-  .wrap { width: min(100% - 1.25rem, 78rem); }
+@media (max-width: 496px) {
+  .wrap { width: min(calc(100% - 1.25rem), 78rem); }
   .preview-bar .wrap { padding-top: .35rem; }
   .preview-bar nav { width: 100%; justify-content: space-between; flex-wrap: nowrap; gap: .5rem; }
   .preview-bar a { min-height: 2rem; font-size: .72rem; white-space: nowrap; }
