@@ -374,6 +374,40 @@ code { overflow-wrap: anywhere; color: var(--pine); background: rgba(23,58,49,.0
 .next { margin-top: 2rem; }
 .next .quiet-link { margin-top: 1rem; color: var(--pine); }
 
+.evidence-chain { display: grid; gap: 1.2rem; margin-block: 2.2rem; }
+.evidence-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 1.3rem;
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+.evidence-step { color: var(--gold); font-size: .82rem; font-weight: 820; letter-spacing: .12em; }
+.evidence-card h2 { max-width: 16ch; font-size: clamp(2rem, 3.8vw, 3.25rem); }
+.evidence-card p { max-width: 74ch; color: var(--muted); }
+.evidence-card .quiet-link { color: var(--pine); }
+.evidence-shot { overflow: hidden; margin-top: 1.3rem; border: 1px solid var(--line); border-radius: 1rem; background: white; box-shadow: var(--shadow-sm); }
+.evidence-shot img { width: 100%; height: auto; }
+.evidence-shot figcaption { padding: .75rem .95rem; color: var(--muted); font-size: .82rem; border-top: 1px solid var(--line); }
+.evidence-verdict {
+  margin-block: 2rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 1.35rem;
+  background:
+    radial-gradient(circle at 92% 0%, rgba(228,198,126,.16), transparent 17rem),
+    linear-gradient(145deg, #102b24, #173a31);
+  color: #fffdf6;
+  box-shadow: var(--shadow-lg);
+}
+.evidence-verdict .kicker { color: var(--gold-light); }
+.evidence-verdict h2 { max-width: 15ch; }
+.evidence-verdict p { max-width: 70ch; margin: 0; color: rgba(255,253,246,.78); }
+.measurement { padding-bottom: 1rem; }
+
 .dashboard { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
 .dashboard h1 { font-size: clamp(3rem, 6.5vw, 6rem); }
 .dashboard .kicker { color: var(--gold); }
@@ -438,6 +472,7 @@ meter::-moz-meter-bar { background: linear-gradient(90deg, var(--gold), var(--pi
   .facts-grid div:nth-child(3) { border-left: 0; }
   .facts-grid div:nth-child(n + 3) { border-top: 1px solid var(--line); }
   .system-grid, .roadmap-grid { grid-template-columns: 1fr; }
+  .evidence-card { grid-template-columns: 1fr; }
   .roadmap-grid::before { display: none; }
   .system-grid article { min-height: 14rem; }
   .system-grid h3 { margin-top: 2.4rem; }

@@ -40,6 +40,12 @@ test('seller page references the verified listing and answer-engine preview', as
   const llms = await page.request.get(new URL(await reference.getAttribute('href'), page.url()).href);
   expect(llms.ok()).toBe(true);
   expect(await llms.text()).toContain('12 Beachwood Court in Lake Harmony, PA 18624');
+
+  await page.getByRole('link', { name: 'See the dated evidence.' }).click();
+  await expect(page.getByRole('heading', { name: 'Prove the visibility gap before asking Rosie to believe it.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'ChatGPT knows what matters — but recommends other agents.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Gemini describes the same market — without naming Rosie.' })).toBeVisible();
+  await expect(page.getByAltText('Signed-out ChatGPT answer recommending other Lake Harmony agents')).toBeVisible();
 });
 
 test('an inquiry moves from the seller form into follow-up and the 30-day report', async ({ page }) => {

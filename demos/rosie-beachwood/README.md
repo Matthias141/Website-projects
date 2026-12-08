@@ -9,7 +9,7 @@ npm run test:e2e -- tests/rosie-beachwood.spec.js
 
 1. Open the seller inquiry form. Enter fictional details and pick a source.
 2. Save the inquiry and open the dashboard **in the same browser and origin**. Expand the new inquiry, change the status or follow-up date, and save. The report and reminders update as you go.
-3. Open **AI discoverability** to see how the seller-page facts, official sources, structured data, seller FAQ, and desired answer-engine output fit together.
+3. Open **AI discoverability** to see how the seller-page facts, official sources, structured data, seller FAQ, and desired answer-engine output fit together. Open **Proof** for the dated ChatGPT/Gemini visibility evidence and the measurement plan.
 
 The first visit seeds fictional inquiries relative to that day. Subsequent visits keep their dates and edits. Clear site data to reset. The report includes the current day and previous 29 calendar days; response time is based on the first time a reply, consultation, or signed listing is recorded. Sources come from the form, not referrer analytics. Nothing is sent and nothing is shared across browsers. This does not connect to a CRM or deliver email, text, or reminder notifications.
 
