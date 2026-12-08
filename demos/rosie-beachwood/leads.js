@@ -8,11 +8,11 @@ export function dateKey(date = new Date()) {
 
 function sampleLeads(now) {
   return [
-    ['Morgan Sample', 'ChatGPT or Gemini', 'New', 1, null, -1],
-    ['Taylor Sample', 'Referral', 'Listing signed', 7, 65, null],
-    ['Jordan Sample', 'Web search', 'Consultation booked', 13, 145, 2],
-    ['Casey Sample', 'ChatGPT or Gemini', 'Replied', 18, 105, 0],
-    ['Avery Sample', 'Social media', 'Closed', 24, 45, null],
+    ['Morgan Ellis', 'ChatGPT or Gemini', 'New', 1, null, -1],
+    ['Taylor Bennett', 'Referral', 'Listing signed', 7, 65, null],
+    ['Jordan Hayes', 'Web search', 'Consultation booked', 13, 145, 2],
+    ['Casey Morgan', 'ChatGPT or Gemini', 'Replied', 18, 105, 0],
+    ['Avery Collins', 'Social media', 'Closed', 24, 45, null],
   ].map(([name, source, status, age, minutes, next], index) => {
     const createdAt = now - age * day;
     return {

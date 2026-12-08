@@ -26,14 +26,14 @@ test.afterAll(async () => {
 
 test('seller page references the verified listing and answer-engine preview', async ({ page }) => {
   await page.goto(url);
-  await expect(page.getByRole('heading', { name: 'Selling your Lake Harmony home?' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'A clearer way to reach Lake Harmony sellers.' })).toBeVisible();
   await expect(page.getByRole('link', { name: 'See the original listing and photos' })).toHaveAttribute('href', /^https:\/\/poconorose\.com\/properties\/12-beachwood-court-/);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow');
   const schema = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
   expect(schema['@graph'].map(entry => entry['@type'])).toEqual(['RealEstateAgent', 'SingleFamilyResidence', 'FAQPage']);
 
   await page.getByRole('link', { name: 'AI discoverability' }).click();
-  await expect(page.getByRole('heading', { name: 'Make it easy to connect Rosie to Lake Harmony.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Make it easy for AI tools to connect you to Lake Harmony.' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'What an answer engine could responsibly say' })).toBeVisible();
   const reference = page.getByRole('link', { name: 'llms.txt-style reference' });
   await expect(reference).toBeVisible();
@@ -50,7 +50,7 @@ test('seller page references the verified listing and answer-engine preview', as
 
 test('an inquiry moves from the seller form into follow-up and the 30-day report', async ({ page }) => {
   await page.goto(url);
-  await page.getByRole('link', { name: 'Start a seller inquiry' }).click();
+  await page.getByRole('link', { name: 'View inquiry flow' }).click();
   await page.getByLabel('Name', { exact: true }).fill('Jamie Example');
   await page.getByLabel('Email', { exact: true }).fill('jamie@example.com');
   await page.getByLabel('Property address').fill('123 Fictional Lane');
@@ -100,7 +100,7 @@ test('an inquiry moves from the seller form into follow-up and the 30-day report
 
 test('invalid follow-up dates cannot be saved and do not break the queue on reload', async ({ page }) => {
   await page.goto(new URL('/dashboard.html', url).href);
-  const inquiry = page.locator('#inquiry-list details').filter({ hasText: 'Morgan Sample' });
+  const inquiry = page.locator('#inquiry-list details').filter({ hasText: 'Morgan Ellis' });
   const summary = inquiry.locator('summary');
   await summary.click();
   const due = inquiry.getByLabel('Next follow-up');
@@ -127,7 +127,7 @@ test('invalid follow-up dates cannot be saved and do not break the queue on relo
 
 test('closing an inquiry reports that its follow-up is not needed', async ({ page }) => {
   await page.goto(new URL('/dashboard.html', url).href);
-  const inquiry = page.locator('#inquiry-list details').filter({ hasText: 'Morgan Sample' });
+  const inquiry = page.locator('#inquiry-list details').filter({ hasText: 'Morgan Ellis' });
   await inquiry.locator('summary').click();
   await inquiry.getByRole('combobox', { name: 'Status', exact: true }).selectOption('Closed');
   const due = inquiry.getByLabel('Next follow-up');
