@@ -112,7 +112,7 @@ test('invalid follow-up dates cannot be saved and do not break the queue on relo
   await expect(summary).toContainText('Overdue');
 
   await page.evaluate(() => {
-    const key = 'beachwood-demo-inquiries-v1';
+    const key = 'beachwood-preview-inquiries-v1';
     const records = JSON.parse(localStorage.getItem(key));
     records[0].due = '20260-06-15';
     records[3].due = '2000-02-30';
