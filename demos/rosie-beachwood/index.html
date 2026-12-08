@@ -7,6 +7,7 @@
   <meta name="description" content="A working seller-page preview for Rosie Bliss Inman, featuring 12 Beachwood Court in Lake Harmony, Pennsylvania.">
   <title>Lake Harmony Home Sellers | Rosie Inman Preview</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="./site.css">
   <script type="application/ld+json">
   {
@@ -73,20 +74,25 @@
   </header>
   <main id="main">
     <section class="hero wrap">
-      <div class="hero-copy">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span>Working example for Rosie Inman</p>
         <p class="kicker">Lake Harmony, Pennsylvania</p>
         <h1>Selling your Lake Harmony home?</h1>
+        <p class="hero-proof">A seller page, AI-readable proof, and follow-up system in one polished preview.</p>
         <p class="intro">I’m Rosie Inman, the associate broker who listed 12 Beachwood Court. Let’s talk about what makes your Pocono home stand out and what to get ready before you list it.</p>
-        <a class="button" href="#inquiry">Start a seller inquiry</a>
-        <a class="quiet-link" href="#beachwood">See the Beachwood Court example</a>
+        <div class="hero-actions"><a class="button magnetic" href="#inquiry">Start a seller inquiry</a>
+        <a class="quiet-link" href="#beachwood">See the Beachwood Court example</a></div>
+        <dl class="hero-metrics" aria-label="Working example highlights"><div><dt>3</dt><dd>connected systems</dd></div><div><dt>30</dt><dd>day report preview</dd></div><div><dt>0</dt><dd>real messages sent</dd></div></dl>
       </div>
-      <figure class="hero-art">
+      <figure class="hero-art reveal" data-tilt>
         <img src="./lake.svg" alt="" width="840" height="720" fetchpriority="high">
         <figcaption>Illustration inspired by the Poconos. Not a property photo.</figcaption>
+        <div class="floating-card ai-card" aria-hidden="true"><span>AI-readable facts</span><strong>Rosie ↔ Lake Harmony</strong></div>
+        <div class="floating-card lead-card" aria-hidden="true"><span>New seller inquiry</span><strong>Follow-up due today</strong></div>
       </figure>
     </section>
-    <section class="listing wrap" id="beachwood">
-      <div>
+    <section class="listing wrap reveal" id="beachwood">
+      <div class="listing-copy">
         <p class="kicker">Featured listing example</p>
         <h2>12 Beachwood Court</h2>
         <p class="address">Lake Harmony, PA 18624</p>
@@ -103,6 +109,15 @@
         <p>Beachwood Court’s listing puts the tennis courts and picnic area across the street in context and explains the Big Boulder Lake Club membership opportunity. For your own home, that might mean highlighting a different set of details and verifying what amenities are available to the next owner.</p>
       </div>
     </section>
+    <section class="system wrap reveal" aria-labelledby="system-heading">
+      <p class="eyebrow"><span></span>The pitch in one view</p>
+      <h2 id="system-heading">Not just a prettier page. A seller conversion system.</h2>
+      <div class="system-grid">
+        <article><span class="step">01</span><h3>Be discoverable</h3><p>Structured facts connect Rosie, Smart Way America Realty, Lake Harmony, and a verifiable local listing for answer engines.</p><a href="./discoverability.html">Open the AI layer</a></article>
+        <article><span class="step">02</span><h3>Convert sellers</h3><p>The page gives cautious sellers a low-friction way to start a conversation while keeping Rosie’s direct contact details visible.</p><a href="#inquiry">Try the inquiry form</a></article>
+        <article><span class="step">03</span><h3>Prove follow-up</h3><p>Inquiries move into a pipeline with next steps, source tracking, response-time measurement, and a 30-day report.</p><a href="./dashboard.html">Open the dashboard</a></article>
+      </div>
+    </section>
     <section class="inquiry-band" id="inquiry">
       <div class="wrap inquiry-layout">
         <div>
@@ -111,7 +126,7 @@
           <p class="intro">Thinking about selling this season or just getting your bearings? Start with the address and where you are in the process.</p>
           <p class="contact"><strong>Contact Rosie directly outside this demo</strong><br><a href="mailto:rosie@poconorose.com">rosie@poconorose.com</a> <span aria-hidden="true">/</span> <a href="tel:+19173709791">(917) 370-9791</a></p>
         </div>
-        <form id="seller-form" method="post" aria-describedby="form-note">
+        <form id="seller-form" class="reveal" method="post" aria-describedby="form-note">
           <p id="form-note" class="form-note"><strong>Try the demo:</strong> Use fictional contact details. Nothing is sent to Rosie; entries are saved in this browser only.</p>
           <fieldset disabled>
             <div class="form-grid">
@@ -129,7 +144,7 @@
         </form>
       </div>
     </section>
-    <section class="faq wrap">
+    <section class="faq wrap reveal">
       <h2>Questions Lake Harmony sellers ask</h2>
       <div>
         <details><summary>Who is Rosie Inman?</summary><p>Rosie Bliss Inman is an associate broker with Smart Way America Realty. She is the listing agent for 12 Beachwood Court, a home in Lake Harmony, Pennsylvania.</p></details>

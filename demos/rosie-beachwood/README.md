@@ -19,9 +19,13 @@ Direct-upload only this directory to a separate Cloudflare Pages project for the
 
 Sources: [official agent profile](https://poconorose.com/about), [brokerage directory profile](https://my.flexmls.com/rosieninman), and [Rosie’s listing](https://poconorose.com/properties/12-beachwood-court-lake-harmony-pa-us-18624-20260928224637259908000000). The reference links provide current price, status, and photos. The lake art is an original illustration, not a photo of the property.
 
+## Pitch angle
+
+The demo is not pitched as a website makeover. It is a working seller-acquisition system in miniature: make Rosie easier for answer engines to connect with Lake Harmony, convert cautious sellers through a dedicated page, then prove what happened with inquiry sources, follow-up state, response time, and a 30-day report. The call to action is a 15-minute conversation about what the production version would look like on PoconoRose.com.
+
 ## Design references
 
-The design uses the local Frontend Design, Adapt, Accessibility, and Design Review guides. Behance references used for direction, not as assets:
+The redesign applies the stored Beautiful Shadows, Accessibility, Emil Design Engineering, Better Interface, Interaction Design, Frontend Design, Apple Design, Adapt, Impeccable, UI UX Pro Max, Hallmark, DESIGN.md, and shadcn guidance as local design constraints: editorial hierarchy, refined layered depth, visible focus states, reduced-motion support, responsive adaptation, restrained ornament, and small interactions that explain system state. Behance references used for direction, not as assets:
 
 - [Xenia Hirmer](https://www.behance.net/gallery/139188603/Xenia-Hirmer-Brand-Identity-Website): an individual agent’s identity can carry the page instead of an oversized brokerage logo.
 - [Sumavske Strane](https://www.behance.net/gallery/78915905/Sumavske-Strane-Brand-Digital-Communication): geography can lead the identity of a housing project.
