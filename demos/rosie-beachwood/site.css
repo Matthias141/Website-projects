@@ -508,6 +508,8 @@ meter::-moz-meter-bar { background: linear-gradient(90deg, var(--gold), var(--pi
   .hero .eyebrow { display: none; }
   .hero .kicker { letter-spacing: .09em; }
   .gallery figure, .gallery-main { min-height: 19rem; }
-  .agent-photo { width: min(82%, 18rem); }
+  .agent-photo { width: min(48%, 10.5rem); }
+  .agent-photo::before { inset: .55rem -.55rem -.55rem .55rem; border-radius: 50%; }
+  .agent-photo img { aspect-ratio: 1; border-radius: 50%; object-position: center 28%; }
   .agent-proof, .seller-roadmap { padding-block: 3.5rem; }
 }
