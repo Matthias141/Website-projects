@@ -76,7 +76,7 @@ function updateLeadSummary(lead, item) {
 function renderLead(lead) {
   const item = $('#inquiry-template').content.firstElementChild.cloneNode(true);
   $('.lead-name', item).textContent = lead.name;
-  $('.lead-source', item).textContent = `${lead.sample ? 'Sample' : 'Preview inquiry'} · ${lead.source}`;
+  $('.lead-source', item).textContent = `${lead.sample ? 'Example inquiry' : 'Preview inquiry'} · ${lead.source}`;
   $('.lead-email', item).textContent = lead.email;
   $('.lead-address', item).textContent = lead.address;
   $('.lead-timeline', item).textContent = lead.timeline;
