@@ -34,6 +34,7 @@ test('seller page references the verified listing and answer-engine preview', as
 
   await page.getByRole('link', { name: 'AI discoverability' }).click();
   await expect(page.getByRole('heading', { name: 'Make it easy to connect Rosie to Lake Harmony.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'What an answer engine could responsibly say' })).toBeVisible();
   const reference = page.getByRole('link', { name: 'llms.txt-style reference' });
   await expect(reference).toBeVisible();
   const llms = await page.request.get(new URL(await reference.getAttribute('href'), page.url()).href);
@@ -48,7 +49,9 @@ test('an inquiry moves from the seller form into follow-up and the 30-day report
   await page.getByLabel('Email', { exact: true }).fill('jamie@example.com');
   await page.getByLabel('Property address').fill('123 Fictional Lane');
   await page.getByLabel('Selling timeline').selectOption('Within 3 months');
+  await page.getByLabel('Property type').selectOption('Short-term rental or investment property');
   await page.getByLabel('How did you hear about Rosie?').selectOption('Other');
+  await page.getByLabel('What would help most?').fill('Understand rental potential and what to fix before listing.');
   await page.getByRole('button', { name: 'Save demo inquiry' }).click();
   await expect(page.getByRole('status')).toHaveText('Demo inquiry saved in this browser. Nothing was sent.');
 
@@ -67,6 +70,8 @@ test('an inquiry moves from the seller form into follow-up and the 30-day report
   await summary.press('Enter');
   const inquiry = queue.locator('details').filter({ has: page.locator('summary').filter({ hasText: 'Jamie Example' }) });
   await expect(inquiry.getByText('123 Fictional Lane')).toBeVisible();
+  await expect(inquiry.getByText('Short-term rental or investment property')).toBeVisible();
+  await expect(inquiry.getByText('Understand rental potential and what to fix before listing.')).toBeVisible();
   const status = inquiry.getByRole('combobox', { name: 'Status', exact: true });
   await status.selectOption('Replied');
   await inquiry.getByLabel('Next follow-up').fill('2099-06-15');

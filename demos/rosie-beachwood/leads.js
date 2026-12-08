@@ -22,6 +22,8 @@ function sampleLeads(now) {
       email: `${name.split(' ')[0].toLowerCase()}@example.com`,
       address: `${100 + index} Example Lane`,
       timeline: '3–6 months',
+      propertyType: index % 2 ? 'Second or vacation home' : 'Short-term rental or investment property',
+      goal: index % 2 ? 'Understand timing and what to prepare before listing.' : 'Understand rental potential and buyer positioning.',
       source,
       status,
       createdAt,

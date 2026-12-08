@@ -25,7 +25,10 @@
         "email": "rosie@poconorose.com",
         "telephone": "+1-917-370-9791",
         "parentOrganization": { "@type": "Organization", "name": "Smart Way America Realty" },
-        "areaServed": { "@type": "Place", "name": "Lake Harmony, Pennsylvania" }
+        "areaServed": { "@type": "Place", "name": "Lake Harmony, Pennsylvania" },
+        "sameAs": ["https://poconorose.com/about", "https://poconorose.com/testimonials"],
+        "description": "Rosie Bliss Inman is an associate broker with Smart Way America Realty who has worked in real estate since 2005. She serves Lake Harmony and the Poconos, with expertise in short-term rentals, investment properties, renovation, design, and seller preparation.",
+        "knowsAbout": ["Lake Harmony real estate", "Pocono vacation homes", "short-term rental acquisition and resale", "seller preparation", "interior design and renovation positioning"]
       },
       {
         "@type": "SingleFamilyResidence",
@@ -128,6 +131,34 @@
       <figure class="gallery-main"><img src="./beachwood-interior.webp" alt="Vaulted living room inside 12 Beachwood Court" width="1200" height="799" loading="lazy"><figcaption>Interior volume, fireplace, and entertaining space.</figcaption></figure>
       <figure><img src="./beachwood-exterior.webp" alt="Rear exterior and deck at 12 Beachwood Court" width="1200" height="900" loading="lazy"><figcaption>Outdoor space and Pocono setting.</figcaption></figure>
     </section>
+    <section class="agent-proof wrap reveal" aria-labelledby="agent-heading">
+      <figure class="agent-photo"><img src="./rosie-inman.webp" alt="Rosie Inman" width="900" height="900" loading="lazy"></figure>
+      <div class="agent-copy">
+        <p class="kicker">Verified expertise</p>
+        <h2 id="agent-heading">The person sellers would actually meet.</h2>
+        <p class="intro">Rosie has worked in real estate since 2005 and is licensed in New York and Pennsylvania. Her official bio emphasizes short-term rental acquisition and resale, investment-property positioning, negotiation, and the design or renovation choices that can change how a home comes to market.</p>
+        <div class="credential-grid" aria-label="Rosie Inman credentials">
+          <div><span>Since</span><strong>2005</strong></div>
+          <div><span>Licenses</span><strong>NY + PA</strong></div>
+          <div><span>Focus</span><strong>Vacation rentals + investment properties</strong></div>
+          <div><span>Seller edge</span><strong>Design, staging, and renovation guidance</strong></div>
+        </div>
+        <blockquote class="testimonial">
+          <p>“Rosie is professional, has a great sense of urgency, gives solid, proven advice, is clear on the market, has an admirable ability to negotiate where everyone is happy, and, frankly, is just a real joy to work with.”</p>
+          <cite>Scootera · <a href="https://poconorose.com/testimonials">official testimonials</a></cite>
+        </blockquote>
+        <a class="quiet-link" href="https://poconorose.com/about">Read Rosie’s official bio</a>
+      </div>
+    </section>
+    <section class="seller-roadmap wrap reveal" aria-labelledby="roadmap-heading">
+      <p class="kicker">The seller journey</p>
+      <h2 id="roadmap-heading">Give cautious owners a next step before they’re ready to list.</h2>
+      <div class="roadmap-grid">
+        <article><span>01</span><h3>Position the property</h3><p>Clarify whether the home should speak to second-home buyers, vacation-rental investors, or year-round owners before choosing the marketing angle.</p></article>
+        <article><span>02</span><h3>Prepare what matters</h3><p>Use Rosie’s design and renovation perspective to separate worthwhile improvements from work that won’t change buyer perception.</p></article>
+        <article><span>03</span><h3>Launch and measure</h3><p>Connect the approved seller page to real inquiries, source tracking, follow-up dates, response time, and a report Rosie can review every month.</p></article>
+      </div>
+    </section>
     <section class="system wrap reveal" aria-labelledby="system-heading">
       <p class="eyebrow"><span></span>The pitch in one view</p>
       <h2 id="system-heading">Not just a prettier page. A seller conversion system.</h2>
@@ -153,7 +184,9 @@
               <label>Email <input name="email" type="email" required maxlength="160" placeholder="jamie@example.com"></label>
               <label>Property address <input name="address" required maxlength="140" placeholder="123 Example Lane"></label>
               <label>Selling timeline <select name="timeline" required><option value="">Select a timeline</option><option>Within 3 months</option><option>3–6 months</option><option>6+ months</option><option>Just exploring</option></select></label>
+              <label>Property type <select name="propertyType"><option>Not sure yet</option><option>Primary home</option><option>Second or vacation home</option><option>Short-term rental or investment property</option><option>Land or other property</option></select></label>
               <label class="full">How did you hear about Rosie? <select name="source"><option>Not provided</option><option>ChatGPT or Gemini</option><option>Web search</option><option>Referral</option><option>Social media</option><option>Other</option></select></label>
+              <label class="full">What would help most? <textarea name="goal" rows="3" maxlength="280" placeholder="Example: understand pricing, rental potential, or what to fix before listing"></textarea></label>
             </div>
             <button class="button" type="submit">Save demo inquiry</button>
           </fieldset>

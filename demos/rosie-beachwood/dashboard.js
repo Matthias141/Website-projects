@@ -80,6 +80,8 @@ function renderLead(lead) {
   $('.lead-email', item).textContent = lead.email;
   $('.lead-address', item).textContent = lead.address;
   $('.lead-timeline', item).textContent = lead.timeline;
+  $('.lead-property-type', item).textContent = lead.propertyType || 'Not provided';
+  $('.lead-goal', item).textContent = lead.goal || 'Not provided';
   $('.lead-received', item).textContent = dateTime.format(lead.createdAt);
   updateLeadSummary(lead, item);
   const form = $('form', item);

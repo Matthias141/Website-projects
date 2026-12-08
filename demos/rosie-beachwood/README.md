@@ -9,7 +9,7 @@ npm run test:e2e -- tests/rosie-beachwood.spec.js
 
 1. Open the seller inquiry form. Enter fictional details and pick a source.
 2. Save the inquiry and open the dashboard **in the same browser and origin**. Expand the new inquiry, change the status or follow-up date, and save. The report and reminders update as you go.
-3. Open **AI discoverability** to see how the seller-page facts, official sources, structured data, and seller FAQ fit together.
+3. Open **AI discoverability** to see how the seller-page facts, official sources, structured data, seller FAQ, and desired answer-engine output fit together.
 
 The first visit seeds fictional inquiries relative to that day. Subsequent visits keep their dates and edits. Clear site data to reset. The report includes the current day and previous 29 calendar days; response time is based on the first time a reply, consultation, or signed listing is recorded. Sources come from the form, not referrer analytics. Nothing is sent and nothing is shared across browsers. This does not connect to a CRM or deliver email, text, or reminder notifications.
 
@@ -17,11 +17,11 @@ The first visit seeds fictional inquiries relative to that day. Subsequent visit
 
 Direct-upload only this directory to a separate Cloudflare Pages project for the demo; do not deploy it over the portfolio. The preview carries noindex in HTML and the Pages headers. Noindex is not authentication. No production analytics, sitemap submissions, MLS feed, or AI visibility claims are part of the preview. Before a real launch, Rosie would approve the copy and imagery, verify listing and agent details, and confirm the CRM, privacy notice, tracking, and follow-up workflow.
 
-Sources: [official agent profile](https://poconorose.com/about), [brokerage directory profile](https://my.flexmls.com/rosieninman), and [Rosie’s listing](https://poconorose.com/properties/12-beachwood-court-lake-harmony-pa-us-18624-20260928224637259908000000). The reference links provide current price, status, and photos. The demo uses source-listing photography with its embedded copyright watermark for evaluation only; production use would require Rosie's approval and confirmation of photo usage rights.
+Sources: [official agent profile](https://poconorose.com/about), [official testimonials](https://poconorose.com/testimonials), [brokerage directory profile](https://my.flexmls.com/rosieninman), and [Rosie’s listing](https://poconorose.com/properties/12-beachwood-court-lake-harmony-pa-us-18624-20260928224637259908000000). The reference links provide current price, status, and photos. The demo uses source-listing photography with its embedded copyright watermark and Rosie's official profile headshot for evaluation only; production use would require Rosie's approval and confirmation of photo usage rights.
 
 ## Pitch angle
 
-The demo is not pitched as a website makeover. It is a working seller-acquisition system in miniature: make Rosie easier for answer engines to connect with Lake Harmony, convert cautious sellers through a dedicated page, then prove what happened with inquiry sources, follow-up state, response time, and a 30-day report. The call to action is a 15-minute conversation about what the production version would look like on PoconoRose.com.
+The demo is not pitched as a website makeover. It is a working seller-acquisition system in miniature: make Rosie easier for answer engines to connect with Lake Harmony, establish why sellers should trust her local and short-term-rental experience, convert cautious owners through a dedicated page, then prove what happened with inquiry quality, sources, follow-up state, response time, and a 30-day report. The call to action is a 15-minute conversation about what the production version would look like on PoconoRose.com.
 
 ## Design references
 
