@@ -22,6 +22,55 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
   <link rel="stylesheet" href="/project-pages.css">
+  <style>
+    .lead-estimate-layout {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+      align-items: start;
+    }
+    .lead-estimate-inputs {
+      min-inline-size: 0;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+    .lead-estimate-inputs legend { padding: 0; font-weight: 700; }
+    .lead-estimate-inputs label { display: block; margin-top: .55rem; }
+    .lead-estimate-inputs input {
+      display: block;
+      width: 100%;
+      min-height: 44px;
+      padding: .4rem .65rem;
+      margin-top: .2rem;
+      border: 1px solid #757575;
+      border-radius: 0;
+      background: #fff;
+      color: var(--ink);
+      font: 1rem/1.4 var(--mono);
+    }
+    .lead-estimate-inputs input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+    .lead-estimate-inputs input[aria-invalid="true"] { border-color: #a22621; }
+    .lead-estimate-summary {
+      padding: 1rem;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--accent);
+      background: #fff;
+      overflow-wrap: anywhere;
+    }
+    .lead-estimate-summary h3 { color: var(--muted); font: .875rem/1.4 var(--mono); }
+    .lead-estimate-summary h3 + .lead-estimate-amount {
+      margin-top: .4rem;
+      font-size: clamp(1.6rem, 4vw, 2.65rem);
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .lead-estimate-summary .lead-estimate-amount[data-error] { font-size: 1rem; line-height: 1.45; }
+    .lead-estimate-summary > p { margin-top: .8rem; }
+    .lead-estimate-formula { color: var(--muted); }
+  </style>
+  <script src="/dayo/missed-lead-calculator.js" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -208,13 +257,34 @@
           <h3>Example: a listing inquiry after hours</h3>
           <p>A buyer requests a showing from a listing page. The request goes to the agent, who confirms availability and records whether the showing was booked. If the buyer later closes on a property, the agent can record that separately.</p>
         </section>
-        <section class="card">
-          <h2>What could one missed lead be worth?</h2>
-          <p><strong>Illustrative examples only:</strong> These are not client results, typical outcomes, or forecasts. A missed inquiry may never turn into paid work.</p>
-          <ul class="steps">
-            <li><strong>Real estate:</strong> Local median sale price × 2.5% for one side. At an illustrative local median of $400,000, that’s $10,000 in gross commission if the sale closes, before splits and costs. Actual commissions are negotiable.</li>
-            <li><strong>Auto repair:</strong> One recovered job × an illustrative average ticket of $450–$612 = $450–$612 in gross sales if the job is completed and paid. That’s not profit. Substitute your shop’s own average ticket.</li>
-          </ul>
+        <section class="card" id="missed-lead-calculator" aria-labelledby="missed-lead-heading">
+          <h2 id="missed-lead-heading">Missed-lead calculator</h2>
+          <p>Estimate what your missed inquiries could be worth if some turned into paid work. The starting assumptions are illustrative, not typical results or a forecast.</p>
+          <div class="lead-estimate-layout">
+            <fieldset class="lead-estimate-inputs" hidden>
+              <legend>Your assumptions</legend>
+              <label for="lead-inquiries">Monthly inquiries
+                <input id="lead-inquiries" type="number" inputmode="numeric" min="0" step="1" value="40" required>
+              </label>
+              <label for="lead-missed">Share of inquiries missed (%)
+                <input id="lead-missed" type="number" inputmode="decimal" min="0" max="100" step=".01" value="25" required>
+              </label>
+              <label for="lead-close">Close rate on missed leads (%)
+                <input id="lead-close" type="number" inputmode="decimal" min="0" max="100" step=".01" value="30" required>
+              </label>
+              <label for="lead-job-value">Average value per paid job (USD)
+                <input id="lead-job-value" type="number" inputmode="decimal" min="0" step=".01" value="1500" required>
+              </label>
+            </fieldset>
+            <div class="lead-estimate-summary">
+              <div aria-live="polite" aria-atomic="true">
+                <h3>Estimated monthly gross revenue</h3>
+                <p class="lead-estimate-amount" id="lead-estimate-amount">$4,500</p>
+              </div>
+              <p class="lead-estimate-formula" id="lead-estimate-formula">40 inquiries × 25% missed × 30% close × $1,500 per paid job</p>
+              <p><strong>Gross revenue is not profit.</strong> Profit depends on your costs and margins. DAYO does not guarantee you’ll recover any of this revenue.</p>
+            </div>
+          </div>
         </section>
         <section class="card" id="faq">
           <h2>Frequently asked questions</h2>
