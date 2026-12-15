@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAYO — AI Visibility Infrastructure</title>
+<meta name="robots" content="noindex">
+<style>
+:root { --bg:#0a0c10; --panel:#11141b; --border:#232a35; --text:#eef2f6; --dim:#98a2ae; --gold:#c9a86a; --gold-dim:#8a744a; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { height:100%; }
+body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; overflow:hidden; }
+.slide { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; padding:6vh 8vw; opacity:0; pointer-events:none; transition:opacity .35s ease; overflow-y:auto; }
+.slide.active { opacity:1; pointer-events:auto; }
+.kicker { color:var(--gold); font-size:clamp(.65rem,1.4vw,.8rem); letter-spacing:.22em; text-transform:uppercase; margin-bottom:1.2rem; font-weight:600; }
+h1 { font-size:clamp(2.2rem,6vw,4.2rem); line-height:1.05; font-weight:700; letter-spacing:-.02em; }
+h2 { font-size:clamp(1.6rem,4.2vw,2.9rem); line-height:1.12; font-weight:700; letter-spacing:-.015em; max-width:20ch; }
+.body { margin-top:1.6rem; font-size:clamp(1rem,2.1vw,1.3rem); line-height:1.55; color:var(--dim); max-width:56ch; }
+.body strong, .body b { color:var(--text); font-weight:600; }
+.bignum { font-size:clamp(3.2rem,9vw,6.5rem); font-weight:750; color:var(--gold); letter-spacing:-.03em; line-height:1; }
+.bigsub { margin-top:.6rem; font-size:clamp(1rem,2vw,1.25rem); color:var(--text); max-width:34ch; line-height:1.4; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:1.4rem 2.5rem; margin-top:1.8rem; max-width:62ch; }
+.grid3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:1.2rem; margin-top:1.8rem; max-width:70ch; }
+.cell .n { font-size:clamp(1.7rem,3.6vw,2.6rem); font-weight:700; color:var(--gold); letter-spacing:-.02em; }
+.cell .d { margin-top:.3rem; font-size:clamp(.82rem,1.5vw,.95rem); color:var(--dim); line-height:1.45; }
+ul.pts { margin-top:1.6rem; list-style:none; max-width:56ch; }
+ul.pts li { font-size:clamp(.95rem,1.9vw,1.2rem); color:var(--dim); padding:.55rem 0 .55rem 1.6rem; position:relative; line-height:1.45; border-bottom:1px solid var(--border); }
+ul.pts li:last-child { border-bottom:none; }
+ul.pts li:before { content:''; position:absolute; left:0; top:1.15rem; width:.55rem; height:.55rem; background:var(--gold); border-radius:1px; }
+ul.pts li strong { color:var(--text); font-weight:600; }
+.oneliner { font-size:clamp(1.15rem,2.6vw,1.7rem); color:var(--dim); margin-top:1.4rem; max-width:34ch; line-height:1.45; }
+.nav { position:fixed; bottom:1.4rem; right:1.6rem; display:flex; gap:.6rem; z-index:50; }
+.nav button { background:var(--panel); color:var(--text); border:1px solid var(--border); border-radius:.5rem; width:2.8rem; height:2.8rem; font-size:1.1rem; cursor:pointer; }
+.nav button:hover { border-color:var(--gold); }
+.progress { position:fixed; bottom:0; left:0; height:3px; background:var(--gold); width:0; transition:width .3s; z-index:51; }
+.counter { position:fixed; bottom:1.5rem; left:1.6rem; color:var(--dim); font-size:.8rem; z-index:50; letter-spacing:.1em; }
+.logo { font-weight:800; letter-spacing:.28em; color:var(--gold); font-size:clamp(1rem,2vw,1.3rem); }
+.footnote { position:absolute; bottom:4.2rem; left:8vw; color:var(--gold-dim); font-size:.78rem; letter-spacing:.04em; }
+@media(max-width:640px){ .grid2,.grid3 { grid-template-columns:1fr; } .slide { padding:5vh 7vw; } }
+</style>
+</head>
+<body>
+
+<div class="slide active" data-s="1">
+  <div class="logo">DAYO</div>
+  <h1 style="margin-top:1.2rem">AI visibility infrastructure</h1>
+  <div class="oneliner">When buyers ask machines who to trust, we make sure the answer is our client.</div>
+  <div class="footnote">Ifedayo Idowu, Founder — dayorecovery.tech</div>
+</div>
+
+<div class="slide" data-s="2">
+  <div class="kicker">Problem</div>
+  <h2>Machines now mediate professional trust, and excellent professionals are invisible to them.</h2>
+  <div class="body">Buyers no longer start with a search box. They ask ChatGPT, Gemini, or Google who to trust, and the machine answers with total confidence, a numbered shortlist, a handful of names. <strong>The median answer has five slots.</strong> Every professional outside them does not exist for that buyer.</div>
+</div>
+
+<div class="slide" data-s="3">
+  <div class="kicker">Problem, measured</div>
+  <div class="bignum">68.6%</div>
+  <div class="bigsub">of ChatGPT's realtor shortlist changes between repeat asks. Machine answers recompose constantly.</div>
+  <div class="grid2" style="margin-top:2.4rem">
+    <div class="cell"><div class="n">14.6%</div><div class="d">ChatGPT and Gemini agree on the #1 pick in the same market only this often</div></div>
+    <div class="cell"><div class="n">36.9%</div><div class="d">of the time the two engines share zero agents in their answers at all</div></div>
+  </div>
+</div>
+
+<div class="slide" data-s="4">
+  <div class="kicker">The root cause</div>
+  <h2>Proof lives where machines cannot read it.</h2>
+  <div class="body">Reviews sit in walled gardens. Production records sit in locked databases. Reputations sit in human memory. <strong>The best professional in most markets is machine-invisible, and the most visible one is rarely the best.</strong> Machines are not wrong about who is visible. They are blind about who is good.</div>
+</div>
+
+<div class="slide" data-s="5">
+  <div class="kicker">Solution</div>
+  <h2>Measure the gap forensically. Then close it structurally.</h2>
+  <ul class="pts">
+    <li><strong>Capture.</strong> Documented machine answers across engines and question types, timestamped, reproducible.</li>
+    <li><strong>Audit.</strong> Every proof asset mapped against what machines can actually read.</li>
+    <li><strong>Build.</strong> The structured, corroborated, consistent proof layer machines parse.</li>
+    <li><strong>Re-measure.</strong> Same questions, 30 days later. The delta is the product.</li>
+  </ul>
+</div>
+
+<div class="slide" data-s="6">
+  <div class="kicker">Why now</div>
+  <h2>The category is fragmenting and nobody owns the answer.</h2>
+  <div class="body">Answer engine optimization emerged this year as a named category. The field is dozens of small agencies selling repackaged SEO, none with measurement infrastructure, none verticalized, none with primary research. <strong>Machine answers in every local market are being shaped right now by whoever is already legible.</strong> The first-mover window is open and it is short.</div>
+</div>
+
+<div class="slide" data-s="7">
+  <div class="kicker">Proof of work, pre-revenue</div>
+  <div class="grid3">
+    <div class="cell"><div class="n">1,356</div><div class="d">machine answers captured and analyzed, published as open primary research</div></div>
+    <div class="cell"><div class="n">792</div><div class="d">US markets mapped in the study, methodology public and reproducible</div></div>
+    <div class="cell"><div class="n">73,619</div><div class="d">scored leads in a proprietary conversion-ranked pipeline</div></div>
+    <div class="cell"><div class="n">93</div><div class="d">outreach letters individually verified against captured evidence, five-pass gate</div></div>
+    <div class="cell"><div class="n">821,902</div><div class="d">entities in the expansion database across 8 professional verticals</div></div>
+    <div class="cell"><div class="n">30</div><div class="d">published research and question pages live and indexed at dayorecovery.tech</div></div>
+  </div>
+</div>
+
+<div class="slide" data-s="8">
+  <div class="kicker">What makes this different</div>
+  <ul class="pts">
+    <li><strong>Measurement first.</strong> Competitors sell optimization with no baseline. We document the machine answer before touching anything.</li>
+    <li><strong>Evidence or silence.</strong> Every claim in every outreach carries a captured, timestamped machine answer the recipient can independently verify.</li>
+    <li><strong>One client per market.</strong> Machine answers are zero-sum. Exclusivity is structural arithmetic, not a marketing line.</li>
+    <li><strong>The data compounds.</strong> Every verification cycle deepens a proprietary asset no competitor can copy.</li>
+  </ul>
+</div>
+
+<div class="slide" data-s="9">
+  <div class="kicker">Market</div>
+  <h2>Real estate first. Every trust-mediated profession after.</h2>
+  <div class="body">More than a million US real estate agents already spend heavily on visibility they rent from portals. Attorneys, accountants, financial advisors, physicians: same structure, same gap, zero measurement infrastructure. <strong>Wherever clients ask machines who to trust, this product exists.</strong></div>
+</div>
+
+<div class="slide" data-s="10">
+  <div class="kicker">Business model</div>
+  <ul class="pts">
+    <li><strong>Monthly recurring</strong> visibility engagements, audit-first, measurable at 30-day intervals.</li>
+    <li><strong>Scarcity pricing.</strong> One client per market means the price rises as markets lock, and locked markets defend themselves.</li>
+    <li><strong>Expansion layer.</strong> Visibility creates demand; the follow-up infrastructure converts it. Two compounding revenue lines per client.</li>
+    <li><strong>Vertical replication.</strong> The pipeline is vertical-agnostic by design; the playbook replicates.</li>
+  </ul>
+</div>
+
+<div class="slide" data-s="11">
+  <div class="kicker">Competition</div>
+  <h2>Fragmented agencies, tool-tier trackers, no dominant answer-owner.</h2>
+  <ul class="pts">
+    <li><strong>Agency tier</strong> sells $1,000-2,500/month optimization with no measurement. Theater with a retainer.</li>
+    <li><strong>Tool tier</strong> sells $25-30/month tracking dashboards. Thermometers, not medicine.</li>
+    <li><strong>Portal incumbents</strong> monetize agent dependence, not agent independence. Structurally opposed to the product.</li>
+    <li><strong>Nobody</strong> verticalizes with proprietary evidence infrastructure. That is the empty chair.</li>
+  </ul>
+</div>
+
+<div class="slide" data-s="12">
+  <div class="kicker">Vision</div>
+  <h2>The measurement and verification layer for machine trust.</h2>
+  <div class="body">Every profession where buyers ask machines who to trust will need baseline measurement, evidence infrastructure, and continuous re-verification. <strong>Whoever owns the measurement standard owns the category.</strong> The research is already published. The pipeline is already built. The data asset compounds with every cycle.</div>
+</div>
+
+<div class="slide" data-s="13">
+  <div class="kicker">Team</div>
+  <h2>Built end-to-end by one operator.</h2>
+  <div class="body"><strong>Ifedayo Idowu.</strong> Designed and built the entire system personally: the capture infrastructure, the 1,356-answer research study, the scoring pipeline over 73,619 leads, the verification gates, the outreach engine, and the published site. AI visibility engineer, full-stack developer, author of the first primary research quantifying how machines recommend real estate professionals.</div>
+</div>
+
+<div class="slide" data-s="14">
+  <div class="kicker">What the next 12 months look like</div>
+  <ul class="pts">
+    <li><strong>Q1:</strong> first 10 paying market-exclusive clients in NJ/NY/PA real estate, conversion-ranked pipeline already verified and waiting.</li>
+    <li><strong>Q2:</strong> measured visibility deltas published as case evidence, the only auditable proof in the category.</li>
+    <li><strong>Q3:</strong> second vertical opens from the existing 821,902-entity expansion database.</li>
+    <li><strong>Q4:</strong> the measurement standard others cite. Category leadership by evidence, not by spend.</li>
+  </ul>
+</div>
+
+<div class="slide" data-s="15">
+  <div class="logo">DAYO</div>
+  <h2 style="margin-top:1.4rem">The gap between how good you are and how visible you are. Measured. Closed. Owned.</h2>
+  <div class="oneliner">dayorecovery.tech — the research is public, the pipeline is built, the markets are open.</div>
+  <div class="footnote">Appendix available: capture methodology, study data, pipeline verification architecture</div>
+</div>
+
+<div class="counter" id="counter">1 / 15</div>
+<div class="progress" id="progress"></div>
+<div class="nav"><button onclick="go(-1)">←</button><button onclick="go(1)">→</button></div>
+<script>
+let cur=1; const N=15;
+function show(n){
+  cur=Math.max(1,Math.min(N,n));
+  document.querySelectorAll('.slide').forEach(s=>s.classList.toggle('active',+s.dataset.s===cur));
+  document.getElementById('counter').textContent=cur+' / '+N;
+  document.getElementById('progress').style.width=(cur/N*100)+'%';
+}
+function go(d){ show(cur+d); }
+document.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'||e.key===' ')go(1); if(e.key==='ArrowLeft')go(-1); });
+document.addEventListener('click',e=>{ if(e.target.tagName!=='BUTTON') go(1); });
+show(1);
+</script>
+</body>
+</html>
