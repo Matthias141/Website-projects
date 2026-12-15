@@ -4,6 +4,9 @@
 
 ## Questions
 
+- [How do real estate agents get recommended by ChatGPT and AI assistants?](https://ifedayo-idowu.pages.dev/questions/how-realtors-get-recommended-by-chatgpt/): What ChatGPT, Gemini, Perplexity, and Google AI check before naming a realtor, and how to audit your market first.
+- [What does a machine-answer visibility audit check for real estate agents?](https://ifedayo-idowu.pages.dev/questions/machine-answer-visibility-for-realtors/): Prompt baselines, competitor citations, plain-HTML crawlability, entity schema, and why exclusivity is one client per market.
+- [Real estate lead generation vs. missed-lead follow-up: what should agents fix first?](https://ifedayo-idowu.pages.dev/questions/real-estate-lead-generation-vs-follow-up/): Compare paid lead gen, AI visibility, and DAYO Revenue Recovery missed-lead follow-up before spending more on ads.
 - [How much does a small-business website cost?](https://ifedayo-idowu.pages.dev/questions/small-business-website-cost/): Cost drivers, recurring expenses, and how to compare quotes.
 - [What to ask before hiring a DevOps freelancer](https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/): Questions about releases, recovery, access, and handoff.
 - [Missed-lead follow-up: DAYO Revenue Recovery vs an ISA vs DIY CRM](https://ifedayo-idowu.pages.dev/questions/missed-lead-follow-up-options/): Compare who handles follow-up, what to budget for, and when each option fits.
