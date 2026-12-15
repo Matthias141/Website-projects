@@ -4,7 +4,7 @@ import { useScroll } from '@react-three/drei';
 
 // Same name/tagline as this codebase's original static hero (ui/UIOverlay.jsx,
 // pre-Stage-1) — reused rather than inventing new placeholder copy.
-const HEADING_LINE1 = 'Machine-Answer';
+const HEADING_LINE1 = 'AI Visibility';
 const HEADING_LINE2 = 'Visibility Engineer';
 const TAGLINE = 'When buyers ask the machine who to trust, I close the gap between how good you are and how visible you are. One client per market.';
 

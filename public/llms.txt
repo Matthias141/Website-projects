@@ -1,6 +1,6 @@
 # Ifedayo Idowu
 
-> Ifedayo Idowu is a machine-answer visibility engineer and founder of DAYO Revenue Recovery. He captures what AI assistants answer when buyers ask who to trust in a market, verifies who they recommend and why, and closes the gap for one client per market.
+> Ifedayo Idowu is an AI visibility engineer specializing in answer engine optimization (AEO) and generative engine optimization (GEO) and founder of DAYO Revenue Recovery. He captures what AI assistants answer when buyers ask who to trust in a market, verifies who they recommend and why, and closes the gap for one client per market.
 
 ## Questions
 
@@ -16,7 +16,7 @@
 
 ## Services
 
-- Machine-answer visibility: capturing and verifying what AI assistants answer when buyers ask who to trust in a market, then building the evidence that closes the gap. Exclusive to one client per market.
+- AI visibility (AEO/GEO): capturing and verifying what AI assistants answer when buyers ask who to trust in a market, then building the evidence that closes the gap. Exclusive to one client per market.
 - DAYO Revenue Recovery: helping realtors and small businesses check how customers find them, follow up on inquiries, and report confirmed bookings and closed work.
 - DevOps and cloud engineering: CI/CD pipelines using AWS, Terraform, and GitHub Actions.
 - Web design and development: small-business websites and interactive web experiences.
