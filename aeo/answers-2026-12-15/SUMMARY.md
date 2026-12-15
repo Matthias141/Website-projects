@@ -13,7 +13,7 @@ First-wave baseline capture for **Ifedayo Idowu** and **DAYO Revenue Recovery** 
 | ID | Query | ChatGPT | Gemini | Web Search | Perplexity |
 | --- | --- | --- | --- | --- | --- |
 | q01 | Ifedayo Idowu | Mentioned (LinkedIn only; described as "Nigerian cloud/DevOps engineer associated with Abia State Government"); **not cited**, no DAYO/AEO | Not recognized (gave Yoruba name etymology); **0 mentions/citations** | #1 `ifedayo-idowu.pages.dev/` (stale Dec 3 copy), #2 LinkedIn (DevOps only), #3 GitHub (mentions DAYO) | Blocked |
-| q02 | DAYO Revenue Recovery | Confused with generic debt collection; **0 entity mentions, 0 citations** | Confused with DayO Book (`dayobook.com`, salon/clinic booking tool); **0 entity mentions, 0 citations** | #1–#2 Dayo Awosika (NHS Debt Recovery), #3 Grupo DaYo (Brazil); **0 entity mentions, 0 citations** | Blocked |
+| q02 | DAYO Revenue Recovery | Confused with generic debt collection; **0 entity mentions, 0 citations** | Not matched; guessed healthcare revenue cycle management (RCM) / billing vendor; **0 entity mentions, 0 citations** | #1–#2 Dayo Awosika (NHS Debt Recovery), #3 Grupo DaYo (Brazil); **0 entity mentions, 0 citations** | Blocked |
 
 ## Discovery Queries (8 Unbranded Buying Queries)
 

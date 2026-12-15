@@ -148,7 +148,7 @@ const followUpQuestionPages = [
 
 const realEstateVisibilityQuestionPages = [
   ['how-realtors-get-recommended-by-chatgpt', '/dayo/realtors/'],
-  ['machine-answer-visibility-for-realtors', '/dayo/realtors/'],
+  ['ai-visibility-audit-for-realtors', '/dayo/realtors/'],
   ['real-estate-lead-generation-vs-follow-up', '/dayo/realtors/'],
 ];
 

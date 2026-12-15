@@ -1,11 +1,11 @@
 # Ifedayo Idowu
 
-> Ifedayo Idowu is a machine-answer visibility engineer and founder of DAYO Revenue Recovery. He captures what AI assistants answer when buyers ask who to trust in a market, verifies who they recommend and why, and closes the gap for one client per market.
+> Ifedayo Idowu is an AI visibility engineer specializing in answer engine optimization (AEO) and generative engine optimization (GEO) and founder of DAYO Revenue Recovery. He captures what AI assistants answer when buyers ask who to trust in a market, verifies who they recommend and why, and closes the gap for one client per market.
 
 ## Questions
 
 - [How do real estate agents get recommended by ChatGPT and AI assistants?](https://ifedayo-idowu.pages.dev/questions/how-realtors-get-recommended-by-chatgpt/): What ChatGPT, Gemini, Perplexity, and Google AI check before naming a realtor, and how to audit your market first.
-- [What does a machine-answer visibility audit check for real estate agents?](https://ifedayo-idowu.pages.dev/questions/machine-answer-visibility-for-realtors/): Prompt baselines, competitor citations, plain-HTML crawlability, entity schema, and why exclusivity is one client per market.
+- [What does an AI visibility audit (AEO/GEO) check for real estate agents?](https://ifedayo-idowu.pages.dev/questions/ai-visibility-audit-for-realtors/): Prompt baselines, competitor citations, plain-HTML crawlability, entity schema, and why exclusivity is one client per market.
 - [Real estate lead generation vs. missed-lead follow-up: what should agents fix first?](https://ifedayo-idowu.pages.dev/questions/real-estate-lead-generation-vs-follow-up/): Compare paid lead gen, AI visibility, and DAYO Revenue Recovery missed-lead follow-up before spending more on ads.
 - [How much does a small-business website cost?](https://ifedayo-idowu.pages.dev/questions/small-business-website-cost/): Cost drivers, recurring expenses, and how to compare quotes.
 - [What to ask before hiring a DevOps freelancer](https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/): Questions about releases, recovery, access, and handoff.
@@ -19,7 +19,7 @@
 
 ## Services
 
-- Machine-answer visibility: capturing and verifying what AI assistants answer when buyers ask who to trust in a market, then building the evidence that closes the gap. Exclusive to one client per market.
+- AI visibility (AEO/GEO): capturing and verifying what AI assistants answer when buyers ask who to trust in a market, then building the evidence that closes the gap. Exclusive to one client per market.
 - DAYO Revenue Recovery: helping realtors and small businesses check how customers find them, follow up on inquiries, and report confirmed bookings and closed work.
 - DevOps and cloud engineering: CI/CD pipelines using AWS, Terraform, and GitHub Actions.
 - Web design and development: small-business websites and interactive web experiences.

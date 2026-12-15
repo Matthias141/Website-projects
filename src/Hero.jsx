@@ -4,9 +4,9 @@ import { useScroll } from '@react-three/drei';
 
 // Same name/tagline as this codebase's original static hero (ui/UIOverlay.jsx,
 // pre-Stage-1) — reused rather than inventing new placeholder copy.
-const HEADING_LINE1 = 'Creative Technologist';
-const HEADING_LINE2 = 'Systems Engineer';
-const TAGLINE = 'Building interactive systems, generative experiences, and low-level tools from Umuahia, Nigeria.';
+const HEADING_LINE1 = 'AI Visibility';
+const HEADING_LINE2 = 'Visibility Engineer';
+const TAGLINE = 'When buyers ask the machine who to trust, I close the gap between how good you are and how visible you are. One client per market.';
 
 function StaggeredWords({ text, revealed, delayStart, delayStep }) {
   const words = text.split(' ');
