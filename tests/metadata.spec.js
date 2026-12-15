@@ -5,7 +5,7 @@ import { expect, test } from '@playwright/test';
 test('every sitemap page serves matching update dates and a fetchable share image', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text();
   const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)];
-  expect(entries).toHaveLength(27);
+  expect(entries).toHaveLength(30);
 
   for (const [, url, date] of entries) {
     expect(Number.isNaN(Date.parse(date))).toBe(false);
@@ -156,6 +156,12 @@ const realtorComparisonQuestionPages = [
   ['why-realtors-miss-online-leads', '/dayo/realtors/'],
 ];
 
+const realtorLeadGenQuestionPages = [
+  ['best-real-estate-lead-generation-channels-2026', '/dayo/realtors/'],
+  ['zillow-leads-vs-ai-visibility-realtors', '/dayo/realtors/'],
+  ['real-estate-lead-response-time-setup', '/dayo/realtors/'],
+];
+
 const staticQuestionTest = test.extend({ javaScriptEnabled: false });
 
 const recoveryGroups = [
@@ -163,6 +169,7 @@ const recoveryGroups = [
   followUpQuestionPages,
   realEstateVisibilityQuestionPages,
   realtorComparisonQuestionPages,
+  realtorLeadGenQuestionPages,
 ];
 
 for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
@@ -214,7 +221,7 @@ for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
       expect(await llmsFull.text()).toContain(`](${url})`);
       await expect(page.locator('h1 + p')).toContainText('DAYO Revenue Recovery');
       const verticalHref =
-        recoveryGroup === realEstateVisibilityQuestionPages || recoveryGroup === realtorComparisonQuestionPages
+        [realEstateVisibilityQuestionPages, realtorComparisonQuestionPages, realtorLeadGenQuestionPages].includes(recoveryGroup)
           ? '/dayo/realtors/'
           : '/dayo/home-services/';
       await expect(page.locator(`aside a[href="${verticalHref}"]`)).toBeVisible();
