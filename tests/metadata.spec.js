@@ -1,13 +1,11 @@
 import { expect, test } from '@playwright/test';
-import { execFileSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
 
 // Inspect HTTP responses rather than the hydrated app: crawlers and social
 // previews must receive these fields before any JavaScript executes.
 test('every sitemap page serves matching update dates and a fetchable share image', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text();
   const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)];
-  expect(entries).toHaveLength(23);
+  expect(entries).toHaveLength(26);
 
   for (const [, url, date] of entries) {
     expect(Number.isNaN(Date.parse(date))).toBe(false);
@@ -152,9 +150,20 @@ const realEstateVisibilityQuestionPages = [
   ['real-estate-lead-generation-vs-follow-up', '/dayo/realtors/'],
 ];
 
+const realtorComparisonQuestionPages = [
+  ['ai-visibility-agency-vs-audit-first-realtors', '/dayo/realtors/'],
+  ['check-if-chatgpt-recommends-you-realtor', '/dayo/realtors/'],
+  ['why-realtors-miss-online-leads', '/dayo/realtors/'],
+];
+
 const staticQuestionTest = test.extend({ javaScriptEnabled: false });
 
-const recoveryGroups = [recoveryQuestionPages, followUpQuestionPages, realEstateVisibilityQuestionPages];
+const recoveryGroups = [
+  recoveryQuestionPages,
+  followUpQuestionPages,
+  realEstateVisibilityQuestionPages,
+  realtorComparisonQuestionPages,
+];
 
 for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
   staticQuestionTest(`question page ${slug} is discoverable and its FAQ schema matches the page`, async ({ page, request }) => {
@@ -204,7 +213,10 @@ for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
       const llmsFull = await request.get('/llms-full.txt');
       expect(await llmsFull.text()).toContain(`](${url})`);
       await expect(page.locator('h1 + p')).toContainText('DAYO Revenue Recovery');
-      const verticalHref = recoveryGroup === realEstateVisibilityQuestionPages ? '/dayo/realtors/' : '/dayo/home-services/';
+      const verticalHref =
+        recoveryGroup === realEstateVisibilityQuestionPages || recoveryGroup === realtorComparisonQuestionPages
+          ? '/dayo/realtors/'
+          : '/dayo/home-services/';
       await expect(page.locator(`aside a[href="${verticalHref}"]`)).toBeVisible();
     }
   });
