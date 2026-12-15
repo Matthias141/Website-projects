@@ -222,7 +222,7 @@ for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
   });
 }
 
-staticQuestionTest('first-party 123-market ChatGPT realtor study is discoverable with matching Dataset and FAQ schema', async ({ page, request }) => {
+staticQuestionTest('first-party 1,356-answer ChatGPT & Gemini realtor study is discoverable with matching Dataset and FAQ schema', async ({ page, request }) => {
   const path = '/research/chatgpt-realtor-recommendations-2026/';
   const url = `https://ifedayo-idowu.pages.dev${path}`;
   const [sitemap, llms, llmsFull] = await Promise.all([
@@ -239,7 +239,7 @@ staticQuestionTest('first-party 123-market ChatGPT realtor study is discoverable
   const article = graph.find((entry) => entry['@type'] === 'Article');
   const dataset = graph.find((entry) => entry['@type'] === 'Dataset');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(article.headline);
-  expect(dataset.temporalCoverage).toBe('2026-12-12/2026-12-15');
+  expect(dataset.temporalCoverage).toBe('2026-12-11/2026-12-15');
   expect(article.author['@id']).toBe('https://ifedayo-idowu.pages.dev/#person');
   const faq = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
   await expect(page.locator('#faq details')).toHaveCount(faq.length);
