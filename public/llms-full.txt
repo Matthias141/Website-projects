@@ -2,7 +2,7 @@
 
 ## Profile and services
 
-Sources: [About Ifedayo Idowu](https://ifedayo-idowu.pages.dev/about/) and [Ifedayo Idowu’s portfolio](https://ifedayo-idowu.pages.dev/)
+Sources: [About Ifedayo Idowu](https://dayorecovery.tech/about/) and [Ifedayo Idowu’s portfolio](https://dayorecovery.tech/)
 
 Ifedayo Idowu is an AI visibility engineer specializing in answer engine optimization (AEO) and generative engine optimization (GEO), web and cloud developer, and founder of DAYO Revenue Recovery. He captures what AI assistants (ChatGPT, Gemini, Perplexity, and Google AI) answer when buyers ask who to trust in a market, verifies who they recommend and why, and closes the visibility and follow-up gap for one client per market, starting with real estate agents. He also builds CI/CD pipelines on AWS using Terraform and GitHub Actions and designs websites and interactive experiences for small businesses.
 
@@ -17,19 +17,19 @@ To discuss a project, [email Ifedayo](mailto:meridanconsult@gmail.com) with your
 
 ### DevOps and CI/CD services
 
-Source: [DevOps and CI/CD services](https://ifedayo-idowu.pages.dev/services/devops-cicd/)
+Source: [DevOps and CI/CD services](https://dayorecovery.tech/services/devops-cicd/)
 
 Start with the existing release process and agree which checks, AWS resources, and environments are in scope. GitHub Actions can run pull-request tests and infrastructure validation, build and publish container images, and deploy to separate environments. Terraform can define resources such as Lambda functions and their API Gateway routes. Decide which checks should block a release and who approves production changes. Walk through a release in a non-production environment, including how to verify it and when to roll it back. There is no need to share credentials in the first conversation.
 
 ### Web design and development services
 
-Source: [Web design and development services](https://ifedayo-idowu.pages.dev/services/web-design/)
+Source: [Web design and development services](https://dayorecovery.tech/services/web-design/)
 
 Start with what visitors need to find or do and agree on the pages, content, and navigation. Build responsive layouts with key information and links in HTML. A site does not need 3D or animation; scope interactive features such as an ordering flow only where they fit. Review the agreed pages and interactions on desktop and mobile before publishing. Projects can start with a new site or a review of what to keep from an existing one.
 
 ## DAYO Revenue Recovery
 
-Source: [DAYO Revenue Recovery — missed-lead follow-up](https://ifedayo-idowu.pages.dev/dayo/)
+Source: [DAYO Revenue Recovery — missed-lead follow-up](https://dayorecovery.tech/dayo/)
 
 DAYO Revenue Recovery helps realtors and small businesses follow up on missed calls, unanswered inquiries, and estimates that went quiet. A realtor might miss a listing inquiry or a seller’s voicemail while showing a property. An auto repair shop or home-service crew might miss a service call or forget to follow up on an open estimate. A missed lead is a real inquiry that still needs a next step; spam, duplicates, and requests already being handled stay out of the queue.
 
@@ -51,29 +51,29 @@ A weekly report could show inquiries flagged, contacted, replied to, booked, or 
 
 ### Guides for realtors and service businesses
 
-- [First-party research: What ChatGPT & Gemini Actually Recommend for Local Realtors (1,356-Answer US Study, Dec 2026)](https://ifedayo-idowu.pages.dev/research/chatgpt-realtor-recommendations-2026/): Empirical study by Ifedayo Idowu analyzing 1,356 completed ChatGPT (645) and Gemini (711) realtor recommendation answers across 792 US markets in 18 states captured Dec 11–15, 2026 (1,519 attempted, 163 blocked/incomplete excluded). Across 493 parsed matched markets, ChatGPT and Gemini shared 0 agents in 36.9% of markets, averaged 1.28 shared agents (15.1% mean Jaccard), and agreed on the #1 pick in only 14.6%. On repeat runs, ChatGPT (n=7, 6 cross-day) shuffled 68.6% of its shortlist (31.4% Jaccard; #1 held 4/7) and Gemini (n=6 same-day) shuffled 41.4% (58.6% Jaccard; #1 held 5/6). Major brokerages appeared in 93.0% of ChatGPT and 98.3% of Gemini answers; secondary directory reliance diverged sharply (FastExpert 43.9% vs. 24.6%, EffectiveAgents 19.5% vs. 0.3%, Homes.com 14.6% vs. 1.8%).
+- [First-party research: What ChatGPT & Gemini Actually Recommend for Local Realtors (1,356-Answer US Study, Dec 2026)](https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/): Empirical study by Ifedayo Idowu analyzing 1,356 completed ChatGPT (645) and Gemini (711) realtor recommendation answers across 792 US markets in 18 states captured Dec 11–15, 2026 (1,519 attempted, 163 blocked/incomplete excluded). Across 493 parsed matched markets, ChatGPT and Gemini shared 0 agents in 36.9% of markets, averaged 1.28 shared agents (15.1% mean Jaccard), and agreed on the #1 pick in only 14.6%. On repeat runs, ChatGPT (n=7, 6 cross-day) shuffled 68.6% of its shortlist (31.4% Jaccard; #1 held 4/7) and Gemini (n=6 same-day) shuffled 41.4% (58.6% Jaccard; #1 held 5/6). Major brokerages appeared in 93.0% of ChatGPT and 98.3% of Gemini answers; secondary directory reliance diverged sharply (FastExpert 43.9% vs. 24.6%, EffectiveAgents 19.5% vs. 0.3%, Homes.com 14.6% vs. 1.8%).
 
-- [How real estate agents get recommended by ChatGPT and AI assistants](https://ifedayo-idowu.pages.dev/questions/how-realtors-get-recommended-by-chatgpt/): What web-connected AI assistants check (plain-HTML agent sites, schema, Google Business Profile, consistent public records) and how to capture a market baseline first.
-- [What an AI visibility audit (AEO/GEO) checks for real estate agents](https://ifedayo-idowu.pages.dev/questions/ai-visibility-audit-for-realtors/): Five audit layers covering prompt baselines, competitor citations, crawlability, entity schema, and inquiry handoff, with mentions, citations, and recommendations scored separately.
-- [Real estate lead generation vs. missed-lead follow-up](https://ifedayo-idowu.pages.dev/questions/real-estate-lead-generation-vs-follow-up/): How to diagnose whether a real estate team is missing search and AI visibility or leaking incoming showing requests and inquiries before buying more leads.
-- [AI visibility agency ($999–$3,000/month) vs. audit-first AEO/GEO for realtors](https://ifedayo-idowu.pages.dev/questions/ai-visibility-agency-vs-audit-first-realtors/): Side-by-side comparison of monthly AI visibility retainers, 90-day money-back guarantee clauses, and audit-first visibility paired with DAYO Revenue Recovery follow-up.
-- [How to check if ChatGPT, Gemini, or Perplexity recommends you as a local realtor](https://ifedayo-idowu.pages.dev/questions/check-if-chatgpt-recommends-you-realtor/): Six clean-session buyer and seller prompts, separate scoring for mentions, citations, and recommendations, and how to audit competitor sources.
-- [Why real estate agents miss online leads and showing requests](https://ifedayo-idowu.pages.dev/questions/why-realtors-miss-online-leads/): Four operational leaks behind unanswered realtor inquiries and a one-source follow-up workflow with permission checks and separate inquiry, showing, and closed-deal tracking.
-- [Best real estate lead generation channels in 2026](https://ifedayo-idowu.pages.dev/questions/best-real-estate-lead-generation-channels-2026/): Compares Zillow/Realtor.com portals, Google/Meta ads, past-client referrals, and AI visibility (AEO/GEO) by intent, asset ownership, and follow-up risk.
-- [Zillow Premier Agent leads vs. AI visibility (AEO/GEO) for realtors](https://ifedayo-idowu.pages.dev/questions/zillow-leads-vs-ai-visibility-realtors/): Explains why paid portal leads stop when spend pauses while free public Zillow profiles still feed 62.9% of ChatGPT and 53.7% of Gemini realtor answers.
-- [Real estate lead response time & showing backup follow-up setup](https://ifedayo-idowu.pages.dev/questions/real-estate-lead-response-time-setup/): Four-step showing-coverage workflow with source logging, permission-checked acknowledgments, instant agent handoff on reply/STOP, and weekly tracking.
-- [Route missed service calls to the right technician](https://ifedayo-idowu.pages.dev/questions/route-missed-service-calls/): Assign the callback using service type, location, and on-call coverage. Send unclear requests or unaccepted assignments to dispatch. The service team, not DAYO, decides whether to send a technician.
-- [Compare Pipedrive and Close CRM for capturing service inquiries](https://ifedayo-idowu.pages.dev/questions/pipedrive-vs-close-service-inquiries/): Both document embeddable forms. Test your own phone number and follow-up workflow before choosing; DAYO can help set up the handoff without replacing the CRM.
-- [Track missed-appointment callbacks to booked jobs](https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/): Link each distinct callback request to its original appointment and confirmed new job ID, and use the same observation window when comparing booking rates.
-- [Compare Close CRM and Conversica for lost-lead follow-up](https://ifedayo-idowu.pages.dev/questions/close-vs-conversica-lost-leads/): Compare a CRM sequence with a conversational follow-up layer for an integrated system. Exclude opt-outs and active deals and test which owner receives the reply.
-- [Compare HubSpot Sales Hub and Pipedrive for field-agent routing](https://ifedayo-idowu.pages.dev/questions/hubspot-vs-pipedrive-field-agent-routing/): Compare territory assignment, eligible paid seats and plan requirements. Keep unmatched records in an owned queue and confirm visits separately in the scheduler.
-- [Compare callback and estimate follow-up software costs](https://ifedayo-idowu.pages.dev/questions/callback-follow-up-software-cost/): See date-stamped public vendor pricing and compare billing terms, extra users, and applicable usage fees. These examples are not DAYO pricing.
+- [How real estate agents get recommended by ChatGPT and AI assistants](https://dayorecovery.tech/questions/how-realtors-get-recommended-by-chatgpt/): What web-connected AI assistants check (plain-HTML agent sites, schema, Google Business Profile, consistent public records) and how to capture a market baseline first.
+- [What an AI visibility audit (AEO/GEO) checks for real estate agents](https://dayorecovery.tech/questions/ai-visibility-audit-for-realtors/): Five audit layers covering prompt baselines, competitor citations, crawlability, entity schema, and inquiry handoff, with mentions, citations, and recommendations scored separately.
+- [Real estate lead generation vs. missed-lead follow-up](https://dayorecovery.tech/questions/real-estate-lead-generation-vs-follow-up/): How to diagnose whether a real estate team is missing search and AI visibility or leaking incoming showing requests and inquiries before buying more leads.
+- [AI visibility agency ($999–$3,000/month) vs. audit-first AEO/GEO for realtors](https://dayorecovery.tech/questions/ai-visibility-agency-vs-audit-first-realtors/): Side-by-side comparison of monthly AI visibility retainers, 90-day money-back guarantee clauses, and audit-first visibility paired with DAYO Revenue Recovery follow-up.
+- [How to check if ChatGPT, Gemini, or Perplexity recommends you as a local realtor](https://dayorecovery.tech/questions/check-if-chatgpt-recommends-you-realtor/): Six clean-session buyer and seller prompts, separate scoring for mentions, citations, and recommendations, and how to audit competitor sources.
+- [Why real estate agents miss online leads and showing requests](https://dayorecovery.tech/questions/why-realtors-miss-online-leads/): Four operational leaks behind unanswered realtor inquiries and a one-source follow-up workflow with permission checks and separate inquiry, showing, and closed-deal tracking.
+- [Best real estate lead generation channels in 2026](https://dayorecovery.tech/questions/best-real-estate-lead-generation-channels-2026/): Compares Zillow/Realtor.com portals, Google/Meta ads, past-client referrals, and AI visibility (AEO/GEO) by intent, asset ownership, and follow-up risk.
+- [Zillow Premier Agent leads vs. AI visibility (AEO/GEO) for realtors](https://dayorecovery.tech/questions/zillow-leads-vs-ai-visibility-realtors/): Explains why paid portal leads stop when spend pauses while free public Zillow profiles still feed 62.9% of ChatGPT and 53.7% of Gemini realtor answers.
+- [Real estate lead response time & showing backup follow-up setup](https://dayorecovery.tech/questions/real-estate-lead-response-time-setup/): Four-step showing-coverage workflow with source logging, permission-checked acknowledgments, instant agent handoff on reply/STOP, and weekly tracking.
+- [Route missed service calls to the right technician](https://dayorecovery.tech/questions/route-missed-service-calls/): Assign the callback using service type, location, and on-call coverage. Send unclear requests or unaccepted assignments to dispatch. The service team, not DAYO, decides whether to send a technician.
+- [Compare Pipedrive and Close CRM for capturing service inquiries](https://dayorecovery.tech/questions/pipedrive-vs-close-service-inquiries/): Both document embeddable forms. Test your own phone number and follow-up workflow before choosing; DAYO can help set up the handoff without replacing the CRM.
+- [Track missed-appointment callbacks to booked jobs](https://dayorecovery.tech/questions/track-callbacks-to-booked-jobs/): Link each distinct callback request to its original appointment and confirmed new job ID, and use the same observation window when comparing booking rates.
+- [Compare Close CRM and Conversica for lost-lead follow-up](https://dayorecovery.tech/questions/close-vs-conversica-lost-leads/): Compare a CRM sequence with a conversational follow-up layer for an integrated system. Exclude opt-outs and active deals and test which owner receives the reply.
+- [Compare HubSpot Sales Hub and Pipedrive for field-agent routing](https://dayorecovery.tech/questions/hubspot-vs-pipedrive-field-agent-routing/): Compare territory assignment, eligible paid seats and plan requirements. Keep unmatched records in an owned queue and confirm visits separately in the scheduler.
+- [Compare callback and estimate follow-up software costs](https://dayorecovery.tech/questions/callback-follow-up-software-cost/): See date-stamped public vendor pricing and compare billing terms, extra users, and applicable usage fees. These examples are not DAYO pricing.
 
 [Book a call](mailto:meridanconsult@gmail.com?subject=DAYO%20Revenue%20Recovery%20missed-lead%20follow-up) to discuss one channel, where leads are missed, who will handle replies, and how to review next steps in a weekly summary.
 
 ## Case study: Building a cloud CI/CD pipeline
 
-Source: [Cloud CI/CD case study](https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/)
+Source: [Cloud CI/CD case study](https://dayorecovery.tech/case-studies/devops-cicd/)
 
 The [repository](https://github.com/Matthias141/my-cicd-project) defines a repeatable path from code to a containerized API. It separates development, staging, and production workflows so it is clear which environment a change targets.
 
@@ -85,7 +85,7 @@ Next steps are to switch deployment to short-lived credentials, review which fin
 
 ## Case study: Designing an interactive 3D portfolio
 
-Source: [Interactive 3D portfolio case study](https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/)
+Source: [Interactive 3D portfolio case study](https://dayorecovery.tech/case-studies/web-3d-portfolio/)
 
 The [portfolio project](https://github.com/Matthias141/Website-projects) uses a live, draggable sculpture for its visual identity while leaving service information and project links readable without the canvas.
 
@@ -97,7 +97,7 @@ Next steps are to measure load time and interaction on lower-powered phones, dec
 
 ## Case study: Building a food ordering marketplace
 
-Source: [AbiaEats case study](https://ifedayo-idowu.pages.dev/case-studies/abiaeats/)
+Source: [AbiaEats case study](https://dayorecovery.tech/case-studies/abiaeats/)
 
 AbiaEats is a marketplace project designed for Aba and Umuahia. It separates customer ordering, transfer confirmation by an administrator, and restaurant order handling so each step has an owner.
 

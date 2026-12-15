@@ -16,8 +16,8 @@ test('every sitemap page serves matching update dates and a fetchable share imag
     expect(html).toContain(`<link rel="canonical" href="${url}"`);
     expect(html).toContain(`<time datetime="${date}">`);
     expect(html).toContain('name="twitter:card" content="summary_large_image"');
-    expect(html).toContain('property="og:image" content="https://ifedayo-idowu.pages.dev/share-image.png"');
-    expect(html).toContain('name="twitter:image" content="https://ifedayo-idowu.pages.dev/share-image.png"');
+    expect(html).toContain('property="og:image" content="https://dayorecovery.tech/share-image.png"');
+    expect(html).toContain('name="twitter:image" content="https://dayorecovery.tech/share-image.png"');
     const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
     const page = schema['@graph'].find((entry) => ['WebPage', 'Article'].includes(entry['@type']));
     expect(page.url).toBe(url);
@@ -43,7 +43,7 @@ test.describe('About page', () => {
     await expect(page).toHaveURL(/\/about\/$/);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ifedayo Idowu');
 
-    const origin = 'https://ifedayo-idowu.pages.dev';
+    const origin = 'https://dayorecovery.tech';
     const profileUrl = `${origin}/about/`;
     const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
     const person = graph.find((entry) => entry['@type'] === 'Person');
@@ -91,7 +91,7 @@ test.describe('About page', () => {
 
 test('DAYO Revenue Recovery has a consistent public name and no unconfirmed profiles', async ({ request }) => {
   const name = 'DAYO Revenue Recovery';
-  const id = 'https://ifedayo-idowu.pages.dev/#dayo';
+  const id = 'https://dayorecovery.tech/#dayo';
   const services = [
     ['/dayo/', name],
     ['/dayo/realtors/', `${name} for realtors`],
@@ -122,7 +122,7 @@ test('DAYO Revenue Recovery has a consistent public name and no unconfirmed prof
   for (const path of ['/llms.txt', '/llms-full.txt']) {
     const llms = await (await request.get(path)).text();
     expect(llms).toContain(`founder of ${name}.`);
-    expect(llms).toMatch(/\[DAYO Revenue Recovery[^\]]*\]\(https:\/\/ifedayo-idowu\.pages\.dev\/dayo\/\)/);
+    expect(llms).toMatch(/\[DAYO Revenue Recovery[^\]]*\]\(https:\/\/dayorecovery\.tech\/dayo\/\)/);
   }
 });
 
@@ -175,7 +175,7 @@ const recoveryGroups = [
 for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
   staticQuestionTest(`question page ${slug} is discoverable and its FAQ schema matches the page`, async ({ page, request }) => {
     const path = `/questions/${slug}/`;
-    const url = `https://ifedayo-idowu.pages.dev${path}`;
+    const url = `https://dayorecovery.tech${path}`;
     const [sitemap, llms, sourcePage] = await Promise.all([
       request.get('/sitemap.xml'),
       request.get('/llms.txt'),
@@ -193,9 +193,9 @@ for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
     await expect(headline).toHaveText(article.headline);
     expect(article.author).toMatchObject({
       '@type': 'Person',
-      '@id': 'https://ifedayo-idowu.pages.dev/#person',
+      '@id': 'https://dayorecovery.tech/#person',
       name: 'Ifedayo Idowu',
-      url: 'https://ifedayo-idowu.pages.dev/about/',
+      url: 'https://dayorecovery.tech/about/',
     });
     const faq = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
     expect(faq.length).toBeGreaterThanOrEqual(4);
@@ -231,7 +231,7 @@ for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
 
 staticQuestionTest('first-party 1,356-answer ChatGPT & Gemini realtor study is discoverable with matching Dataset and FAQ schema', async ({ page, request }) => {
   const path = '/research/chatgpt-realtor-recommendations-2026/';
-  const url = `https://ifedayo-idowu.pages.dev${path}`;
+  const url = `https://dayorecovery.tech${path}`;
   const [sitemap, llms, llmsFull] = await Promise.all([
     request.get('/sitemap.xml'),
     request.get('/llms.txt'),
@@ -247,7 +247,7 @@ staticQuestionTest('first-party 1,356-answer ChatGPT & Gemini realtor study is d
   const dataset = graph.find((entry) => entry['@type'] === 'Dataset');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(article.headline);
   expect(dataset.temporalCoverage).toBe('2026-12-11/2026-12-15');
-  expect(article.author['@id']).toBe('https://ifedayo-idowu.pages.dev/#person');
+  expect(article.author['@id']).toBe('https://dayorecovery.tech/#person');
   const faq = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
   await expect(page.locator('#faq details')).toHaveCount(faq.length);
   for (const [index, entry] of faq.entries()) {

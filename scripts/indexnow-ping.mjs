@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 
-const host = 'ifedayo-idowu.pages.dev';
+const host = 'dayorecovery.tech';
 const origin = `https://${host}`;
 const keyFile = '9d666990470d50d89b872a7c118240f0.txt';
 const endpoint = 'https://api.indexnow.org/indexnow';

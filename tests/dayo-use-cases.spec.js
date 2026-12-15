@@ -24,7 +24,7 @@ for (const [slug, heading, study, workflow, walkthroughHeading, software, guide,
   test(`DAYO ${slug} is readable and cross-linked without JavaScript`, async ({ page, request }) => {
     const path = `/dayo/${slug}/`;
     const caseStudy = `/case-studies/${study}/`;
-    const canonical = `https://ifedayo-idowu.pages.dev${path}`;
+    const canonical = `https://dayorecovery.tech${path}`;
 
     await page.goto(path);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading);
@@ -55,8 +55,8 @@ for (const [slug, heading, study, workflow, walkthroughHeading, software, guide,
     expect(service.url).toBe(canonical);
     const breadcrumbs = schema.find((entry) => entry['@type'] === 'BreadcrumbList');
     expect(breadcrumbs.itemListElement.map((entry) => entry.item)).toEqual([
-      'https://ifedayo-idowu.pages.dev/',
-      'https://ifedayo-idowu.pages.dev/dayo/',
+      'https://dayorecovery.tech/',
+      'https://dayorecovery.tech/dayo/',
       canonical,
     ]);
     const questions = schema.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
