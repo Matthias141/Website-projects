@@ -4,7 +4,7 @@
 
 ## First-party research
 
-- [What ChatGPT Actually Recommends for Local Realtors: 123-Market NJ, NY & PA Study (Dec 2026)](https://ifedayo-idowu.pages.dev/research/chatgpt-realtor-recommendations-2026/): First-party empirical study of 123 completed ChatGPT realtor answers (217 prompts attempted, 94 rate-limit blocks excluded): median 5-agent shortlists, 95.9% major-brokerage presence, and citation rates for Zillow (56.9%), Realtor.com (44.7%), FastExpert (37.4%), and EffectiveAgents (20.3%).
+- [What ChatGPT & Gemini Actually Recommend for Local Realtors: 1,356-Answer US Study (Dec 2026)](https://ifedayo-idowu.pages.dev/research/chatgpt-realtor-recommendations-2026/): First-party empirical study of 1,356 completed ChatGPT (645) and Gemini (711) realtor answers across 792 US markets (Dec 11–15, 2026): 36.9% zero-overlap across 493 matched markets, 14.6% #1 agreement, 68.6% ChatGPT repeat-run shuffle rate, and sharp directory divergence (FastExpert, EffectiveAgents, Homes.com).
 
 ## Questions
 
