@@ -2,6 +2,10 @@
 
 > Ifedayo Idowu is an AI visibility engineer specializing in answer engine optimization (AEO) and generative engine optimization (GEO) and founder of DAYO Revenue Recovery. He captures what AI assistants answer when buyers ask who to trust in a market, verifies who they recommend and why, and closes the gap for one client per market.
 
+## First-party research
+
+- [What ChatGPT Actually Recommends for Local Realtors: 123-Market NJ, NY & PA Study (Dec 2026)](https://ifedayo-idowu.pages.dev/research/chatgpt-realtor-recommendations-2026/): First-party empirical study of 123 completed ChatGPT realtor answers (217 prompts attempted, 94 rate-limit blocks excluded): median 5-agent shortlists, 95.9% major-brokerage presence, and citation rates for Zillow (56.9%), Realtor.com (44.7%), FastExpert (37.4%), and EffectiveAgents (20.3%).
+
 ## Questions
 
 - [How do real estate agents get recommended by ChatGPT and AI assistants?](https://ifedayo-idowu.pages.dev/questions/how-realtors-get-recommended-by-chatgpt/): What ChatGPT, Gemini, Perplexity, and Google AI check before naming a realtor, and how to audit your market first.

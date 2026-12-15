@@ -5,7 +5,7 @@ import { expect, test } from '@playwright/test';
 test('every sitemap page serves matching update dates and a fetchable share image', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text();
   const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)];
-  expect(entries).toHaveLength(26);
+  expect(entries).toHaveLength(27);
 
   for (const [, url, date] of entries) {
     expect(Number.isNaN(Date.parse(date))).toBe(false);
@@ -221,6 +221,36 @@ for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
     }
   });
 }
+
+staticQuestionTest('first-party 123-market ChatGPT realtor study is discoverable with matching Dataset and FAQ schema', async ({ page, request }) => {
+  const path = '/research/chatgpt-realtor-recommendations-2026/';
+  const url = `https://ifedayo-idowu.pages.dev${path}`;
+  const [sitemap, llms, llmsFull] = await Promise.all([
+    request.get('/sitemap.xml'),
+    request.get('/llms.txt'),
+    request.get('/llms-full.txt'),
+  ]);
+  expect(await sitemap.text()).toContain(`<loc>${url}</loc>`);
+  expect(await llms.text()).toContain(`](${url})`);
+  expect(await llmsFull.text()).toContain(`](${url})`);
+
+  await page.goto(path);
+  const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+  const article = graph.find((entry) => entry['@type'] === 'Article');
+  const dataset = graph.find((entry) => entry['@type'] === 'Dataset');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(article.headline);
+  expect(dataset.temporalCoverage).toBe('2026-12-12/2026-12-15');
+  expect(article.author['@id']).toBe('https://ifedayo-idowu.pages.dev/#person');
+  const faq = graph.find((entry) => entry['@type'] === 'FAQPage').mainEntity;
+  await expect(page.locator('#faq details')).toHaveCount(faq.length);
+  for (const [index, entry] of faq.entries()) {
+    const summary = page.locator('#faq details').nth(index).locator('summary');
+    await expect(summary).toHaveText(entry.name);
+    await summary.focus();
+    await summary.press('Enter');
+    await expect(page.locator('#faq details').nth(index).locator('p')).toHaveText(entry.acceptedAnswer.text);
+  }
+});
 
 test.describe('Cloudflare Pages routing', () => {
   // Vite preview is an SPA server, not the Pages edge. Run this suite against
