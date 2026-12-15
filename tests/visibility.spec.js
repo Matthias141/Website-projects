@@ -36,7 +36,7 @@ for (const [label, path, heading] of [
     await page.getByRole('navigation', { name: 'Case studies and services' }).getByRole('link', { name: label }).click();
     expect(new URL(page.url()).pathname).toBe(path);
     await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible();
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://ifedayo-idowu.pages.dev${path}`);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://dayorecovery.tech${path}`);
     const contact = page.getByRole('navigation', { name: 'Contact Ifedayo' });
     const isDayo = path === '/dayo/';
     const subject = isDayo ? '?subject=DAYO%20Revenue%20Recovery%20missed-lead%20follow-up' : '';

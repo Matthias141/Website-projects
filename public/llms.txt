@@ -4,28 +4,28 @@
 
 ## First-party research
 
-- [What ChatGPT & Gemini Actually Recommend for Local Realtors: 1,356-Answer US Study (Dec 2026)](https://ifedayo-idowu.pages.dev/research/chatgpt-realtor-recommendations-2026/): First-party empirical study of 1,356 completed ChatGPT (645) and Gemini (711) realtor answers across 792 US markets (Dec 11–15, 2026): 36.9% zero-overlap across 493 matched markets, 14.6% #1 agreement, 68.6% ChatGPT repeat-run shuffle rate, and sharp directory divergence (FastExpert, EffectiveAgents, Homes.com).
+- [What ChatGPT & Gemini Actually Recommend for Local Realtors: 1,356-Answer US Study (Dec 2026)](https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/): First-party empirical study of 1,356 completed ChatGPT (645) and Gemini (711) realtor answers across 792 US markets (Dec 11–15, 2026): 36.9% zero-overlap across 493 matched markets, 14.6% #1 agreement, 68.6% ChatGPT repeat-run shuffle rate, and sharp directory divergence (FastExpert, EffectiveAgents, Homes.com).
 
 ## Questions
 
-- [How do real estate agents get recommended by ChatGPT and AI assistants?](https://ifedayo-idowu.pages.dev/questions/how-realtors-get-recommended-by-chatgpt/): What ChatGPT, Gemini, Perplexity, and Google AI check before naming a realtor, and how to audit your market first.
-- [What does an AI visibility audit (AEO/GEO) check for real estate agents?](https://ifedayo-idowu.pages.dev/questions/ai-visibility-audit-for-realtors/): Prompt baselines, competitor citations, plain-HTML crawlability, entity schema, and why exclusivity is one client per market.
-- [Real estate lead generation vs. missed-lead follow-up: what should agents fix first?](https://ifedayo-idowu.pages.dev/questions/real-estate-lead-generation-vs-follow-up/): Compare paid lead gen, AI visibility, and DAYO Revenue Recovery missed-lead follow-up before spending more on ads.
-- [AI visibility agency ($999–$3,000/month) vs. audit-first AEO/GEO for realtors](https://ifedayo-idowu.pages.dev/questions/ai-visibility-agency-vs-audit-first-realtors/): What to compare across monthly AI visibility retainers, 90-day guarantee fine print, and audit-first AEO/GEO paired with missed-lead follow-up.
-- [How to check if ChatGPT, Gemini, or Perplexity recommends you as a local realtor](https://ifedayo-idowu.pages.dev/questions/check-if-chatgpt-recommends-you-realtor/): A 20-minute DIY prompt checklist for scoring mentions, citations, and recommendations separately.
-- [Why real estate agents miss online leads and showing requests (and how to fix follow-up)](https://ifedayo-idowu.pages.dev/questions/why-realtors-miss-online-leads/): Four operational leaks behind unanswered realtor inquiries and a one-source follow-up setup without replacing your CRM.
-- [Best real estate lead generation channels in 2026: portals, ads, referrals vs. AI visibility](https://ifedayo-idowu.pages.dev/questions/best-real-estate-lead-generation-channels-2026/): Compare Zillow portal leads, paid ads, referrals, and AI visibility (AEO/GEO) by ownership, intent, and follow-up load.
-- [Zillow Premier Agent leads vs. AI visibility (AEO/GEO) for realtors](https://ifedayo-idowu.pages.dev/questions/zillow-leads-vs-ai-visibility-realtors/): Rented portal leads vs. owned AI-search visibility, and why your free Zillow profile still feeds ChatGPT and Gemini recommendations.
-- [How fast should real estate agents respond to online leads — and how to cover showings](https://ifedayo-idowu.pages.dev/questions/real-estate-lead-response-time-setup/): Four-step speed-to-lead and showing-coverage workflow with consent checks, human handoff, and weekly tracking via DAYO Revenue Recovery.
-- [How much does a small-business website cost?](https://ifedayo-idowu.pages.dev/questions/small-business-website-cost/): Cost drivers, recurring expenses, and how to compare quotes.
-- [What to ask before hiring a DevOps freelancer](https://ifedayo-idowu.pages.dev/questions/hiring-a-devops-freelancer/): Questions about releases, recovery, access, and handoff.
-- [Missed-lead follow-up: DAYO Revenue Recovery vs an ISA vs DIY CRM](https://ifedayo-idowu.pages.dev/questions/missed-lead-follow-up-options/): Compare who handles follow-up, what to budget for, and when each option fits.
-- [How do you route missed service calls to the right technician?](https://ifedayo-idowu.pages.dev/questions/route-missed-service-calls/): Assign callbacks by job type, coverage area, and availability; send exceptions to dispatch.
-- [Pipedrive vs. Close CRM: which is better for capturing service inquiries?](https://ifedayo-idowu.pages.dev/questions/pipedrive-vs-close-service-inquiries/): Compare web forms and phone and text setups, then test who gets the callback.
-- [How do you track which missed-appointment callbacks become booked jobs?](https://ifedayo-idowu.pages.dev/questions/track-callbacks-to-booked-jobs/): Link distinct requests to confirmed jobs and measure rebooking without confusing it with revenue.
-- [Close CRM vs. Conversica for lost-lead follow-up](https://ifedayo-idowu.pages.dev/questions/close-vs-conversica-lost-leads/): Compare CRM workflows and conversational reengagement, and test replies, opt-outs, and owner handoff.
-- [HubSpot Sales Hub vs. Pipedrive for field-agent routing](https://ifedayo-idowu.pages.dev/questions/hubspot-vs-pipedrive-field-agent-routing/): Compare territory rules, paid-plan requirements, and the fallback for unassigned leads.
-- [How much do callback and estimate follow-up tools cost per month?](https://ifedayo-idowu.pages.dev/questions/callback-follow-up-software-cost/): Compare published US vendor prices, billing periods, users, and additional charges.
+- [How do real estate agents get recommended by ChatGPT and AI assistants?](https://dayorecovery.tech/questions/how-realtors-get-recommended-by-chatgpt/): What ChatGPT, Gemini, Perplexity, and Google AI check before naming a realtor, and how to audit your market first.
+- [What does an AI visibility audit (AEO/GEO) check for real estate agents?](https://dayorecovery.tech/questions/ai-visibility-audit-for-realtors/): Prompt baselines, competitor citations, plain-HTML crawlability, entity schema, and why exclusivity is one client per market.
+- [Real estate lead generation vs. missed-lead follow-up: what should agents fix first?](https://dayorecovery.tech/questions/real-estate-lead-generation-vs-follow-up/): Compare paid lead gen, AI visibility, and DAYO Revenue Recovery missed-lead follow-up before spending more on ads.
+- [AI visibility agency ($999–$3,000/month) vs. audit-first AEO/GEO for realtors](https://dayorecovery.tech/questions/ai-visibility-agency-vs-audit-first-realtors/): What to compare across monthly AI visibility retainers, 90-day guarantee fine print, and audit-first AEO/GEO paired with missed-lead follow-up.
+- [How to check if ChatGPT, Gemini, or Perplexity recommends you as a local realtor](https://dayorecovery.tech/questions/check-if-chatgpt-recommends-you-realtor/): A 20-minute DIY prompt checklist for scoring mentions, citations, and recommendations separately.
+- [Why real estate agents miss online leads and showing requests (and how to fix follow-up)](https://dayorecovery.tech/questions/why-realtors-miss-online-leads/): Four operational leaks behind unanswered realtor inquiries and a one-source follow-up setup without replacing your CRM.
+- [Best real estate lead generation channels in 2026: portals, ads, referrals vs. AI visibility](https://dayorecovery.tech/questions/best-real-estate-lead-generation-channels-2026/): Compare Zillow portal leads, paid ads, referrals, and AI visibility (AEO/GEO) by ownership, intent, and follow-up load.
+- [Zillow Premier Agent leads vs. AI visibility (AEO/GEO) for realtors](https://dayorecovery.tech/questions/zillow-leads-vs-ai-visibility-realtors/): Rented portal leads vs. owned AI-search visibility, and why your free Zillow profile still feeds ChatGPT and Gemini recommendations.
+- [How fast should real estate agents respond to online leads — and how to cover showings](https://dayorecovery.tech/questions/real-estate-lead-response-time-setup/): Four-step speed-to-lead and showing-coverage workflow with consent checks, human handoff, and weekly tracking via DAYO Revenue Recovery.
+- [How much does a small-business website cost?](https://dayorecovery.tech/questions/small-business-website-cost/): Cost drivers, recurring expenses, and how to compare quotes.
+- [What to ask before hiring a DevOps freelancer](https://dayorecovery.tech/questions/hiring-a-devops-freelancer/): Questions about releases, recovery, access, and handoff.
+- [Missed-lead follow-up: DAYO Revenue Recovery vs an ISA vs DIY CRM](https://dayorecovery.tech/questions/missed-lead-follow-up-options/): Compare who handles follow-up, what to budget for, and when each option fits.
+- [How do you route missed service calls to the right technician?](https://dayorecovery.tech/questions/route-missed-service-calls/): Assign callbacks by job type, coverage area, and availability; send exceptions to dispatch.
+- [Pipedrive vs. Close CRM: which is better for capturing service inquiries?](https://dayorecovery.tech/questions/pipedrive-vs-close-service-inquiries/): Compare web forms and phone and text setups, then test who gets the callback.
+- [How do you track which missed-appointment callbacks become booked jobs?](https://dayorecovery.tech/questions/track-callbacks-to-booked-jobs/): Link distinct requests to confirmed jobs and measure rebooking without confusing it with revenue.
+- [Close CRM vs. Conversica for lost-lead follow-up](https://dayorecovery.tech/questions/close-vs-conversica-lost-leads/): Compare CRM workflows and conversational reengagement, and test replies, opt-outs, and owner handoff.
+- [HubSpot Sales Hub vs. Pipedrive for field-agent routing](https://dayorecovery.tech/questions/hubspot-vs-pipedrive-field-agent-routing/): Compare territory rules, paid-plan requirements, and the fallback for unassigned leads.
+- [How much do callback and estimate follow-up tools cost per month?](https://dayorecovery.tech/questions/callback-follow-up-software-cost/): Compare published US vendor prices, billing periods, users, and additional charges.
 
 ## Services
 
@@ -36,14 +36,14 @@
 
 ## Portfolio and profiles
 
-- [About Ifedayo Idowu](https://ifedayo-idowu.pages.dev/about/): Professional profile, technical experience backed by case studies and source code, and verified profile links.
-- [Interactive 3D portfolio](https://ifedayo-idowu.pages.dev/)
-- [Cloud CI/CD case study](https://ifedayo-idowu.pages.dev/case-studies/devops-cicd/): How the repository defines API builds, checks, deployments, and rollback.
-- [Interactive 3D portfolio case study](https://ifedayo-idowu.pages.dev/case-studies/web-3d-portfolio/): How a real-time 3D scene sits alongside readable HTML content.
-- [AbiaEats case study](https://ifedayo-idowu.pages.dev/case-studies/abiaeats/): Customer checkout, manual payment confirmation, and restaurant order management in a food ordering marketplace.
-- [DevOps and CI/CD services](https://ifedayo-idowu.pages.dev/services/devops-cicd/): Remote help with GitHub Actions pipelines, container deployments, and AWS infrastructure defined in Terraform.
-- [Web design and development services](https://ifedayo-idowu.pages.dev/services/web-design/): Remote design and development for small-business websites and interactive web experiences.
-- [DAYO Revenue Recovery](https://ifedayo-idowu.pages.dev/dayo/): Check local search and AI visibility, capture and follow up on inquiries, and track confirmed bookings or closed work.
+- [About Ifedayo Idowu](https://dayorecovery.tech/about/): Professional profile, technical experience backed by case studies and source code, and verified profile links.
+- [Interactive 3D portfolio](https://dayorecovery.tech/)
+- [Cloud CI/CD case study](https://dayorecovery.tech/case-studies/devops-cicd/): How the repository defines API builds, checks, deployments, and rollback.
+- [Interactive 3D portfolio case study](https://dayorecovery.tech/case-studies/web-3d-portfolio/): How a real-time 3D scene sits alongside readable HTML content.
+- [AbiaEats case study](https://dayorecovery.tech/case-studies/abiaeats/): Customer checkout, manual payment confirmation, and restaurant order management in a food ordering marketplace.
+- [DevOps and CI/CD services](https://dayorecovery.tech/services/devops-cicd/): Remote help with GitHub Actions pipelines, container deployments, and AWS infrastructure defined in Terraform.
+- [Web design and development services](https://dayorecovery.tech/services/web-design/): Remote design and development for small-business websites and interactive web experiences.
+- [DAYO Revenue Recovery](https://dayorecovery.tech/dayo/): Check local search and AI visibility, capture and follow up on inquiries, and track confirmed bookings or closed work.
 - [AWS CI/CD project](https://github.com/Matthias141/my-cicd-project)
 - [Ifedayo Tech Academy](https://ifedayo-tech-academy.vercel.app/)
 - [GitHub](https://github.com/Matthias141)
@@ -52,6 +52,6 @@
 
 ## DAYO Revenue Recovery use cases
 
-- [DAYO Revenue Recovery for realtors](https://ifedayo-idowu.pages.dev/dayo/realtors/): Check how buyers find an agent, capture showing requests on a standalone listing page, and see the steps for agent notification, follow-up, handoff, and confirmed outcomes.
-- [DAYO Revenue Recovery for home services](https://ifedayo-idowu.pages.dev/dayo/home-services/): See how plumbing, HVAC, and roofing teams capture local requests, route missed calls to dispatch, follow up on open estimates, and report bookings and completed jobs.
-- [DAYO Revenue Recovery for auto repair](https://ifedayo-idowu.pages.dev/dayo/auto-repair/): See how repair shops capture appointment requests, hand callbacks and declined-work tasks to service advisors, and track confirmed appointments separately from completed repairs.
+- [DAYO Revenue Recovery for realtors](https://dayorecovery.tech/dayo/realtors/): Check how buyers find an agent, capture showing requests on a standalone listing page, and see the steps for agent notification, follow-up, handoff, and confirmed outcomes.
+- [DAYO Revenue Recovery for home services](https://dayorecovery.tech/dayo/home-services/): See how plumbing, HVAC, and roofing teams capture local requests, route missed calls to dispatch, follow up on open estimates, and report bookings and completed jobs.
+- [DAYO Revenue Recovery for auto repair](https://dayorecovery.tech/dayo/auto-repair/): See how repair shops capture appointment requests, hand callbacks and declined-work tasks to service advisors, and track confirmed appointments separately from completed repairs.
