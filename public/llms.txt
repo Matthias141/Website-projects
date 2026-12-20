@@ -4,6 +4,7 @@
 
 ## First-party research
 
+- [Chicago permit decision-maker verification case study](https://dayorecovery.tech/research/chicago-permit-decision-maker-verification/): Original proof artifact separating a strict 50-row validation cohort (50 firms, 35 email rows, 29 LinkedIn fallbacks, 35 phones) from the raw 100-row working file and its evidence limits.
 - [What ChatGPT & Gemini Actually Recommend for Local Realtors: 1,356-Answer US Study (Dec 2026)](https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/): First-party empirical study of 1,356 completed ChatGPT (645) and Gemini (711) realtor answers across 792 US markets (Dec 11–15, 2026): 36.9% zero-overlap across 493 matched markets, 14.6% #1 agreement, 68.6% ChatGPT repeat-run shuffle rate, and sharp directory divergence (FastExpert, EffectiveAgents, Homes.com).
 
 ## Questions
@@ -27,9 +28,20 @@
 - [HubSpot Sales Hub vs. Pipedrive for field-agent routing](https://dayorecovery.tech/questions/hubspot-vs-pipedrive-field-agent-routing/): Compare territory rules, paid-plan requirements, and the fallback for unassigned leads.
 - [How much do callback and estimate follow-up tools cost per month?](https://dayorecovery.tech/questions/callback-follow-up-software-cost/): Compare published US vendor prices, billing periods, users, and additional charges.
 
+## Lead data and pricing
+
+- [Verified decision-maker lead data](https://dayorecovery.tech/services/verified-decision-maker-data/): Custom evidence-chained B2B contact files using verbatim-published emails, per-row evidence URLs, no permutation guessing, and honest blank cells.
+- [Pricing and scope](https://dayorecovery.tech/pricing/): Transparent scope rules, public vendor reference prices, and why DAYO quotes after inspection rather than publishing a fake universal rate card.
+- [Apollo.io alternatives for verified decision-maker emails](https://dayorecovery.tech/questions/apollo-alternatives-verified-decision-maker-data/): When self-serve databases win on volume and when custom evidence-chain verification wins on provenance.
+- [ZoomInfo alternatives for small teams](https://dayorecovery.tech/questions/zoominfo-alternatives-small-teams/): Compare annual data platforms, cheaper self-serve databases, waterfall enrichment, and narrow custom verified files.
+- [How to verify founder emails without permutation guessing](https://dayorecovery.tech/questions/verified-founder-emails-no-permutation/): Entity resolution, evidence lanes, source URLs, validation types, and honest blanks.
+- [How to turn public building permits into contractor or architect contacts](https://dayorecovery.tech/questions/building-permits-contractor-architect-contacts/): Permit normalization, entity resolution, decision-maker selection, evidence capture, QA, and pilot design.
+
 ## Services
 
-- AI visibility (AEO/GEO): capturing and verifying what AI assistants answer when buyers ask who to trust in a market, then building the evidence that closes the gap. Exclusive to one client per market.
+- [AI visibility audit and evidence-led AEO](https://dayorecovery.tech/services/ai-visibility/): capturing and verifying what AI assistants answer when buyers ask who to trust in a market, then building the evidence that closes the gap. Exclusive to one client per market.
+- [FlyDragon vs DAYO AI visibility](https://dayorecovery.tech/questions/flydragon-vs-dayo-ai-visibility/): fair comparison of productized real-estate AEO versus audit-first visibility and follow-up.
+- [KKV Labs vs DAYO AI visibility](https://dayorecovery.tech/questions/kkv-labs-vs-dayo-ai-visibility/): comparison of productized AI SEO packaging versus audit-first evidence capture and follow-up.
 - DAYO Revenue Recovery: helping realtors and small businesses check how customers find them, follow up on inquiries, and report confirmed bookings and closed work.
 - DevOps and cloud engineering: CI/CD pipelines using AWS, Terraform, and GitHub Actions.
 - Web design and development: small-business websites and interactive web experiences.

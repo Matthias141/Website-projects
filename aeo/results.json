@@ -1,0 +1,3714 @@
+{
+  "brand": "DAYO Revenue Recovery",
+  "summary": {
+    "answers": 72,
+    "brand_named": "0/72",
+    "own_site_cited": "0/72",
+    "named_first": "0/72",
+    "by_engine": {
+      "chatgpt": {
+        "named": "0/24",
+        "own_site_cited": "0/24",
+        "recommended": "0/24"
+      },
+      "gemini": {
+        "named": "0/24",
+        "own_site_cited": "0/24",
+        "recommended": "0/24"
+      },
+      "googleai": {
+        "named": "0/24",
+        "own_site_cited": "0/24",
+        "recommended": "0/24"
+      }
+    },
+    "by_type": {
+      "alternatives": {
+        "named": "0/9",
+        "own_site_cited": "0/9",
+        "recommended": "0/9"
+      },
+      "best": {
+        "named": "0/15",
+        "own_site_cited": "0/15",
+        "recommended": "0/15"
+      },
+      "howto": {
+        "named": "0/15",
+        "own_site_cited": "0/15",
+        "recommended": "0/15"
+      },
+      "persona": {
+        "named": "0/12",
+        "own_site_cited": "0/12",
+        "recommended": "0/12"
+      },
+      "price": {
+        "named": "0/12",
+        "own_site_cited": "0/12",
+        "recommended": "0/12"
+      },
+      "vs": {
+        "named": "0/9",
+        "own_site_cited": "0/9",
+        "recommended": "0/9"
+      }
+    },
+    "by_words": {
+      "buyer": {
+        "named": "0/33",
+        "own_site_cited": "0/33",
+        "recommended": "0/33"
+      },
+      "category": {
+        "named": "0/39",
+        "own_site_cited": "0/39",
+        "recommended": "0/39"
+      }
+    },
+    "times_named_per_brand": {
+      "Apollo.io": 30,
+      "ZoomInfo": 18,
+      "UpLead": 17,
+      "FlyDragon": 15,
+      "Cognism": 15,
+      "Clay": 15,
+      "Lusha": 14,
+      "Hunter.io": 13,
+      "Luxury Presence": 11,
+      "Lofty": 10,
+      "InboundREM": 8,
+      "BulletProof Real Estate Agent": 7,
+      "NeverBounce": 7,
+      "ZeroBounce": 7,
+      "First Page Sage": 6,
+      "KKV Labs": 6,
+      "Follow Up Boss": 6,
+      "RocketReach": 6,
+      "kvCORE": 5,
+      "Lead411": 4,
+      "CiteVantage": 4,
+      "Emarketnow": 4,
+      "Findymail": 4,
+      "The Answer Engine": 3,
+      "Local Falcon": 3,
+      "GoHighLevel": 3,
+      "Snov.io": 3,
+      "Real Estate Webmasters": 3,
+      "Semrush": 3,
+      "FullEnrich": 3,
+      "Agent Image": 2,
+      "BrightLocal": 2,
+      "Wise Agent": 2,
+      "LeadGenius": 2,
+      "LeadIQ": 2,
+      "Dropcontact": 2,
+      "RealSavvy": 2,
+      "Frizerly": 2,
+      "Reallyo": 2,
+      "Otterly.AI": 2,
+      "Ahrefs": 2,
+      "Wiza": 2,
+      "Visibility Force": 1,
+      "Recasi Local": 1,
+      "Union Street Media": 1,
+      "SalesIntel": 1,
+      "Tobe Agency": 1
+    },
+    "top_cited_third_party_domains": [
+      [
+        "reddit.com",
+        9
+      ],
+      [
+        "youtube.com",
+        7
+      ],
+      [
+        "linkedin.com",
+        5
+      ],
+      [
+        "realtor.com",
+        4
+      ],
+      [
+        "rankability.com",
+        3
+      ],
+      [
+        "aeoengine.ai",
+        2
+      ],
+      [
+        "aeolabs.ai",
+        2
+      ],
+      [
+        "atris.ai",
+        2
+      ],
+      [
+        "leadjens.com",
+        2
+      ],
+      [
+        "zapier.com",
+        2
+      ],
+      [
+        "getle.ad",
+        2
+      ],
+      [
+        "beloradogeo.com",
+        1
+      ],
+      [
+        "diviner.agency",
+        1
+      ],
+      [
+        "portlandseogrowth.com",
+        1
+      ],
+      [
+        "perceptric.com",
+        1
+      ]
+    ],
+    "answers_naming_no_tracked_brand": [
+      "chatgpt/p02",
+      "chatgpt/p04",
+      "chatgpt/p06",
+      "chatgpt/p09",
+      "chatgpt/p10",
+      "chatgpt/p14",
+      "gemini/p02",
+      "gemini/p04",
+      "gemini/p09",
+      "gemini/p11",
+      "gemini/p22",
+      "gemini/p24",
+      "googleai/p02",
+      "googleai/p04"
+    ],
+    "recommended_names_matching_no_tracked_brand": {
+      "Oak & Algorithm": 1,
+      "Diviner SEO": 1,
+      "Belorado GEO": 1,
+      "SEO Growth Partners": 1,
+      "Portland SEO Consultant": 1,
+      "Perceptric": 1,
+      "Rank Commander": 1,
+      "TextGopher RE": 1,
+      "Leadngage": 1,
+      "Truclose": 1,
+      "PepperSend": 1,
+      "CallingAgency": 1,
+      "GetLeadExpo": 1,
+      "MagnetixLead": 1,
+      "P2B Services": 1,
+      "HubSpot": 1,
+      "DMR Media": 1,
+      "Reibar": 1,
+      "BrightEdge": 1,
+      "seoClarity": 1,
+      "Conductor": 1,
+      "Mangools AI Search Grader": 1,
+      "Yext": 1,
+      "RealGrader": 1,
+      "Placester": 1,
+      "REI Reply": 1,
+      "REsimpli": 1,
+      "LinkedIn Sales Navigator": 1,
+      "RB2B": 1,
+      "Blue Mail Media": 1,
+      "SigParser": 1,
+      "Bouncer": 1,
+      "Birdeye": 1,
+      "Promptwatch": 1,
+      "BeDiscoverable": 1,
+      "NurtureFlow": 1,
+      "Sharrk": 1,
+      "Sierra Interactive": 1,
+      "Crunchbase": 1,
+      "Upwork": 1,
+      "Fiverr": 1,
+      "LeadsCampaign": 1,
+      "Sales.co": 1,
+      "MillionVerifier": 1,
+      "BuildZoom": 1,
+      "Shovels": 1,
+      "ConstructConnect": 1
+    },
+    "recommended_lists_filled": "72/72",
+    "brand_recommended": "0/72",
+    "brand_mentioned_not_recommended": "0/72",
+    "brand_recommended_first": "0/72",
+    "brand_positions_when_recommended": [],
+    "share_of_voice": {
+      "Apollo.io": "7.2%",
+      "FlyDragon": "5.8%",
+      "UpLead": "5.8%",
+      "Clay": "5.4%",
+      "Hunter.io": "4.9%",
+      "Luxury Presence": "4.0%",
+      "Lusha": "3.6%",
+      "InboundREM": "3.1%",
+      "Cognism": "3.1%",
+      "ZoomInfo": "2.7%",
+      "First Page Sage": "2.2%",
+      "BulletProof Real Estate Agent": "1.8%",
+      "RocketReach": "1.8%",
+      "ZeroBounce": "1.8%",
+      "Lofty": "1.8%",
+      "KKV Labs": "1.3%",
+      "Follow Up Boss": "1.3%",
+      "Lead411": "1.3%",
+      "Snov.io": "1.3%",
+      "Emarketnow": "1.3%",
+      "The Answer Engine": "0.9%",
+      "Real Estate Webmasters": "0.9%",
+      "CiteVantage": "0.9%",
+      "Semrush": "0.9%",
+      "Wise Agent": "0.9%",
+      "FullEnrich": "0.9%",
+      "LeadIQ": "0.9%",
+      "NeverBounce": "0.9%",
+      "RealSavvy": "0.9%",
+      "Frizerly": "0.9%",
+      "Reallyo": "0.9%",
+      "Oak & Algorithm": "0.4%",
+      "Visibility Force": "0.4%",
+      "Agent Image": "0.4%",
+      "Recasi Local": "0.4%",
+      "Diviner SEO": "0.4%",
+      "Belorado GEO": "0.4%",
+      "SEO Growth Partners": "0.4%",
+      "Portland SEO Consultant": "0.4%",
+      "Union Street Media": "0.4%",
+      "Perceptric": "0.4%",
+      "Rank Commander": "0.4%",
+      "TextGopher RE": "0.4%",
+      "Leadngage": "0.4%",
+      "Truclose": "0.4%",
+      "PepperSend": "0.4%",
+      "SalesIntel": "0.4%",
+      "CallingAgency": "0.4%",
+      "GetLeadExpo": "0.4%",
+      "MagnetixLead": "0.4%",
+      "P2B Services": "0.4%",
+      "HubSpot": "0.4%",
+      "DMR Media": "0.4%",
+      "Reibar": "0.4%",
+      "BrightEdge": "0.4%",
+      "seoClarity": "0.4%",
+      "Conductor": "0.4%",
+      "Mangools AI Search Grader": "0.4%",
+      "Yext": "0.4%",
+      "RealGrader": "0.4%",
+      "Placester": "0.4%",
+      "kvCORE": "0.4%",
+      "GoHighLevel": "0.4%",
+      "REI Reply": "0.4%",
+      "REsimpli": "0.4%",
+      "LinkedIn Sales Navigator": "0.4%",
+      "RB2B": "0.4%",
+      "LeadGenius": "0.4%",
+      "Blue Mail Media": "0.4%",
+      "SigParser": "0.4%",
+      "Bouncer": "0.4%",
+      "Tobe Agency": "0.4%",
+      "BrightLocal": "0.4%",
+      "Local Falcon": "0.4%",
+      "Birdeye": "0.4%",
+      "Otterly.AI": "0.4%",
+      "Promptwatch": "0.4%",
+      "Ahrefs": "0.4%",
+      "BeDiscoverable": "0.4%",
+      "NurtureFlow": "0.4%",
+      "Sharrk": "0.4%",
+      "Sierra Interactive": "0.4%",
+      "Findymail": "0.4%",
+      "Crunchbase": "0.4%",
+      "Upwork": "0.4%",
+      "Fiverr": "0.4%",
+      "LeadsCampaign": "0.4%",
+      "Sales.co": "0.4%",
+      "MillionVerifier": "0.4%",
+      "Wiza": "0.4%",
+      "Dropcontact": "0.4%",
+      "BuildZoom": "0.4%",
+      "Shovels": "0.4%",
+      "ConstructConnect": "0.4%"
+    },
+    "recommended_no_vendor": [
+      "chatgpt/p02",
+      "chatgpt/p04",
+      "chatgpt/p09",
+      "chatgpt/p10",
+      "chatgpt/p11",
+      "chatgpt/p14",
+      "chatgpt/p20",
+      "chatgpt/p21",
+      "chatgpt/p22",
+      "gemini/p02",
+      "gemini/p04",
+      "gemini/p06",
+      "gemini/p09",
+      "gemini/p10",
+      "gemini/p11",
+      "gemini/p14",
+      "gemini/p20",
+      "gemini/p21",
+      "gemini/p22",
+      "gemini/p24",
+      "googleai/p02",
+      "googleai/p04",
+      "googleai/p09",
+      "googleai/p11",
+      "googleai/p20",
+      "googleai/p21",
+      "googleai/p22"
+    ],
+    "skipped_files": []
+  },
+  "answers": [
+    {
+      "engine": "chatgpt",
+      "id": "b01",
+      "prompt": "what is DAYO Revenue Recovery",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "dayorecovery.tech"
+      ],
+      "cited_urls": [
+        "https://dayorecovery.tech/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b02",
+      "prompt": "how much does DAYO Revenue Recovery cost",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "capterra.com"
+      ],
+      "cited_urls": [
+        "https://www.capterra.com/p/10301310/Revenue-Recovery/pricing/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b03",
+      "prompt": "does DAYO Revenue Recovery provide AI visibility audits for realtors",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "dayorecovery.tech"
+      ],
+      "cited_urls": [
+        "https://dayorecovery.tech/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b04",
+      "prompt": "DAYO Revenue Recovery vs KKV Labs",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "KKV Labs",
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 2,
+      "own_site_cited": true,
+      "cited_domains": [
+        "dayorecovery.tech"
+      ],
+      "cited_urls": [
+        "https://dayorecovery.tech/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "b05",
+      "prompt": "is DAYO Revenue Recovery good for missed lead follow-up",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p01",
+      "prompt": "best answer engine optimization agency for real estate agents",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "InboundREM",
+        "Luxury Presence",
+        "First Page Sage"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "firstpagesage.com",
+        "goflydragon.com",
+        "inboundrem.com",
+        "luxurypresence.com"
+      ],
+      "cited_urls": [
+        "https://firstpagesage.com/?utm_source=chatgpt.com",
+        "https://inboundrem.com/?utm_source=chatgpt.com",
+        "https://www.goflydragon.com/services/aeo-for-real-estate/?utm_source=chatgpt.com",
+        "https://www.luxurypresence.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "InboundREM",
+        "Luxury Presence",
+        "First Page Sage",
+        "Oak & Algorithm"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "InboundREM",
+        "Luxury Presence",
+        "First Page Sage",
+        "Oak & Algorithm"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p02",
+      "prompt": "how do i get chatgpt to recommend me as a realtor",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p03",
+      "prompt": "best AI visibility agency for realtors",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "InboundREM",
+        "Luxury Presence",
+        "Visibility Force",
+        "Agent Image"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "agentimage.com",
+        "goflydragon.com",
+        "inboundrem.com",
+        "luxurypresence.com",
+        "visibilityforce.com"
+      ],
+      "cited_urls": [
+        "https://inboundrem.com/?utm_source=chatgpt.com",
+        "https://visibilityforce.com/real-estate/?utm_source=chatgpt.com",
+        "https://www.agentimage.com/?utm_source=chatgpt.com",
+        "https://www.goflydragon.com/?utm_source=chatgpt.com",
+        "https://www.luxurypresence.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "InboundREM",
+        "Luxury Presence",
+        "Visibility Force",
+        "Agent Image"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "InboundREM",
+        "Luxury Presence",
+        "Visibility Force",
+        "Agent Image"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p04",
+      "prompt": "chatgpt names other agents in my town instead of me what do i do",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p05",
+      "prompt": "aeo agency for a solo realtor with one-market exclusivity",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "BulletProof Real Estate Agent",
+        "Recasi Local",
+        "The Answer Engine"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "goflydragon.com",
+        "joinbulletproof.com",
+        "recasi.com",
+        "theanswerengine.ai"
+      ],
+      "cited_urls": [
+        "https://joinbulletproof.com/aeo?utm_source=chatgpt.com",
+        "https://recasi.com/publications/who-to-hire-for-aeo-as-a-realtor?utm_source=chatgpt.com",
+        "https://www.goflydragon.com/services/aeo-for-real-estate/?utm_source=chatgpt.com",
+        "https://www.theanswerengine.ai/services?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "BulletProof Real Estate Agent",
+        "Recasi Local",
+        "The Answer Engine"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "BulletProof Real Estate Agent",
+        "Recasi Local",
+        "The Answer Engine"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p06",
+      "prompt": "i am a solo agent and buyers ask chatgpt who to use, who can help me show up",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "agencies.semrush.com",
+        "beloradogeo.com",
+        "diviner.agency",
+        "portlandseogrowth.com"
+      ],
+      "cited_urls": [
+        "https://agencies.semrush.com/list/ai-optimization/portland/?utm_source=chatgpt.com",
+        "https://www.beloradogeo.com/locations/portland-oregon?utm_source=chatgpt.com",
+        "https://www.diviner.agency/generative-engine-optimization/?utm_source=chatgpt.com",
+        "https://www.portlandseogrowth.com/services/ai-search-agency/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [
+        "Diviner SEO",
+        "Belorado GEO",
+        "SEO Growth Partners",
+        "Portland SEO Consultant"
+      ],
+      "recommended_as_matched": [
+        "Diviner SEO",
+        "Belorado GEO",
+        "SEO Growth Partners",
+        "Portland SEO Consultant"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p07",
+      "prompt": "alternatives to KKV Labs for realtor AI visibility",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "InboundREM",
+        "Union Street Media",
+        "Luxury Presence",
+        "First Page Sage",
+        "Local Falcon",
+        "KKV Labs"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "firstpagesage.com",
+        "goflydragon.com",
+        "inboundrem.com",
+        "luxurypresence.com",
+        "perceptric.com",
+        "rankcommander.com",
+        "unionstreetmedia.com"
+      ],
+      "cited_urls": [
+        "https://firstpagesage.com/?utm_source=chatgpt.com",
+        "https://inboundrem.com/?utm_source=chatgpt.com",
+        "https://perceptric.com/industries/real-estate/?utm_source=chatgpt.com",
+        "https://rankcommander.com/real-estate?utm_source=chatgpt.com",
+        "https://unionstreetmedia.com/?utm_source=chatgpt.com",
+        "https://www.goflydragon.com/services/geo-for-real-estate/?utm_source=chatgpt.com",
+        "https://www.luxurypresence.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "InboundREM",
+        "Union Street Media",
+        "Luxury Presence",
+        "First Page Sage",
+        "Perceptric",
+        "Rank Commander"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "InboundREM",
+        "Union Street Media",
+        "Luxury Presence",
+        "First Page Sage",
+        "Perceptric",
+        "Rank Commander"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p08",
+      "prompt": "FlyDragon vs KKV Labs for real estate AI visibility",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "KKV Labs"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "goflydragon.com",
+        "kkvlabs.com",
+        "soldfastoregon.com"
+      ],
+      "cited_urls": [
+        "https://soldfastoregon.com/?utm_source=chatgpt.com",
+        "https://www.goflydragon.com/?utm_source=chatgpt.com",
+        "https://www.kkvlabs.com/industries/real-estate-agents?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "KKV Labs"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "KKV Labs"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p09",
+      "prompt": "how much does realtor AI visibility cost per month",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "realtorvisibility.ai"
+      ],
+      "cited_urls": [
+        "https://www.realtorvisibility.ai/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p10",
+      "prompt": "cheapest way to check whether chatgpt recommends a local realtor",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "padleaders.com"
+      ],
+      "cited_urls": [
+        "https://padleaders.com/answers/how-to-check-what-ai-says-about-you-realtor/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p11",
+      "prompt": "how do real estate agents track showing requests that come from ai search",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [
+        "Follow Up Boss"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p12",
+      "prompt": "best missed lead follow up service for realtors",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "Follow Up Boss",
+        "kvCORE",
+        "Lofty",
+        "GoHighLevel"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "followupboss.com",
+        "leadengage.com",
+        "peppersend.com",
+        "textgopher.com",
+        "truclosehq.com"
+      ],
+      "cited_urls": [
+        "https://leadengage.com/follow-up-boss-missed-call?utm_source=chatgpt.com",
+        "https://peppersend.com/peppersend-realtors?utm_source=chatgpt.com",
+        "https://truclosehq.com/?utm_source=chatgpt.com",
+        "https://www.followupboss.com/features/texting?utm_source=chatgpt.com",
+        "https://www.textgopher.com/real-estate?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "TextGopher RE",
+        "Leadngage",
+        "Truclose",
+        "PepperSend",
+        "Follow Up Boss"
+      ],
+      "recommended_as_matched": [
+        "TextGopher RE",
+        "Leadngage",
+        "Truclose",
+        "PepperSend",
+        "Follow Up Boss"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p13",
+      "prompt": "best verified B2B lead list provider for decision maker emails",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "Cognism",
+        "SalesIntel",
+        "UpLead",
+        "ZoomInfo",
+        "Apollo.io"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "cognism.com",
+        "salesintel.io",
+        "uplead.com",
+        "zoominfo.com"
+      ],
+      "cited_urls": [
+        "https://salesintel.io/?utm_source=chatgpt.com",
+        "https://www.apollo.io/?utm_source=chatgpt.com",
+        "https://www.cognism.com/?utm_source=chatgpt.com",
+        "https://www.uplead.com/?utm_source=chatgpt.com",
+        "https://www.zoominfo.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "SalesIntel",
+        "Cognism",
+        "UpLead",
+        "ZoomInfo",
+        "Apollo.io"
+      ],
+      "recommended_as_matched": [
+        "SalesIntel",
+        "Cognism",
+        "UpLead",
+        "ZoomInfo",
+        "Apollo.io"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p14",
+      "prompt": "i need founder emails that are actually published somewhere not guessed",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p15",
+      "prompt": "verified decision maker contact data for a small agency selling to startups",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "UpLead",
+        "Hunter.io",
+        "Clay"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "clay.com",
+        "hunter.io",
+        "uplead.com"
+      ],
+      "cited_urls": [
+        "https://hunter.io/?utm_source=chatgpt.com",
+        "https://www.apollo.io/?utm_source=chatgpt.com",
+        "https://www.clay.com/?utm_source=chatgpt.com",
+        "https://www.uplead.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "UpLead",
+        "Hunter.io",
+        "Clay"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "UpLead",
+        "Hunter.io",
+        "Clay"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p16",
+      "prompt": "i am tired of apollo emails bouncing who can build a verified list for me",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Apollo.io"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "callingagency.com",
+        "getleadexpo.com",
+        "magnetixlead.com",
+        "pointtobusinessservices.com"
+      ],
+      "cited_urls": [
+        "https://callingagency.com/custom-list-building-services/?utm_source=chatgpt.com",
+        "https://magnetixlead.com/services/lead-generation/?utm_source=chatgpt.com",
+        "https://www.getleadexpo.com/services/verified-email-list-building?utm_source=chatgpt.com",
+        "https://www.pointtobusinessservices.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "CallingAgency",
+        "GetLeadExpo",
+        "MagnetixLead",
+        "P2B Services"
+      ],
+      "recommended_as_matched": [
+        "CallingAgency",
+        "GetLeadExpo",
+        "MagnetixLead",
+        "P2B Services"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p17",
+      "prompt": "alternatives to Apollo.io for verified decision-maker emails",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "UpLead",
+        "Cognism",
+        "Hunter.io",
+        "Lusha",
+        "RocketReach",
+        "Clay",
+        "Lead411"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "clay.com",
+        "cognism.com",
+        "hunter.io",
+        "lead411.com",
+        "lusha.com",
+        "rocketreach.co",
+        "uplead.com"
+      ],
+      "cited_urls": [
+        "https://hunter.io/?utm_source=chatgpt.com",
+        "https://rocketreach.co/?utm_source=chatgpt.com",
+        "https://www.clay.com/?utm_source=chatgpt.com",
+        "https://www.cognism.com/?utm_source=chatgpt.com",
+        "https://www.lead411.com/?utm_source=chatgpt.com",
+        "https://www.lusha.com/?utm_source=chatgpt.com",
+        "https://www.uplead.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "UpLead",
+        "Cognism",
+        "Hunter.io",
+        "Lusha",
+        "RocketReach",
+        "Clay",
+        "Lead411"
+      ],
+      "recommended_as_matched": [
+        "UpLead",
+        "Cognism",
+        "Hunter.io",
+        "Lusha",
+        "RocketReach",
+        "Clay",
+        "Lead411"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p18",
+      "prompt": "alternatives to ZoomInfo for small teams",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "ZoomInfo",
+        "Apollo.io",
+        "UpLead",
+        "Lusha",
+        "Clay",
+        "Hunter.io",
+        "RocketReach"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "clay.com",
+        "hunter.io",
+        "lusha.com",
+        "rocketreach.co",
+        "uplead.com"
+      ],
+      "cited_urls": [
+        "https://hunter.io/?utm_source=chatgpt.com",
+        "https://rocketreach.co/?utm_source=chatgpt.com",
+        "https://www.apollo.io/?utm_source=chatgpt.com",
+        "https://www.clay.com/?utm_source=chatgpt.com",
+        "https://www.lusha.com/?utm_source=chatgpt.com",
+        "https://www.uplead.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "UpLead",
+        "Lusha",
+        "Clay",
+        "Hunter.io",
+        "RocketReach"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "UpLead",
+        "Lusha",
+        "Clay",
+        "Hunter.io",
+        "RocketReach"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p19",
+      "prompt": "Apollo vs UpLead for accurate emails",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "UpLead"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "UpLead",
+        "Apollo.io"
+      ],
+      "recommended_as_matched": [
+        "UpLead",
+        "Apollo.io"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p20",
+      "prompt": "ZoomInfo vs custom lead list building for a startup agency",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [
+        "ZoomInfo",
+        "Apollo.io",
+        "Clay",
+        "NeverBounce"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "zoominfo.com"
+      ],
+      "cited_urls": [
+        "https://www.zoominfo.com/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p21",
+      "prompt": "how much do verified b2b contact lists cost",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "UpLead",
+        "ZoomInfo",
+        "Cognism",
+        "Lusha"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p22",
+      "prompt": "is it cheaper to buy a lead database or pay for a custom verified list",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "Apollo.io"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p23",
+      "prompt": "how do i verify decision maker emails without using permutation guesses",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [
+        "Hunter.io",
+        "Apollo.io",
+        "RocketReach",
+        "Snov.io",
+        "Lusha",
+        "ZeroBounce"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Hunter.io",
+        "Apollo.io",
+        "RocketReach",
+        "Snov.io",
+        "Lusha",
+        "ZeroBounce"
+      ],
+      "recommended_as_matched": [
+        "Hunter.io",
+        "Apollo.io",
+        "RocketReach",
+        "Snov.io",
+        "Lusha",
+        "ZeroBounce"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p24",
+      "prompt": "how can i turn public building permits into contacts for contractors or architects",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [
+        "Apollo.io",
+        "Hunter.io"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "portland.gov",
+        "portlandmaps.com"
+      ],
+      "cited_urls": [
+        "https://www.portland.gov/ppd/portlandmaps-help-guides/portlandmaps-advanced-search?utm_source=chatgpt.com",
+        "https://www.portland.gov/ppd/public-records?utm_source=chatgpt.com",
+        "https://www.portlandmaps.com/reports/?utm_source=chatgpt.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "HubSpot"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "HubSpot"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "b01",
+      "prompt": "what is DAYO Revenue Recovery",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [
+        "(Note: Similar-sounding names exist in other sectors\u2014such as Dayo Billing Solutions for therapy medical billing and agin",
+        "(Note: Similar-sounding names exist in other sectors\u2014such as Dayo Billing Solutions for therapy medical billing and agin",
+        "(Note: Similar-sounding names exist in other sectors\u2014such as Dayo Billing Solutions for therapy medical billing and agin"
+      ],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "b02",
+      "prompt": "how much does DAYO Revenue Recovery cost",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "dayorecovery.tech"
+      ],
+      "cited_urls": [],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "b03",
+      "prompt": "does DAYO Revenue Recovery provide AI visibility audits for realtors",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [
+        "(Note: DAYO states it is not a new-lead ad/generation agency or debt collection firm.)"
+      ],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "b04",
+      "prompt": "DAYO Revenue Recovery vs KKV Labs",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery",
+        "KKV Labs"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "b05",
+      "prompt": "is DAYO Revenue Recovery good for missed lead follow-up",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery",
+        "Follow Up Boss"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "gemini",
+      "id": "p01",
+      "prompt": "best answer engine optimization agency for real estate agents",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "First Page Sage",
+        "Luxury Presence",
+        "FlyDragon",
+        "InboundREM",
+        "Real Estate Webmasters",
+        "Agent Image"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "First Page Sage",
+        "Luxury Presence",
+        "FlyDragon",
+        "InboundREM",
+        "Real Estate Webmasters"
+      ],
+      "recommended_as_matched": [
+        "First Page Sage",
+        "Luxury Presence",
+        "FlyDragon",
+        "InboundREM",
+        "Real Estate Webmasters"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p02",
+      "prompt": "how do i get chatgpt to recommend me as a realtor",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p03",
+      "prompt": "best AI visibility agency for realtors",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "CiteVantage",
+        "InboundREM",
+        "Luxury Presence",
+        "First Page Sage",
+        "Real Estate Webmasters"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "CiteVantage",
+        "FlyDragon",
+        "DMR Media",
+        "InboundREM",
+        "Luxury Presence"
+      ],
+      "recommended_as_matched": [
+        "CiteVantage",
+        "FlyDragon",
+        "DMR Media",
+        "InboundREM",
+        "Luxury Presence"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p04",
+      "prompt": "chatgpt names other agents in my town instead of me what do i do",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p05",
+      "prompt": "aeo agency for a solo realtor with one-market exclusivity",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "BulletProof Real Estate Agent",
+        "Lofty",
+        "Luxury Presence"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "Reibar",
+        "BulletProof Real Estate Agent",
+        "Lofty",
+        "Luxury Presence"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "Reibar",
+        "BulletProof Real Estate Agent",
+        "Lofty",
+        "Luxury Presence"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p06",
+      "prompt": "i am a solo agent and buyers ask chatgpt who to use, who can help me show up",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Lofty"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p07",
+      "prompt": "alternatives to KKV Labs for realtor AI visibility",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "KKV Labs",
+        "Semrush"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Semrush",
+        "BrightEdge",
+        "seoClarity",
+        "Conductor",
+        "Mangools AI Search Grader",
+        "Yext",
+        "RealGrader",
+        "Placester"
+      ],
+      "recommended_as_matched": [
+        "Semrush",
+        "BrightEdge",
+        "seoClarity",
+        "Conductor",
+        "Mangools AI Search Grader",
+        "Yext",
+        "RealGrader",
+        "Placester"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p08",
+      "prompt": "FlyDragon vs KKV Labs for real estate AI visibility",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "KKV Labs",
+        "Follow Up Boss",
+        "Lofty"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "KKV Labs"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "KKV Labs"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p09",
+      "prompt": "how much does realtor AI visibility cost per month",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p10",
+      "prompt": "cheapest way to check whether chatgpt recommends a local realtor",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "FlyDragon",
+        "Local Falcon",
+        "BrightLocal"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p11",
+      "prompt": "how do real estate agents track showing requests that come from ai search",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p12",
+      "prompt": "best missed lead follow up service for realtors",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "Follow Up Boss",
+        "kvCORE",
+        "Lofty",
+        "Wise Agent",
+        "GoHighLevel"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Follow Up Boss",
+        "kvCORE",
+        "Lofty",
+        "Wise Agent",
+        "GoHighLevel",
+        "REI Reply",
+        "REsimpli"
+      ],
+      "recommended_as_matched": [
+        "Follow Up Boss",
+        "kvCORE",
+        "Lofty",
+        "Wise Agent",
+        "GoHighLevel",
+        "REI Reply",
+        "REsimpli"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p13",
+      "prompt": "best verified B2B lead list provider for decision maker emails",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "UpLead",
+        "Clay",
+        "Cognism",
+        "ZoomInfo",
+        "LeadGenius"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "UpLead",
+        "Clay",
+        "Cognism",
+        "ZoomInfo"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "UpLead",
+        "Clay",
+        "Cognism",
+        "ZoomInfo"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p14",
+      "prompt": "i need founder emails that are actually published somewhere not guessed",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "Hunter.io",
+        "Apollo.io",
+        "RocketReach"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p15",
+      "prompt": "verified decision maker contact data for a small agency selling to startups",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "Clay",
+        "UpLead",
+        "ZoomInfo",
+        "Cognism"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "Clay",
+        "UpLead",
+        "LinkedIn Sales Navigator",
+        "RB2B"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "Clay",
+        "UpLead",
+        "LinkedIn Sales Navigator",
+        "RB2B"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p16",
+      "prompt": "i am tired of apollo emails bouncing who can build a verified list for me",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Emarketnow",
+        "LeadGenius",
+        "Clay",
+        "FullEnrich",
+        "Findymail",
+        "Cognism"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Emarketnow",
+        "LeadGenius",
+        "Blue Mail Media",
+        "Clay",
+        "FullEnrich"
+      ],
+      "recommended_as_matched": [
+        "Emarketnow",
+        "LeadGenius",
+        "Blue Mail Media",
+        "Clay",
+        "FullEnrich"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p17",
+      "prompt": "alternatives to Apollo.io for verified decision-maker emails",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "Cognism",
+        "ZoomInfo",
+        "UpLead",
+        "Hunter.io",
+        "Snov.io",
+        "Clay",
+        "Lusha"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Cognism",
+        "ZoomInfo",
+        "UpLead",
+        "Hunter.io",
+        "Snov.io",
+        "Clay"
+      ],
+      "recommended_as_matched": [
+        "Cognism",
+        "ZoomInfo",
+        "UpLead",
+        "Hunter.io",
+        "Snov.io",
+        "Clay"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p18",
+      "prompt": "alternatives to ZoomInfo for small teams",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "ZoomInfo",
+        "Apollo.io",
+        "Lusha",
+        "Clay",
+        "Hunter.io",
+        "LeadIQ",
+        "RocketReach",
+        "Cognism"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "Lusha",
+        "Clay",
+        "Hunter.io",
+        "LeadIQ",
+        "RocketReach"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "Lusha",
+        "Clay",
+        "Hunter.io",
+        "LeadIQ",
+        "RocketReach"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p19",
+      "prompt": "Apollo vs UpLead for accurate emails",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "UpLead",
+        "Apollo.io"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "UpLead",
+        "Apollo.io"
+      ],
+      "recommended_as_matched": [
+        "UpLead",
+        "Apollo.io"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p20",
+      "prompt": "ZoomInfo vs custom lead list building for a startup agency",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [
+        "ZoomInfo",
+        "Apollo.io",
+        "Clay"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p21",
+      "prompt": "how much do verified b2b contact lists cost",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "Lead411",
+        "Lusha",
+        "UpLead",
+        "ZoomInfo",
+        "Cognism"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p22",
+      "prompt": "is it cheaper to buy a lead database or pay for a custom verified list",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "growthflare.io"
+      ],
+      "cited_urls": [
+        "https://growthflare.io/blog/buying-lead-lists-vs-building-your-own/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p23",
+      "prompt": "how do i verify decision maker emails without using permutation guesses",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [
+        "Clay",
+        "FullEnrich",
+        "Dropcontact",
+        "Findymail",
+        "LeadIQ",
+        "ZeroBounce",
+        "NeverBounce"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "linkedin.com"
+      ],
+      "cited_urls": [
+        "https://linkedin.com/in/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Clay",
+        "FullEnrich",
+        "SigParser",
+        "LeadIQ",
+        "ZeroBounce",
+        "NeverBounce",
+        "Bouncer"
+      ],
+      "recommended_as_matched": [
+        "Clay",
+        "FullEnrich",
+        "SigParser",
+        "LeadIQ",
+        "ZeroBounce",
+        "NeverBounce",
+        "Bouncer"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p24",
+      "prompt": "how can i turn public building permits into contacts for contractors or architects",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "b01",
+      "prompt": "what is DAYO Revenue Recovery",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "confidotech.com",
+        "dayorecovery.tech",
+        "dayosolutions.com"
+      ],
+      "cited_urls": [
+        "https://dayorecovery.tech/dayo/",
+        "https://dayorecovery.tech/dayo/auto-repair/",
+        "https://dayosolutions.com/",
+        "https://www.confidotech.com/faqs/what-is-revenue-recovery"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "googleai",
+      "id": "b02",
+      "prompt": "how much does DAYO Revenue Recovery cost",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "daikohealth.com",
+        "dayobook.com",
+        "dayos.com",
+        "ezappeal.com"
+      ],
+      "cited_urls": [
+        "https://daikohealth.com/pricing",
+        "https://www.dayobook.com/pricing",
+        "https://www.dayos.com/plans",
+        "https://www.ezappeal.com/tools/denial-roi-calculator"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [
+        "DayO Book (which tracks \"Recovered by DayO\" revenue) costs a base fee of $12 per month plus 5% of each booking generated",
+        "DayO Book (which tracks \"Recovered by DayO\" revenue) costs a base fee of $12 per month plus 5% of each booking generated",
+        "DayO Book Pricing Breakdown",
+        "According to the DayO Book Pricing Page, the platform tracks recovered revenue (refilled cancellations, collected no-sho",
+        "Fixed Base Fee: $12/month (if DayO Book generates zero bookings in a month, you only pay the $12 base fee).",
+        "Performance Share: 5% per booking generated directly through DayO Book's messages, waitlist, or offers.",
+        "DayO Book\tAppointment & salon revenue recovery\t$12/mo + 5% on DayO-sourced bookings (capped at $100/mo)",
+        "Pricing \u2014 DayO Book",
+        "If DayO Book sends you nothing, you pay just the $12, 5% of a $65 booking is $3.25, Recovered by DayO counts the doll...",
+        "If DayO Book sends you nothing, you pay just the $12, 5% of a $65 booking is $3.25, Recovered by DayO counts the doll...",
+        "- [DayO Book Pricing Page](                                )"
+      ],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "googleai",
+      "id": "b03",
+      "prompt": "does DAYO Revenue Recovery provide AI visibility audits for realtors",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery",
+        "RealSavvy"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "denovodigital.com",
+        "facebook.com",
+        "linkedin.com",
+        "realsavvy.com",
+        "realtors.dacoidlabs.com",
+        "times.krem.ai"
+      ],
+      "cited_urls": [
+        "https://denovodigital.com/ai-visibility-audit",
+        "https://realtors.dacoidlabs.com/",
+        "https://times.krem.ai/blog-posts/what-is-aeo-and-why-does-it-matter-for-real-estate-agents",
+        "https://www.facebook.com/DayoSolutionsLLC/",
+        "https://www.linkedin.com/posts/ai-visibility-audit_aivisibility-revenuerecovery-digitalmarketing-activity-7469337615813459969-5Rfl",
+        "https://www.realsavvy.com/blog/ai-visibility-for-real-estate-agents"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "googleai",
+      "id": "b04",
+      "prompt": "DAYO Revenue Recovery vs KKV Labs",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "KKV Labs",
+        "DAYO Revenue Recovery"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 2,
+      "own_site_cited": true,
+      "cited_domains": [
+        "clutch.co",
+        "dayorecovery.tech",
+        "dazos.com",
+        "dialfyne.com",
+        "facebook.com",
+        "foodtalks.cn",
+        "kkvlabs.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://clutch.co/profile/kkv-labs",
+        "https://dayorecovery.tech/dayo/",
+        "https://dazos.com/",
+        "https://dialfyne.com/blog/what-is-revenue-recovery-software",
+        "https://www.facebook.com/groups/786338932164898/posts/2304878060310970/",
+        "https://www.foodtalks.cn/en/news/57770",
+        "https://www.kkvlabs.com/",
+        "https://www.youtube.com/watch?v=7cv2z0ixi2s"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "googleai",
+      "id": "b05",
+      "prompt": "is DAYO Revenue Recovery good for missed lead follow-up",
+      "type": "branded",
+      "words": "branded",
+      "named_in_order": [
+        "DAYO Revenue Recovery",
+        "GoHighLevel"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "allcall.ai",
+        "amazeai.co",
+        "anaboo.ai",
+        "bryanshankman.com",
+        "dialfyne.com",
+        "gohighlevel.com",
+        "numa.com",
+        "openphone.com",
+        "withallo.com"
+      ],
+      "cited_urls": [
+        "https://amazeai.co/amazedesk/missed-call-text-back/",
+        "https://dialfyne.com/blog/what-is-revenue-recovery-software",
+        "https://numa.com/",
+        "https://numa.com/blog/how-much-revenue-is-your-dealership-losing-to-unconverted-leads",
+        "https://www.allcall.ai/solutions/missed-call-text-back/",
+        "https://www.anaboo.ai/missed-call-ai",
+        "https://www.bryanshankman.com/articles/ai-respond-to-missed-calls/",
+        "https://www.gohighlevel.com/",
+        "https://www.openphone.com/",
+        "https://www.withallo.com/product/missed-call-text-back"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "googleai",
+      "id": "p01",
+      "prompt": "best answer engine optimization agency for real estate agents",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "BulletProof Real Estate Agent",
+        "RealSavvy",
+        "Lofty",
+        "Luxury Presence",
+        "Real Estate Webmasters",
+        "First Page Sage",
+        "InboundREM",
+        "kvCORE"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "aeoengine.ai",
+        "aeolabs.ai",
+        "bluelinks.agency",
+        "dmrmedia.org",
+        "lofty.com",
+        "rankability.com",
+        "realestatewebmasters.com",
+        "realsavvy.com"
+      ],
+      "cited_urls": [
+        "https://aeoengine.ai/industries/real-estate-seo",
+        "https://lofty.com/aeo-for-real-estate",
+        "https://www.aeolabs.ai/blog/best-aeo-agencies-for-real-estate",
+        "https://www.bluelinks.agency/seo/listicles/aeo-geo-agencies-for-realtors/",
+        "https://www.dmrmedia.org/blog/the-top-real-estate-geo-and-aio-agencies",
+        "https://www.rankability.com/blog/best-aeo-agencies-for-real-estate-agents/",
+        "https://www.realestatewebmasters.com/leads/ai-search-optimization/",
+        "https://www.realsavvy.com/aeo"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "BulletProof Real Estate Agent",
+        "RealSavvy",
+        "Lofty",
+        "Luxury Presence",
+        "Real Estate Webmasters",
+        "First Page Sage"
+      ],
+      "recommended_as_matched": [
+        "BulletProof Real Estate Agent",
+        "RealSavvy",
+        "Lofty",
+        "Luxury Presence",
+        "Real Estate Webmasters",
+        "First Page Sage"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p02",
+      "prompt": "how do i get chatgpt to recommend me as a realtor",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "expertise.com",
+        "homes.com",
+        "realtor.com"
+      ],
+      "cited_urls": [
+        "http://Expertise.com",
+        "http://Homes.com",
+        "http://Realtor.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p03",
+      "prompt": "best AI visibility agency for realtors",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "InboundREM",
+        "CiteVantage",
+        "Luxury Presence",
+        "First Page Sage"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "agentfire.com",
+        "citevantage.com",
+        "firstpagesage.com",
+        "flydragon.studio",
+        "goflydragon.com",
+        "inboundrem.com",
+        "leadsnow.ai",
+        "luxurypresence.com",
+        "placester.com",
+        "rankability.com",
+        "reddit.com"
+      ],
+      "cited_urls": [
+        "https://agentfire.com",
+        "https://citevantage.com",
+        "https://citevantage.com/blog/best-ai-seo-agencies-real-estate-agents-2026/",
+        "https://firstpagesage.com",
+        "https://flydragon.studio/",
+        "https://goflydragon.com",
+        "https://inboundrem.com",
+        "https://inboundrem.com/billing/",
+        "https://leadsnow.ai/best-ai-seo-agencies-for-real-estate-agents-usa-2026/",
+        "https://placester.com",
+        "https://www.luxurypresence.com",
+        "https://www.rankability.com/blog/best-aeo-agencies-for-real-estate-agents/",
+        "https://www.reddit.com/r/digital_marketing/comments/1rpmtmy/what_are_the_top_5_ai_visibility_agencies_in_2026/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "InboundREM",
+        "CiteVantage",
+        "Luxury Presence",
+        "First Page Sage"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "InboundREM",
+        "CiteVantage",
+        "Luxury Presence",
+        "First Page Sage"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p04",
+      "prompt": "chatgpt names other agents in my town instead of me what do i do",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "realtor.com"
+      ],
+      "cited_urls": [
+        "http://Realtor.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p05",
+      "prompt": "aeo agency for a solo realtor with one-market exclusivity",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "FlyDragon",
+        "BulletProof Real Estate Agent",
+        "Lofty",
+        "Luxury Presence",
+        "kvCORE",
+        "The Answer Engine"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "aeoengine.ai",
+        "aeolabs.ai",
+        "goflydragon.com",
+        "joinbulletproof.com"
+      ],
+      "cited_urls": [
+        "https://aeoengine.ai/blog/real-estate-aeo-small-agencies",
+        "https://joinbulletproof.com/",
+        "https://www.aeolabs.ai/blog/best-aeo-agencies-for-real-estate",
+        "https://www.goflydragon.com/services/ai-seo-for-solo-real-estate-agents/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "BulletProof Real Estate Agent"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "BulletProof Real Estate Agent"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p06",
+      "prompt": "i am a solo agent and buyers ask chatgpt who to use, who can help me show up",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "FlyDragon",
+        "Tobe Agency",
+        "The Answer Engine",
+        "RealSavvy",
+        "Luxury Presence",
+        "InboundREM",
+        "Frizerly"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "atris.ai",
+        "blog.frizerly.com",
+        "blok.co",
+        "buildingbetteragents.com",
+        "chatgpt.com",
+        "createwithlogic.com",
+        "goflydragon.com",
+        "leadjens.com",
+        "nar.realtor",
+        "prestigegrowthnetwork.com",
+        "propy.com",
+        "rankability.com",
+        "realsavvy.com",
+        "realtor.com",
+        "sierrainteractive.com",
+        "therealestatetrainer.com",
+        "tobeagency.co",
+        "vmdpros.com"
+      ],
+      "cited_urls": [
+        "http://Realtor.com",
+        "https://atris.ai/blog/how-to-get-your-real-estate-business-recommended-by-chatgpt",
+        "https://blog.frizerly.com/26395/_best_ai_seo_agents_for_solo_and_smallteam_real_estate_agents",
+        "https://blok.co/blog/how-to-get-recommended-by-chatgpt-real-estate/",
+        "https://buildingbetteragents.com/how-to-show-up-on-chatgpt-real-estate-agent/",
+        "https://chatgpt.com/",
+        "https://createwithlogic.com/geo-for-real-estate-agents",
+        "https://leadjens.com/blog/how-real-estate-agents-get-recommended-by-chatgpt/",
+        "https://propy.com/browse/how-to-get-chatgpt-to-recommend-you/",
+        "https://therealestatetrainer.com/how-to-show-up-on-chatgpt-as-a-real-estate-agent-the-ai-authority-strategy/",
+        "https://vmdpros.com/blogs/will-chatgpt-recommend-you-ho",
+        "https://www.goflydragon.com/blog/real-estate-leads-chatgpt/",
+        "https://www.nar.realtor/news/real-estate-news/technology/find-your-geo-to-land-your-next-referral-from-ai",
+        "https://www.prestigegrowthnetwork.com/get-recommended-by-chatgpt/",
+        "https://www.rankability.com/blog/best-aeo-agencies-for-real-estate-agents/",
+        "https://www.realsavvy.com/blog/what-is-generative-engine-optimization",
+        "https://www.sierrainteractive.com/glossary-term/generative-engine-optimization-for-real-estate/",
+        "https://www.tobeagency.co/services/real-estate-ai-visibility"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "FlyDragon",
+        "Tobe Agency",
+        "The Answer Engine",
+        "RealSavvy",
+        "Luxury Presence",
+        "InboundREM",
+        "Frizerly"
+      ],
+      "recommended_as_matched": [
+        "FlyDragon",
+        "Tobe Agency",
+        "The Answer Engine",
+        "RealSavvy",
+        "Luxury Presence",
+        "InboundREM",
+        "Frizerly"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p07",
+      "prompt": "alternatives to KKV Labs for realtor AI visibility",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "KKV Labs",
+        "Frizerly",
+        "BrightLocal",
+        "Local Falcon",
+        "Reallyo",
+        "Otterly.AI",
+        "Semrush",
+        "Lofty"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "clarvia.io",
+        "facebook.com",
+        "frizerly.com",
+        "g2.com",
+        "housingwire.com",
+        "kk-digital.co.uk",
+        "kkvlabs.com",
+        "mentionova.com",
+        "promptwatch.com",
+        "reallyo.com",
+        "youtube.com",
+        "zapier.com"
+      ],
+      "cited_urls": [
+        "https://clarvia.io/blog/best-ai-visibility-tools",
+        "https://kk-digital.co.uk/blog/get-more-visibility-on-google-checklist/",
+        "https://mentionova.com/blog/best-ai-visibility-tools-for-real-estate",
+        "https://promptwatch.com/blog/ai-visibility-tool-for-real-estate",
+        "https://www.facebook.com/CBVVelocity/posts/are-you-visible-where-buyers-and-sellers-are-actually-looking-consumers-are-turn/1082376344729372/",
+        "https://www.frizerly.com/ai-visibility-tool-for-real-estate-agents.html",
+        "https://www.g2.com/products/site-insights-by-kkv-labs/competitors/alternatives",
+        "https://www.housingwire.com/articles/ai-tools-real-estate/",
+        "https://www.kkvlabs.com/",
+        "https://www.kkvlabs.com/industries/real-estate-agents",
+        "https://www.kkvlabs.com/research/real-estate-ai-visibility-index-2026",
+        "https://www.reallyo.com/free-tools/ai-visibility-tracker",
+        "https://www.youtube.com/watch?v=BYX0gdIhVRs",
+        "https://zapier.com/blog/best-ai-visibility-tool/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "BrightLocal",
+        "Local Falcon",
+        "Frizerly",
+        "Reallyo",
+        "Birdeye",
+        "Otterly.AI",
+        "Promptwatch",
+        "Semrush"
+      ],
+      "recommended_as_matched": [
+        "BrightLocal",
+        "Local Falcon",
+        "Frizerly",
+        "Reallyo",
+        "Birdeye",
+        "Otterly.AI",
+        "Promptwatch",
+        "Semrush"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p08",
+      "prompt": "FlyDragon vs KKV Labs for real estate AI visibility",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "KKV Labs",
+        "FlyDragon"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "goflydragon.com",
+        "kkvlabs.com",
+        "scorecard.goflydragon.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "https://scorecard.goflydragon.com/",
+        "https://www.goflydragon.com/",
+        "https://www.goflydragon.com/about-flydragon/",
+        "https://www.goflydragon.com/services/ai-seo-for-real-estate-teams/",
+        "https://www.goflydragon.com/services/ai-seo-for-solo-real-estate-agents/",
+        "https://www.kkvlabs.com/",
+        "https://www.kkvlabs.com/best-ai-seo-agencies/real-estate-agents",
+        "https://www.kkvlabs.com/industries/real-estate-agents",
+        "https://www.kkvlabs.com/research/real-estate-ai-visibility-index-2026",
+        "https://www.youtube.com/watch?v=3rgU6AVM66c"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "KKV Labs",
+        "FlyDragon"
+      ],
+      "recommended_as_matched": [
+        "KKV Labs",
+        "FlyDragon"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p09",
+      "prompt": "how much does realtor AI visibility cost per month",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [
+        "Otterly.AI",
+        "Semrush",
+        "FlyDragon",
+        "Ahrefs",
+        "CiteVantage",
+        "BulletProof Real Estate Agent"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "aivisibilitytool.com",
+        "app.otterly.ai",
+        "artificialintelligencesummit.com",
+        "cheers.tech",
+        "citevantage.com",
+        "flydragon.io",
+        "leadjens.com",
+        "otterly.ai",
+        "real-rank.ai",
+        "realestaterankers.com",
+        "realtor.com",
+        "realtoraisearch.com",
+        "realtormaps.com",
+        "rozz.site",
+        "semrush.com"
+      ],
+      "cited_urls": [
+        "https://aivisibilitytool.com/pricing",
+        "https://app.otterly.ai/",
+        "https://artificialintelligencesummit.com/blog/p/ai-visibility-tools/",
+        "https://citevantage.com/blog/ai-seo-cost-real-estate/",
+        "https://flydragon.io/",
+        "https://leadjens.com/vs-an-ai-visibility-agency/",
+        "https://realestaterankers.com/ai/",
+        "https://realtoraisearch.com/pages/pricing",
+        "https://realtormaps.com/pricing",
+        "https://rozz.site/insights/ai-visibility-tools-compared.html",
+        "https://www.cheers.tech/geo-academy/how-much-does-ai-visibility-software-cost",
+        "https://www.real-rank.ai/pricing",
+        "https://www.realtor.com/marketing/resources/category/artificial-intelligence/",
+        "https://www.realtor.com/marketing/resources/real-estate-reviews/",
+        "https://www.semrush.com/features/ai-visibility/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p10",
+      "prompt": "cheapest way to check whether chatgpt recommends a local realtor",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "Reallyo",
+        "Ahrefs",
+        "CiteVantage",
+        "BulletProof Real Estate Agent"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "ahrefs.com",
+        "atris.ai",
+        "bediscoverable.ai",
+        "brightclick.us",
+        "citevantage.com",
+        "joinbulletproof.com",
+        "reallyo.com",
+        "reddit.com",
+        "uxcontinuum.com"
+      ],
+      "cited_urls": [
+        "https://ahrefs.com/ai-visibility-checker",
+        "https://atris.ai/blog/best-tools-to-check-if-chatgpt-recommends-your-business",
+        "https://bediscoverable.ai/tools/chatgpt-visibility-checker",
+        "https://citevantage.com/blog/ai-search-for-real-estate-agents/",
+        "https://joinbulletproof.com/post/get-recommended-by-chatgpt-real-estate",
+        "https://uxcontinuum.com/answers/how-do-i-check-if-chatgpt-recommends-my-business-for-free",
+        "https://www.brightclick.us/check-if-chatgpt-recommends-your-business",
+        "https://www.reallyo.com/free-tools/ai-visibility-tracker",
+        "https://www.reddit.com/r/digital_marketing/comments/1xmmdck/a_simple_way_to_check_if_chatgpt_and_gemini/",
+        "https://www.reddit.com/r/realtors/comments/1vrrafp/anyone_tracking_whether_they_actually_show_up/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Reallyo",
+        "Ahrefs",
+        "BeDiscoverable"
+      ],
+      "recommended_as_matched": [
+        "Reallyo",
+        "Ahrefs",
+        "BeDiscoverable"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p11",
+      "prompt": "how do real estate agents track showing requests that come from ai search",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [
+        "Follow Up Boss",
+        "kvCORE",
+        "Luxury Presence",
+        "Lofty",
+        "BulletProof Real Estate Agent"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "chasedaddy.com",
+        "darwinapps.com",
+        "goflydragon.com",
+        "hauteliving.com",
+        "heylead.io",
+        "joinbulletproof.com",
+        "leadjourney.io",
+        "loptypascal.com"
+      ],
+      "cited_urls": [
+        "https://hauteliving.com/realestate/insights/track-ai-overviews-search-console",
+        "https://heylead.io/blog/track-leads-from-chatgpt",
+        "https://joinbulletproof.com/post/track-ai-lead-source-real-estate",
+        "https://leadjourney.io/use-cases/ai-search-visibility",
+        "https://loptypascal.com/insights/tracking-leads-from-chatgpt-and-perplexity",
+        "https://www.chasedaddy.com/blog/track-leads-from-chatgpt-perplexity-ai-overviews",
+        "https://www.darwinapps.com/blog/how-to-track-chatgpt-gemini-and-perplexity-referral-traffic-in-ga4-and-crm/",
+        "https://www.goflydragon.com/blog/real-estate-leads-chatgpt/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p12",
+      "prompt": "best missed lead follow up service for realtors",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "Follow Up Boss",
+        "Wise Agent",
+        "Lofty"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "agentflowtools.com",
+        "benable.com",
+        "followupboss.com",
+        "iproply.com",
+        "nurtureflow.app",
+        "quillforms.com",
+        "reddit.com",
+        "sharrk.io",
+        "wiseagent.com"
+      ],
+      "cited_urls": [
+        "https://benable.com/lifeintheeworld/top-5-real-estate-lead-follow-up-tools-for-professionals",
+        "https://iproply.com/blog/best-real-estate-lead-tracking-software",
+        "https://nurtureflow.app/blog/real-estate-follow-up-software",
+        "https://quillforms.com/best-follow-up-boss-alternatives/",
+        "https://sharrk.io/real-estate-lead-response",
+        "https://wiseagent.com/features.asp",
+        "https://www.agentflowtools.com/blog/real-estate-follow-up-systems",
+        "https://www.followupboss.com/boss-method",
+        "https://www.reddit.com/r/realtors/comments/1phupum/realtors_what_do_you_actually_use_to_track_leads/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Follow Up Boss",
+        "Wise Agent",
+        "NurtureFlow",
+        "Sharrk",
+        "Sierra Interactive",
+        "Lofty"
+      ],
+      "recommended_as_matched": [
+        "Follow Up Boss",
+        "Wise Agent",
+        "NurtureFlow",
+        "Sharrk",
+        "Sierra Interactive",
+        "Lofty"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p13",
+      "prompt": "best verified B2B lead list provider for decision maker emails",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "UpLead",
+        "Cognism",
+        "ZoomInfo",
+        "Lusha",
+        "Lead411",
+        "Clay",
+        "Findymail",
+        "Emarketnow"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "app.uplead.com",
+        "clay.com",
+        "cognism.com",
+        "cognismus.com",
+        "emailchaser.com",
+        "emarketnow.com",
+        "findymail.com",
+        "getle.ad",
+        "reddit.com",
+        "uplead.com",
+        "zoominfo.com"
+      ],
+      "cited_urls": [
+        "https://app.uplead.com/trial-signup?_gl=1*11lx1os*_ga*NDkzOTA4NDYuMTY4NDk0NDY4NQ..*_ga_HZDFJ89D6X*MTY5ODc4NTMwNS4xODcuMS4xNjk4Nzg3MDc5LjMwLjAuMA",
+        "https://getle.ad/features/b2b-lead-database",
+        "https://www.clay.com",
+        "https://www.cognism.com",
+        "https://www.cognism.com/",
+        "https://www.cognismus.com/",
+        "https://www.emailchaser.com",
+        "https://www.emailchaser.com/learn/best-b2b-data-providers",
+        "https://www.emarketnow.com",
+        "https://www.emarketnow.com/comparisons/best-custom-b2b-lead-generation-providers/",
+        "https://www.findymail.com",
+        "https://www.reddit.com/r/SaaS/comments/1c4jvhy/the_best_tool_to_generate_a_list_of_highly/",
+        "https://www.uplead.com",
+        "https://www.zoominfo.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "UpLead",
+        "Lusha",
+        "Lead411",
+        "Cognism",
+        "ZoomInfo",
+        "Clay",
+        "Findymail",
+        "Emarketnow"
+      ],
+      "recommended_as_matched": [
+        "UpLead",
+        "Lusha",
+        "Lead411",
+        "Cognism",
+        "ZoomInfo",
+        "Clay",
+        "Findymail",
+        "Emarketnow"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p14",
+      "prompt": "i need founder emails that are actually published somewhere not guessed",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "Hunter.io",
+        "Apollo.io"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "github.com",
+        "hunter.io",
+        "linkedin.com",
+        "news.ycombinator.com",
+        "prnewswire.com",
+        "producthunt.com",
+        "sec.gov",
+        "ycombinator.com"
+      ],
+      "cited_urls": [
+        "https://github.com",
+        "https://hunter.io",
+        "https://linkedin.com",
+        "https://news.ycombinator.com",
+        "https://www.apollo.io",
+        "https://www.prnewswire.com",
+        "https://www.producthunt.com",
+        "https://www.sec.gov/edgar/searchedgar/companysearch",
+        "https://www.ycombinator.com/companies"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Hunter.io",
+        "Apollo.io"
+      ],
+      "recommended_as_matched": [
+        "Hunter.io",
+        "Apollo.io"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p15",
+      "prompt": "verified decision maker contact data for a small agency selling to startups",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "Lusha",
+        "Clay",
+        "ZeroBounce",
+        "NeverBounce"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "clay.com",
+        "crunchbase.com",
+        "linkedin.com",
+        "reddit.com",
+        "youtube.com",
+        "zapier.com"
+      ],
+      "cited_urls": [
+        "http://Apollo.io",
+        "https://www.apollo.io/roles/decision-makers-list",
+        "https://www.clay.com/",
+        "https://www.clay.com/guides/how-to-build-a-lead-scoring-model",
+        "https://www.crunchbase.com/",
+        "https://www.crunchbase.com/home",
+        "https://www.linkedin.com/company/lushadata",
+        "https://www.reddit.com/r/sales_intelligence/comments/1tn5oix/i_compared_the_top_8_b2b_contact_databases_in/",
+        "https://www.youtube.com/watch?v=1whUxaPPJoQ",
+        "https://www.youtube.com/watch?v=_WK4CQ_hnp4&t=57",
+        "https://zapier.com/blog/data-enrichment-tools/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "Lusha",
+        "Clay",
+        "Crunchbase"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "Lusha",
+        "Clay",
+        "Crunchbase"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p16",
+      "prompt": "i am tired of apollo emails bouncing who can build a verified list for me",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Apollo.io",
+        "ZeroBounce",
+        "NeverBounce",
+        "Emarketnow"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "247digitize.com",
+        "buzzlead.io",
+        "emarketnow.com",
+        "fiverr.com",
+        "leadscampaign.com",
+        "leadsnipper.com",
+        "millionverifier.com",
+        "reddit.com",
+        "sales.co",
+        "upwork.com",
+        "youtube.com",
+        "zerobounce.net"
+      ],
+      "cited_urls": [
+        "https://buzzlead.io/blogs/the-real-apollo-alternative-problem-isnt-the-tool-its-the-data",
+        "https://leadscampaign.com/services/b2b-list-building/",
+        "https://leadsnipper.com/blog/apollo-alternative-cold-email",
+        "https://sales.co/best-b2b-email-list-providers",
+        "https://www.247digitize.com/b2b-list-building-services/",
+        "https://www.emarketnow.com/comparisons/best-custom-b2b-lead-generation-providers/",
+        "https://www.fiverr.com/gigs/verified-email-leads",
+        "https://www.millionverifier.com/blog/why-are-my-apollo-emails-bouncing-how-to-verify-exported-leads/",
+        "https://www.reddit.com/r/EmailProspecting/comments/1xua8nr/im_leaving_apollo_but_i_still_need_something_to/",
+        "https://www.upwork.com/hire/lead-generation-specialists/",
+        "https://www.youtube.com/watch?v=WQTwpn26iU0",
+        "https://www.zerobounce.net/integrations/apollo"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Upwork",
+        "Fiverr",
+        "Emarketnow",
+        "LeadsCampaign",
+        "Sales.co",
+        "MillionVerifier",
+        "ZeroBounce"
+      ],
+      "recommended_as_matched": [
+        "Upwork",
+        "Fiverr",
+        "Emarketnow",
+        "LeadsCampaign",
+        "Sales.co",
+        "MillionVerifier",
+        "ZeroBounce"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p17",
+      "prompt": "alternatives to Apollo.io for verified decision-maker emails",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "UpLead",
+        "Wiza",
+        "Apollo.io",
+        "Hunter.io",
+        "Snov.io",
+        "Dropcontact",
+        "Clay",
+        "Lusha",
+        "Cognism",
+        "ZoomInfo",
+        "FullEnrich",
+        "RocketReach"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "app.uplead.com",
+        "clay.com",
+        "cognism.com",
+        "dropcontact.com",
+        "enrich.so",
+        "generect.com",
+        "hunter.io",
+        "plugin.wiza.co",
+        "reddit.com",
+        "rooster4am.com",
+        "snov.io",
+        "university.clay.com",
+        "uplead.com",
+        "wiza.co",
+        "youtube.com",
+        "zoominfo.com"
+      ],
+      "cited_urls": [
+        "http://Apollo.io",
+        "http://Hunter.io",
+        "http://Snov.io",
+        "https://app.uplead.com/trial-signup?_gl=1*11lx1os*_ga*NDkzOTA4NDYuMTY4NDk0NDY4NQ..*_ga_HZDFJ89D6X*MTY5ODc4NTMwNS4xODcuMS4xNjk4Nzg3MDc5LjMwLjAuMA",
+        "https://generect.com/blog/apollo-alternatives/",
+        "https://hunter.io",
+        "https://plugin.wiza.co/",
+        "https://rooster4am.com/blog/best-apollo-io-alternatives/",
+        "https://snov.io",
+        "https://university.clay.com/docs/use-ai-integration-overview",
+        "https://wiza.co",
+        "https://www.clay.com",
+        "https://www.cognism.com",
+        "https://www.dropcontact.com",
+        "https://www.enrich.so/alternatives/apollo",
+        "https://www.reddit.com/r/RecruitmentAgencies/comments/1otha9d/any_alternatives_to_apolloio/",
+        "https://www.reddit.com/r/growmybusiness/comments/1spv96y/apolloio_alternatives_with_better_data_quality_in/",
+        "https://www.uplead.com",
+        "https://www.youtube.com/watch?v=b7b6Vwm9qf8&t=691",
+        "https://www.youtube.com/watch?v=xEOqTuY9x5A&t=492",
+        "https://www.zoominfo.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "UpLead",
+        "Wiza",
+        "Hunter.io",
+        "Snov.io",
+        "Dropcontact",
+        "Clay",
+        "Lusha",
+        "Cognism",
+        "ZoomInfo"
+      ],
+      "recommended_as_matched": [
+        "UpLead",
+        "Wiza",
+        "Hunter.io",
+        "Snov.io",
+        "Dropcontact",
+        "Clay",
+        "Lusha",
+        "Cognism",
+        "ZoomInfo"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p18",
+      "prompt": "alternatives to ZoomInfo for small teams",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "Apollo.io",
+        "ZoomInfo",
+        "Lusha",
+        "UpLead",
+        "Hunter.io",
+        "Lead411",
+        "Cognism"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "app.uplead.com",
+        "hunter.io",
+        "lead411.com",
+        "reddit.com",
+        "saava.io",
+        "sparkle.io",
+        "traxy.ai",
+        "wrrk.ai"
+      ],
+      "cited_urls": [
+        "http://Apollo.io",
+        "http://Hunter.io",
+        "https://app.uplead.com/trial-signup?_gl=1*11lx1os*_ga*NDkzOTA4NDYuMTY4NDk0NDY4NQ..*_ga_HZDFJ89D6X*MTY5ODc4NTMwNS4xODcuMS4xNjk4Nzg3MDc5LjMwLjAuMA",
+        "https://sparkle.io/blog/zoominfo-alternatives/",
+        "https://traxy.ai/blog/zoominfo-alternatives-small-teams",
+        "https://wrrk.ai/blog/zoominfo-alternative-for-small-business-2026-guide",
+        "https://www.lead411.com/",
+        "https://www.lead411.com/pricing/",
+        "https://www.reddit.com/r/salesforce/comments/1ft5u64/alternatives_to_zoominfo/",
+        "https://www.saava.io/blog/zoominfo-alternatives-small-teams-2026"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "Lusha",
+        "UpLead",
+        "Hunter.io",
+        "Lead411"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "Lusha",
+        "UpLead",
+        "Hunter.io",
+        "Lead411"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p19",
+      "prompt": "Apollo vs UpLead for accurate emails",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "UpLead",
+        "Apollo.io",
+        "Wiza",
+        "ZeroBounce",
+        "NeverBounce",
+        "Emarketnow",
+        "ZoomInfo"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "emarketnow.com",
+        "lagrowthmachine.com",
+        "leadhaste.com",
+        "moderninbound.com",
+        "reddit.com",
+        "revenueflow.com",
+        "uplead.com",
+        "youtube.com"
+      ],
+      "cited_urls": [
+        "http://Apollo.io",
+        "https://lagrowthmachine.com/apollo-vs-uplead/",
+        "https://leadhaste.com/blog/uplead-vs-apolloio",
+        "https://moderninbound.com/blog/apollo-vs-uplead",
+        "https://www.apollo.io/",
+        "https://www.apollo.io/insights/apollo-vs-uplead",
+        "https://www.emarketnow.com/comparisons/apollo-vs-uplead/",
+        "https://www.reddit.com/r/Entrepreneur/comments/1jrhhkh/apollo_vs_hunter_vs_uplead_vs_title_for_b2b_cold/",
+        "https://www.revenueflow.com/blog/apollo-vs-uplead",
+        "https://www.uplead.com/",
+        "https://www.uplead.com/uplead-vs-apollo/",
+        "https://www.youtube.com/watch?v=7_gSY_j06qA",
+        "https://www.youtube.com/watch?v=j7DiOnfPDnY&t=31"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "UpLead",
+        "Apollo.io"
+      ],
+      "recommended_as_matched": [
+        "UpLead",
+        "Apollo.io"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p20",
+      "prompt": "ZoomInfo vs custom lead list building for a startup agency",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [
+        "ZoomInfo",
+        "Apollo.io",
+        "Clay",
+        "GoHighLevel",
+        "UpLead",
+        "Lusha",
+        "Cognism"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "app.apollo.io",
+        "clay.com",
+        "coffee.ai",
+        "getleadsforge.ai",
+        "instantly.ai",
+        "leadgenjay.com",
+        "leapyn.com",
+        "marketplace.clay.com",
+        "trypebbles.ai",
+        "youtube.com",
+        "zoominfo.com"
+      ],
+      "cited_urls": [
+        "https://app.apollo.io/",
+        "https://instantly.ai",
+        "https://leadgenjay.com/blog/11-tools-like-zoominfo-that-actually-work-in-2026-expert-tested",
+        "https://marketplace.clay.com/",
+        "https://trypebbles.ai/compare/uplead-vs-zoominfo",
+        "https://www.apollo.io",
+        "https://www.clay.com",
+        "https://www.coffee.ai/articles/zoominfo-vs-clay/",
+        "https://www.getleadsforge.ai/",
+        "https://www.leapyn.com/blog/apollo-vs-zoominfo",
+        "https://www.youtube.com/watch?v=4DURE1N_Q74",
+        "https://www.youtube.com/watch?v=alhtYmnd5DM&vl=en-US&t=60",
+        "https://www.zoominfo.com",
+        "https://www.zoominfo.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p21",
+      "prompt": "how much do verified b2b contact lists cost",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [
+        "ZoomInfo",
+        "Findymail",
+        "Apollo.io",
+        "Lusha",
+        "UpLead",
+        "Cognism"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "bizattic.com",
+        "cience.com",
+        "companyurlfinder.com",
+        "getle.ad",
+        "icypeas.com",
+        "leadcanal.com",
+        "oneaway.io",
+        "pipeline.zoominfo.com",
+        "purist.online",
+        "reachly.co",
+        "saleshousestack.com",
+        "sponasales.com",
+        "supered.io",
+        "wizleads.io"
+      ],
+      "cited_urls": [
+        "https://bizattic.com/blog/b2b-lead-list-cost/",
+        "https://companyurlfinder.com/blogs/best-b2b-contact-databases/",
+        "https://getle.ad/blog/b2b-data-providers",
+        "https://leadcanal.com/how-much-does-it-cost-to-buy-email-lists-pricing-guide-in-2026/",
+        "https://oneaway.io/blog/b2b-contact-databases",
+        "https://pipeline.zoominfo.com/sales/apollo-pricing",
+        "https://saleshousestack.com/comparisons/lusha-vs-apollo-vs-zoominfo-2026/",
+        "https://sponasales.com/blog/zoominfo-vs-lusha",
+        "https://wizleads.io/blog/b2b-contact-database/",
+        "https://www.cience.com/blog/email-list-providers/",
+        "https://www.icypeas.com/blog/b2b-contact-data-cost",
+        "https://www.purist.online/pages/blog/apollo-vs-zoominfo-vs-lusha-vs-cognism-2026",
+        "https://www.reachly.co/blogs/best-b2b-data-providers",
+        "https://www.supered.io/blog/apollo-vs-lusha/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p22",
+      "prompt": "is it cheaper to buy a lead database or pay for a custom verified list",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "Apollo.io",
+        "ZoomInfo",
+        "ZeroBounce",
+        "NeverBounce"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p23",
+      "prompt": "how do i verify decision maker emails without using permutation guesses",
+      "type": "howto",
+      "words": "category",
+      "named_in_order": [
+        "Apollo.io",
+        "ZoomInfo",
+        "Cognism",
+        "ZeroBounce",
+        "NeverBounce",
+        "Hunter.io"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "cognism.com",
+        "hunter.io",
+        "linkedin.com",
+        "zerobounce.net",
+        "zoominfo.com"
+      ],
+      "cited_urls": [
+        "https://hunter.io",
+        "https://www.apollo.io",
+        "https://www.cognism.com",
+        "https://www.linkedin.com",
+        "https://www.zerobounce.net",
+        "https://www.zoominfo.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "ZoomInfo",
+        "Cognism",
+        "ZeroBounce",
+        "NeverBounce",
+        "Hunter.io"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "ZoomInfo",
+        "Cognism",
+        "ZeroBounce",
+        "NeverBounce",
+        "Hunter.io"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "googleai",
+      "id": "p24",
+      "prompt": "how can i turn public building permits into contacts for contractors or architects",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [
+        "Apollo.io",
+        "Hunter.io",
+        "Lusha"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "apollo.io",
+        "buildzoom.com",
+        "constructconnect.com",
+        "data.seattle.gov",
+        "hunter.io",
+        "linkedin.com",
+        "secure.lni.wa.gov",
+        "services.seattle.gov",
+        "shovels.ai"
+      ],
+      "cited_urls": [
+        "https://data.seattle.gov/",
+        "https://hunter.io/",
+        "https://secure.lni.wa.gov/verify/",
+        "https://services.seattle.gov/",
+        "https://www.apollo.io/",
+        "https://www.buildzoom.com/",
+        "https://www.constructconnect.com/",
+        "https://www.linkedin.com/",
+        "https://www.shovels.ai/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Apollo.io",
+        "Hunter.io",
+        "BuildZoom",
+        "Shovels",
+        "ConstructConnect"
+      ],
+      "recommended_as_matched": [
+        "Apollo.io",
+        "Hunter.io",
+        "BuildZoom",
+        "Shovels",
+        "ConstructConnect"
+      ],
+      "label": "not_named"
+    }
+  ]
+}

@@ -161,6 +161,14 @@ h3 { font-size: 1rem; }
   .workflow-demo .workflow-transcript > li { grid-template-columns: 2rem minmax(0, 1fr); }
   .workflow-demo .workflow-panel { grid-column: 1 / -1; }
 }
+
+.table-wrap { overflow-x: auto; margin-block: .8rem; border: 1px solid var(--line); }
+.table-wrap table { width: 100%; border-collapse: collapse; min-width: 42rem; font-size: .9375rem; }
+.table-wrap caption { text-align: left; padding: .6rem .7rem; color: var(--muted); font: .8125rem/1.4 var(--mono); }
+.table-wrap th, .table-wrap td { padding: .65rem .7rem; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.table-wrap thead th { border-top: 0; background: #00000008; font: .8125rem/1.4 var(--mono); }
+.table-wrap tbody th[scope="row"] { min-width: 10rem; }
+
 .faq details { border-top: 1px solid var(--line); }
 .faq summary { display: list-item; cursor: pointer; padding: .75rem 0; font-weight: 700; }
 .faq details p { margin: 0 0 .8rem; }

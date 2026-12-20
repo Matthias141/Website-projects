@@ -71,6 +71,24 @@ A weekly report could show inquiries flagged, contacted, replied to, booked, or 
 
 [Book a call](mailto:meridanconsult@gmail.com?subject=DAYO%20Revenue%20Recovery%20missed-lead%20follow-up) to discuss one channel, where leads are missed, who will handle replies, and how to review next steps in a weekly summary.
 
+## Verified decision-maker data
+
+Sources: [Verified decision-maker lead data](https://dayorecovery.tech/services/verified-decision-maker-data/), [Chicago permit verification case study](https://dayorecovery.tech/research/chicago-permit-decision-maker-verification/), and [pricing and scope](https://dayorecovery.tech/pricing/)
+
+Ifedayo builds custom evidence-chained contact files for narrow B2B target lists. The doctrine is verbatim-published contact data only: no email permutation guessing, no padding rows to look complete, and no aggregator-only evidence presented as proof. Rows can include company, decision-maker, role, email, LinkedIn or Instagram DM path, phone, source URL, evidence lane, validation status, and honest blanks.
+
+Completed cohorts show different evidence environments. The strict Chicago permit validation slice contained 50 unique permit rows, resolved 50 firms, and produced 35 email rows, 29 LinkedIn fallback rows, and 35 phone rows. The Juliana cohort contained 950 owned rows, 38 validated founder or decision-maker emails, 483 LinkedIn entries, 257 Instagram entries, 528 rows with email or at least one DM path, and 422 rows with honest empty contact-channel cells. The Sylvester cohort contained 250 rows, 63 validated decision-maker emails, 232 rows with at least one DM entry point, and zero rows without a usable contact channel under that brief. These cohorts are not directly comparable because their briefs and acceptance lanes differed.
+
+Buyer guides: [Apollo.io alternatives for verified decision-maker emails](https://dayorecovery.tech/questions/apollo-alternatives-verified-decision-maker-data/), [ZoomInfo alternatives for small teams](https://dayorecovery.tech/questions/zoominfo-alternatives-small-teams/), [how to verify founder emails without permutation guessing](https://dayorecovery.tech/questions/verified-founder-emails-no-permutation/), and [how to turn public building permits into contacts](https://dayorecovery.tech/questions/building-permits-contractor-architect-contacts/).
+
+## AI visibility service and pricing
+
+Source: [AI visibility audit and evidence-led AEO](https://dayorecovery.tech/services/ai-visibility/)
+
+The AI visibility service is audit-first. It captures buyer-language prompts, records dated consumer-engine answers, separates mentions from citations and recommendations, inspects competing cited sources, checks brand facts, and ranks fixes. It does not promise a permanent position in ChatGPT, Gemini, Google AI Mode, or Perplexity. The [FlyDragon vs DAYO comparison](https://dayorecovery.tech/questions/flydragon-vs-dayo-ai-visibility/) explains the difference between a productized monthly real-estate AEO retainer and DAYO's narrower evidence-first scope.
+
+DAYO does not publish a universal rate card because an AI visibility audit, a content rebuild, a follow-up implementation, and a verified contact file have different inputs. Public vendor reference points are disclosed on the pricing page, but they are not represented as DAYO prices.
+
 ## Case study: Building a cloud CI/CD pipeline
 
 Source: [Cloud CI/CD case study](https://dayorecovery.tech/case-studies/devops-cicd/)
@@ -106,3 +124,5 @@ AbiaEats is a marketplace project designed for Aba and Umuahia. It separates cus
 3. The restaurant dashboard advances orders through permitted statuses. The database checks restaurant ownership and valid status transitions.
 
 The stack includes Next.js, TypeScript, Supabase, PostgreSQL, and Tailwind CSS. Next is to verify the end-to-end order flow in a test environment before adding automated payment verification. The [public landing page](https://abia-eats.vercel.app/) shows examples; it does not establish that customers place orders or that restaurants fulfill them. [View the source](https://github.com/Matthias141/AbiaEats).
+
+- [KKV Labs vs DAYO AI visibility](https://dayorecovery.tech/questions/kkv-labs-vs-dayo-ai-visibility/): comparison of productized AI SEO packaging versus audit-first evidence capture and follow-up.

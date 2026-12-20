@@ -149,7 +149,8 @@ test.describe('Tier 2 — visual snapshots (see file header re: debris-seeding c
     });
   });
 
-  test('hamburger menu open', async ({ page }) => {
+  test('hamburger menu open', async ({ page, isMobile }) => {
+    test.skip(!isMobile, 'the hamburger button is only rendered below the mobile breakpoint');
     await page.goto('/', { waitUntil: 'networkidle' });
     await page.waitForTimeout(2000);
 

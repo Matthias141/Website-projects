@@ -34,7 +34,7 @@
           "@id": "https://dayorecovery.tech/case-studies/web-3d-portfolio/#article",
           "url": "https://dayorecovery.tech/case-studies/web-3d-portfolio/",
           "headline": "Designing an interactive 3D portfolio",
-          "dateModified": "2026-12-03",
+          "dateModified": "2026-12-20",
           "image": "https://dayorecovery.tech/share-image.png",
           "author": { "@type": "Person", "@id": "https://dayorecovery.tech/#person", "name": "Ifedayo Idowu", "url": "https://dayorecovery.tech/about/" },
           "citation": "https://github.com/Matthias141/Website-projects"
@@ -59,7 +59,7 @@
         <div class="section-label">Case study / Web development</div>
         <h1>Designing an interactive 3D portfolio</h1>
         <p class="lead">I used a live, draggable sculpture to give the portfolio a visual identity, and kept the project links and service information in HTML so the work is still readable without the scene.</p>
-        <p class="page-updated">Written by <a rel="author" href="/about/">Ifedayo Idowu</a> · Updated <time datetime="2026-12-03">3 December 2026</time></p>
+        <p class="page-updated">Written by <a rel="author" href="/about/">Ifedayo Idowu</a> · Updated <time datetime="2026-12-20">20 December 2026</time></p>
       </header>
       <div class="content">
         <div>
@@ -75,6 +75,17 @@
               <li><strong>A separate reading path.</strong> The portfolio uses HTML overlays for navigation and project information. Its no-JavaScript fallback introduces my services and links to these standalone pages.</li>
             </ol>
             <p>Making it easy to reach you is one step. <a href="/dayo/realtors/">DAYO Revenue Recovery for realtors</a> covers what happens next when a buyer submits a listing inquiry and an agent needs to pick it up.</p>
+          </section>
+          <section class="card">
+            <h2>Why the fallback is the real test</h2>
+            <p>The interesting part of this case study is not that a browser can render a sculpture. It is that the page still works as a document. A recruiter, customer, search crawler, or AI answer engine can read the services and follow the project links without first solving a WebGL interaction. That constraint shaped the build: the scene is an enhancement, while navigation, service copy, and project evidence remain in ordinary HTML.</p>
+            <p>This is also why the case study matters beyond visual design. Many interactive sites hide critical facts inside canvas state, animated panels, or client-rendered routes. The portfolio deliberately separates the spectacle layer from the information layer. If WebGL fails, is slow, or is disabled, the visitor still gets the substance.</p>
+            <h3>Trade-offs accepted</h3>
+            <ul class="steps">
+              <li><strong>Extra download weight:</strong> a 3D scene costs bandwidth and device power, so it must justify itself as identity rather than decoration.</li>
+              <li><strong>Accessibility work:</strong> reduced-motion settings, separate controls, and a non-canvas reading path are requirements rather than nice extras.</li>
+              <li><strong>Measurement burden:</strong> visual impact is subjective; load time, mobile behavior, and contact-path completion are measurable and still need review.</li>
+            </ul>
           </section>
           <section class="card">
             <h2>What I’d do next</h2>

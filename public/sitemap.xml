@@ -2,18 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dayorecovery.tech/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://dayorecovery.tech/about/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/case-studies/abiaeats/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/case-studies/devops-cicd/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/case-studies/web-3d-portfolio/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/dayo/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/</loc>
+    <loc>https://dayorecovery.tech/dayo/auto-repair/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/dayo/home-services/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/dayo/realtors/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/how-realtors-get-recommended-by-chatgpt/</loc>
+    <loc>https://dayorecovery.tech/pricing/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/questions/ai-visibility-agency-vs-audit-first-realtors/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
@@ -21,35 +49,47 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/real-estate-lead-generation-vs-follow-up/</loc>
+    <loc>https://dayorecovery.tech/questions/apollo-alternatives-verified-decision-maker-data/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/questions/best-real-estate-lead-generation-channels-2026/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/ai-visibility-agency-vs-audit-first-realtors/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dayorecovery.tech/questions/building-permits-contractor-architect-contacts/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/questions/callback-follow-up-software-cost/</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://dayorecovery.tech/questions/check-if-chatgpt-recommends-you-realtor/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/why-realtors-miss-online-leads/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dayorecovery.tech/questions/close-vs-conversica-lost-leads/</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/small-business-website-cost/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://dayorecovery.tech/questions/flydragon-vs-dayo-ai-visibility/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://dayorecovery.tech/questions/hiring-a-devops-freelancer/</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/missed-lead-follow-up-options/</loc>
+    <loc>https://dayorecovery.tech/questions/how-realtors-get-recommended-by-chatgpt/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/questions/hubspot-vs-pipedrive-field-agent-routing/</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/route-missed-service-calls/</loc>
+    <loc>https://dayorecovery.tech/questions/missed-lead-follow-up-options/</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
@@ -57,59 +97,31 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://dayorecovery.tech/questions/real-estate-lead-generation-vs-follow-up/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/questions/real-estate-lead-response-time-setup/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/questions/route-missed-service-calls/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/questions/small-business-website-cost/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://dayorecovery.tech/questions/track-callbacks-to-booked-jobs/</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/close-vs-conversica-lost-leads/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://dayorecovery.tech/questions/verified-founder-emails-no-permutation/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/hubspot-vs-pipedrive-field-agent-routing/</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/questions/callback-follow-up-software-cost/</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/case-studies/devops-cicd/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/case-studies/web-3d-portfolio/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/case-studies/abiaeats/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/services/devops-cicd/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/services/web-design/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/dayo/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/dayo/realtors/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/dayo/home-services/</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/dayo/auto-repair/</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
-    <loc>https://dayorecovery.tech/questions/best-real-estate-lead-generation-channels-2026/</loc>
+    <loc>https://dayorecovery.tech/questions/why-realtors-miss-online-leads/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
@@ -117,7 +129,35 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://dayorecovery.tech/questions/real-estate-lead-response-time-setup/</loc>
+    <loc>https://dayorecovery.tech/questions/zoominfo-alternatives-small-teams/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/research/chicago-permit-decision-maker-verification/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/services/ai-visibility/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/services/devops-cicd/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/services/verified-decision-maker-data/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/services/web-design/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dayorecovery.tech/questions/kkv-labs-vs-dayo-ai-visibility/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>
