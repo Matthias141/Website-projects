@@ -7,8 +7,16 @@ BAD_LINK_PARTS=[
  'googleusercontent','support.google.com','policies.google.com','accounts.google.com','chromebook.com/perks'
 ]
 
+def trusted_google_goto(url):
+    try:
+        parsed=urllib.parse.urlparse(url)
+        host=(parsed.hostname or '').lower()
+        return parsed.scheme=='https' and (host=='google.com' or host.endswith('.google.com')) and parsed.path=='/goto' and 'url' in urllib.parse.parse_qs(parsed.query)
+    except Exception:
+        return False
+
 def resolve(url):
-    if 'google.com/goto?' not in url and '/goto?url=' not in url: return url
+    if not trusted_google_goto(url): return url
     class NoRedirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self,*args,**kwargs): return None
     opener=urllib.request.build_opener(NoRedirect)

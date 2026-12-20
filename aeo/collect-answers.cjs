@@ -109,8 +109,20 @@ const engines = {
 };
 
 const redirectCache = new Map();
+function isTrustedGoogleGoto(url) {
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.toLowerCase();
+    return parsed.protocol === 'https:' &&
+      (host === 'google.com' || host.endsWith('.google.com')) &&
+      parsed.pathname === '/goto' &&
+      parsed.searchParams.has('url');
+  } catch {
+    return false;
+  }
+}
 async function resolveGoogleRedirect(url) {
-  if (!url.includes('google.com/goto?') && !url.includes('/goto?url=')) return url;
+  if (!isTrustedGoogleGoto(url)) return url;
   if (redirectCache.has(url)) return redirectCache.get(url);
   let final = url;
   try {
