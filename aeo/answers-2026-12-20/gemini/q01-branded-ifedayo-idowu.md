@@ -5,7 +5,7 @@ engine: gemini
 category: branded
 captured_at: "2026-12-20"
 status: ok
-ifedayo_mentioned: true
+ifedayo_mentioned: false
 dayo_mentioned: false
 site_cited: false
 site_cited_domain: none
