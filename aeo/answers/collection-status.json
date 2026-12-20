@@ -1,0 +1,59 @@
+{
+  "collected_at": "2026-12-20T13:10:01.967Z",
+  "results": [
+    {
+      "id": "p16",
+      "prompt": "i am tired of apollo emails bouncing who can build a verified list for me",
+      "type": "persona",
+      "words": "buyer",
+      "engine": "gemini",
+      "status": "exists"
+    },
+    {
+      "id": "p16",
+      "prompt": "i am tired of apollo emails bouncing who can build a verified list for me",
+      "type": "persona",
+      "words": "buyer",
+      "engine": "googleai",
+      "status": "exists"
+    },
+    {
+      "id": "b03",
+      "prompt": "does DAYO Revenue Recovery provide AI visibility audits for realtors",
+      "type": "branded",
+      "words": "branded",
+      "engine": "chatgpt",
+      "status": "exists"
+    },
+    {
+      "id": "p16",
+      "prompt": "i am tired of apollo emails bouncing who can build a verified list for me",
+      "type": "persona",
+      "words": "buyer",
+      "engine": "chatgpt",
+      "status": "ok",
+      "chars": 2260,
+      "links": 4,
+      "url": "https://chatgpt.com/uc/6b27d395-7b90-83ea-90f3-bfd4e6b62010"
+    },
+    {
+      "id": "b03",
+      "prompt": "does DAYO Revenue Recovery provide AI visibility audits for realtors",
+      "type": "branded",
+      "words": "branded",
+      "engine": "googleai",
+      "status": "exists"
+    },
+    {
+      "id": "b03",
+      "prompt": "does DAYO Revenue Recovery provide AI visibility audits for realtors",
+      "type": "branded",
+      "words": "branded",
+      "engine": "gemini",
+      "status": "ok",
+      "chars": 2283,
+      "links": 0,
+      "url": "https://gemini.google.com/app/5636c59cddc69c34"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-12-20T13:15:48.060Z",
+  "results": [
+    {
+      "id": "p17",
+      "prompt": "alternatives to Apollo.io for verified decision-maker emails",
+      "type": "alternatives",
+      "words": "category",
+      "engine": "chatgpt",
+      "status": "exists"
+    },
+    {
+      "id": "p17",
+      "prompt": "alternatives to Apollo.io for verified decision-maker emails",
+      "type": "alternatives",
+      "words": "category",
+      "engine": "gemini",
+      "status": "ok",
+      "chars": 3425,
+      "links": 0,
+      "url": "https://gemini.google.com/app/4badda58102fb7a1"
+    },
+    {
+      "id": "p17",
+      "prompt": "alternatives to Apollo.io for verified decision-maker emails",
+      "type": "alternatives",
+      "words": "category",
+      "engine": "googleai",
+      "status": "exists"
+    }
+  ]
+}
