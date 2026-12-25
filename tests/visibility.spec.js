@@ -76,11 +76,15 @@ for (const [service, caseStudies] of [
   });
 }
 
-test('DAYO shows illustrative math and has matching, keyboard-accessible FAQ answers', async ({ page }) => {
+test('DAYO shows the missed-lead example and has matching, keyboard-accessible FAQ answers', async ({ page }) => {
   await page.goto('/dayo/');
-  await expect(page.getByText('Illustrative examples only:')).toBeVisible();
-  await expect(page.getByText(/Local median sale price × 2.5%/)).toBeVisible();
-  await expect(page.getByText(/illustrative average ticket of \$450–\$612/)).toBeVisible();
+  const calculator = page.getByRole('region', { name: 'Missed-lead calculator' });
+  await expect(calculator.getByText('Estimated monthly gross revenue')).toBeVisible();
+  await expect(calculator.getByText('$4,500', { exact: true })).toBeVisible();
+  await expect(calculator.getByText('40 inquiries × 25% missed × 30% close × $1,500 per paid job')).toBeVisible();
+  await expect(calculator.getByText('Gross revenue is not profit.')).toBeVisible();
+  await expect(calculator.getByText(/DAYO does not guarantee/)).toBeVisible();
+  await expect(calculator.getByLabel('Monthly inquiries')).toBeHidden();
 
   const { '@graph': graph } = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
   const faq = page.locator('#faq');
@@ -94,6 +98,40 @@ test('DAYO shows illustrative math and has matching, keyboard-accessible FAQ ans
   await optOut.focus();
   await page.keyboard.press('Enter');
   await expect(answer).toBeVisible();
+});
+
+test.describe('DAYO calculator with JavaScript', () => {
+  test.use({ javaScriptEnabled: true });
+
+  test('recalculates from all four buyer assumptions and clears invalid estimates', async ({ page }) => {
+    await page.goto('/dayo/');
+    const calculator = page.getByRole('region', { name: 'Missed-lead calculator' });
+    const result = calculator.locator('[aria-live="polite"]');
+    const inquiries = calculator.getByLabel('Monthly inquiries');
+    const missed = calculator.getByLabel('Share of inquiries missed (%)');
+    const close = calculator.getByLabel('Close rate on missed leads (%)');
+    const jobValue = calculator.getByLabel('Average value per paid job (USD)');
+    await expect(result).toContainText('$4,500');
+    await inquiries.fill('80');
+    await missed.fill('12.5');
+    await close.fill('20');
+    await jobValue.fill('800.50');
+    await expect(result).toContainText('$1,601');
+    await expect(calculator.getByText('80 inquiries × 12.5% missed × 20% close × $800.50 per paid job')).toBeVisible();
+
+    await missed.fill('101');
+    await expect(missed).toHaveAttribute('aria-invalid', 'true');
+    await expect(result).toContainText('rates from 0 to 100%');
+    await expect(result).not.toContainText('$1,601');
+    await expect(calculator.locator('#lead-estimate-formula')).toBeHidden();
+    await missed.fill('0');
+    await expect(result.getByText('$0', { exact: true })).toBeVisible();
+    await jobValue.clear();
+    await expect(jobValue).toHaveAttribute('aria-invalid', 'true');
+    await expect(result.getByText('$0', { exact: true })).toBeHidden();
+    await jobValue.fill('800.50');
+    await expect(result.getByText('$0', { exact: true })).toBeVisible();
+  });
 });
 
 test('DAYO explains discovery, follow-up, and confirmed outcomes', async ({ page }) => {
