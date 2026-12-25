@@ -12,6 +12,9 @@ body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkM
 header { padding:2rem 1.25rem 1rem; border-bottom:1px solid var(--border); position:sticky; top:0; background:var(--bg); z-index:10; }
 h1 { font-size:1.15rem; font-weight:650; letter-spacing:.01em; }
 .sub { color:var(--dim); font-size:.82rem; margin-top:.25rem; }
+.seriesbar { margin-top:.6rem; display:flex; gap:.5rem; }
+.sbtn { background:var(--card); color:var(--dim); border:1px solid var(--border); border-radius:.6rem; padding:.3rem .7rem; font-size:.78rem; cursor:pointer; }
+.sbtn.active { color:var(--accent); border-color:var(--accent); }
 nav.daynav { display:flex; flex-wrap:wrap; gap:.4rem; padding:1rem 1.25rem; border-bottom:1px solid var(--border); }
 nav.daynav a { color:var(--dim); text-decoration:none; font-size:.75rem; padding:.2rem .5rem; border:1px solid var(--border); border-radius:1rem; }
 nav.daynav a:hover { color:var(--text); border-color:var(--dim); }
@@ -27,13 +30,15 @@ nav.daynav a:hover { color:var(--text); border-color:var(--dim); }
 <body>
 <header>
   <h1>LinkedIn Post Library</h1>
-  <div class="sub">30 days, twice daily. Tap copy, paste, post.</div>
+  <div class="sub">Tap copy, paste, post.</div>
+  <div class="seriesbar" id="seriesbar"><button class="sbtn active" data-s="2">Series 2: The Machine Age (fresh)</button><button class="sbtn" data-s="1">Series 1: Foundations (60 posts)</button></div>
 </header>
 <nav class="daynav" id="daynav"></nav>
 <main id="main"></main>
 <script>
-fetch('posts.json').then(r=>r.json()).then(posts=>{
+function render(posts){
   const main=document.getElementById('main'), nav=document.getElementById('daynav');
+  main.innerHTML=''; nav.innerHTML='';
   const days={};
   posts.forEach(p=>{(days[p.day]=days[p.day]||[]).push(p)});
   Object.keys(days).map(Number).sort((a,b)=>a-b).forEach(d=>{
@@ -42,7 +47,9 @@ fetch('posts.json').then(r=>r.json()).then(posts=>{
     sec.innerHTML='<h2>Day '+d+'</h2>';
     days[d].forEach(p=>{
       const el=document.createElement('div'); el.className='post';
-      el.innerHTML='<div class="sess">'+p.session+'</div><div class="body"></div><button class="copy">copy</button>';
+      const label=p.title||p.session||'';
+      el.innerHTML='<div class="sess"></div><div class="body"></div><button class="copy">copy</button>';
+      el.querySelector('.sess').textContent=label;
       el.querySelector('.body').textContent=p.text;
       const btn=el.querySelector('.copy');
       btn.onclick=()=>{ navigator.clipboard.writeText(p.text).then(()=>{ btn.textContent='copied'; btn.classList.add('done'); setTimeout(()=>{btn.textContent='copy'; btn.classList.remove('done')},1500); }); };
@@ -50,7 +57,13 @@ fetch('posts.json').then(r=>r.json()).then(posts=>{
     });
     main.appendChild(sec);
   });
-});
+}
+function loadSeries(n){
+  fetch('posts_series'+n+'.json').then(r=>r.json()).then(render);
+  document.querySelectorAll('.sbtn').forEach(b=>b.classList.toggle('active',b.dataset.s==String(n)));
+}
+document.querySelectorAll('.sbtn').forEach(b=>b.onclick=()=>loadSeries(b.dataset.s));
+loadSeries(2);
 </script>
 </body>
 </html>
