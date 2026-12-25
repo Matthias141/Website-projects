@@ -1,2 +1,4 @@
 /
   Link: </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="describedby"; type="application/xml"
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

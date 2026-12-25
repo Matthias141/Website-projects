@@ -281,7 +281,7 @@ body.dark .kinetic-hero {
   border-bottom: 2px solid var(--color-accent);
   border-right: 2px solid var(--color-accent);
 }
-.kinetic-hero h1 {
+.kinetic-hero h2 {
   font-size: clamp(30px, 5.5vw, 50px);
   font-weight: 700;
   line-height: 1.05;
@@ -300,7 +300,7 @@ body.dark .kinetic-hero {
   max-width: 360px;
   text-shadow: 0 1px 3px rgba(255,255,255,0.6), 0 2px 10px rgba(255,255,255,0.4);
 }
-body.dark .kinetic-hero h1,
+body.dark .kinetic-hero h2,
 body.dark .kinetic-hero p {
   /* Inverted halo for dark mode — dark shadow behind light text. */
   text-shadow: 0 1px 3px rgba(0,0,0,0.6), 0 2px 10px rgba(0,0,0,0.4), 0 0 20px rgba(0,0,0,0.3);
@@ -485,7 +485,7 @@ body.dark .kinetic-hero p {
   .nav-desktop { display: none; }
   .menu-btn { display: flex; }
   .kinetic-hero { bottom: 70px; left: 20px; right: 20px; }
-  .kinetic-hero h1 { font-size: 28px; }
+  .kinetic-hero h2 { font-size: 28px; }
   .panel { width: 100%; }
   .topbar { padding: 0 20px; }
   .topbar-right { gap: 12px; }
@@ -536,7 +536,7 @@ body.dark .logo,
 body.dark .nav-desktop a { color: #f0f0f0; }
 body.dark .menu-btn span { background: #f0f0f0; }
 body.dark .menu-btn[aria-expanded="true"] span { background: var(--color-accent); }
-body.dark .kinetic-hero h1 { color: #f0f0f0; }
+body.dark .kinetic-hero h2 { color: #f0f0f0; }
 body.dark .kinetic-hero p { color: #f0f0f0; }
 body.dark #drag-hint { color: #f0f0f0; }
 body.dark .panel { background: rgba(20,20,20,0.94); color: #f0f0f0; border-left-color: rgba(255,255,255,0.08); }
@@ -608,4 +608,116 @@ body.dark .tool-btn:hover { background: rgba(50,50,50,0.9); border-color: var(--
   border-color: var(--color-accent);
   color: #111;
   box-shadow: 0 0 0 1px rgba(255,159,28,0.2), 0 4px 20px rgba(255,159,28,0.25);
+}
+
+
+/* ===== COMMERCIAL HERO GATE =====
+   Static first impression: renders before React/WebGL, solid and instant,
+   so a visitor always meets the offer first — never a blank grid. The
+   sculpture stays one clearly labeled click away. */
+#hero-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: #f0f0f0;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  color: #111;
+  padding: clamp(20px, 6vw, 96px);
+  overflow-y: auto;
+  transition: opacity .6s ease, visibility .6s ease;
+}
+#hero-gate.dismissed {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.hero-gate-inner { max-width: 640px; }
+.hero-gate-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 18px;
+}
+.hero-gate-label::before { content: '// '; color: var(--color-accent); opacity: 1; }
+#hero-gate h1 {
+  font-size: clamp(28px, 4.4vw, 44px);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin-bottom: 22px;
+}
+.hero-gate-proof {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.82;
+  margin-bottom: 14px;
+}
+.hero-gate-proof a { color: #111; text-underline-offset: .2em; }
+.hero-gate-outcome {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.82;
+  margin-bottom: 30px;
+}
+.hero-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 34px;
+}
+.hero-gate-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 22px;
+  background: #111;
+  color: #f0f0f0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: var(--radius-sharp);
+  border: 1px solid #111;
+  transition: background .2s, color .2s;
+}
+.hero-gate-cta:hover { background: var(--color-accent); border-color: var(--color-accent); color: #111; }
+.hero-gate-cta:focus-visible, .hero-gate-secondary:focus-visible, .hero-gate-scene:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+.hero-gate-secondary {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: #111;
+  text-underline-offset: .2em;
+}
+.hero-gate-scene {
+  display: block;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  color: #111;
+  opacity: 0.5;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.hero-gate-scene:hover { opacity: 0.9; color: var(--color-accent); }
+@media (max-width: 600px) {
+  #hero-gate h1 { font-size: 27px; }
+  .hero-gate-actions { flex-direction: column; align-items: stretch; }
+  .hero-gate-cta { justify-content: center; }
+  .hero-gate-secondary { text-align: center; }
 }

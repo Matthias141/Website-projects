@@ -138,7 +138,7 @@ function Panel({ id, title, children, isOpen, onClose }) {
       role="dialog"
       inert={!isOpen}
       aria-hidden={!isOpen}
-      aria-modal="true"
+      aria-modal={isOpen ? 'true' : undefined}
       aria-labelledby={`panel-${id}-title`}
     >
       <button ref={closeBtnRef} className="close" onClick={onClose} aria-label="Close panel">×</button>

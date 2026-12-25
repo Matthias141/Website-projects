@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ifedayo Idowu — AI Visibility (AEO/GEO), DAYO Revenue Recovery, Web &amp; Cloud Engineering</title>
+    <title>Ifedayo Idowu — AI Visibility (AEO/GEO) for Realtors</title>
 
-    <meta name="description" content="Ifedayo Idowu is an AI visibility engineer (answer engine optimization / generative engine optimization) for established professionals, one client per market, and runs DAYO Revenue Recovery for missed-lead follow-up." />
+    <meta name="description" content="When sellers ask ChatGPT who to call, the machine answers confidently. I measure that answer in your market and close the gap, one client per market." />
     <meta name="google-site-verification" content="RVOiJZRlok0yJTgkq-2re7Rxaeclw4mva6YqIjBX90s" />
     <meta name="jam-challenge" content="jam-8bc5885dc3">
     <link rel="canonical" href="https://dayorecovery.tech/" />
@@ -124,12 +124,40 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" /></noscript>
   </head>
   <body>
+
+    <!-- Static commercial hero: renders before any JavaScript, so the first
+         impression is always the offer — never a blank grid. The 3D sculpture
+         stays available behind the clearly labeled "experience" action. -->
+    <section id="hero-gate" aria-labelledby="hero-gate-title">
+      <div class="hero-gate-inner">
+        <p class="hero-gate-label">Ifedayo Idowu &middot; AI visibility for realtors</p>
+        <h1 id="hero-gate-title">When a seller in your market asks ChatGPT who to call, is your name in the answer?</h1>
+        <p class="hero-gate-proof">I measured 1,356 machine answers across 792 US markets. Most excellent agents are invisible in all of them, and the few names the machines repeat are not always the best ones. <a href="/research/chatgpt-realtor-recommendations-2026/">The data is public.</a></p>
+        <p class="hero-gate-outcome">I measure what the machines say about you, close the gap, and make sure the inquiries it produces never go cold. One client per market, because machine answers are zero-sum.</p>
+        <div class="hero-gate-actions">
+          <a class="hero-gate-cta" href="mailto:meridanconsult@gmail.com?subject=What%20do%20the%20machines%20say%20about%20me%3F&amp;body=My%20market%20is%20">Ask what the machines say about you</a>
+          <a class="hero-gate-secondary" href="#profile">Read the services and research &darr;</a>
+        </div>
+        <button type="button" class="hero-gate-scene" id="hero-gate-dismiss">Experience the interactive sculpture instead</button>
+      </div>
+    </section>
+    <script>
+      (function () {
+        var gate = document.getElementById('hero-gate');
+        var btn = document.getElementById('hero-gate-dismiss');
+        function dismiss() {
+          gate.classList.add('dismissed');
+          setTimeout(function () { gate.remove(); }, 700);
+        }
+        btn.addEventListener('click', dismiss);
+      })();
+    </script>
     <a class="profile-skip" href="#profile">Skip 3D: services and work</a>
     <div id="root" role="region" aria-label="Interactive 3D portfolio"></div>
     <main id="profile" class="static-profile" tabindex="-1">
       <header class="profile-intro">
         <p class="profile-label">Ifedayo Idowu / AI visibility</p>
-        <h1>Ifedayo Idowu</h1>
+        <h2 class="profile-name">Ifedayo Idowu</h2>
         <p class="profile-lead">When someone asks ChatGPT or Google who to trust in your market, the machine answers confidently, and for most excellent professionals that answer is not them. I measure that gap and close it. One client per market.</p>
         <p>I am a DevOps engineer, web developer, and founder of DAYO Revenue Recovery, and that engineering is now aimed at the visibility problem first and the follow-up problem second. Choose the work you need below. You can read every service and case study without the 3D scene.</p>
         <p class="profile-updated">Updated <time datetime="2026-12-20">20 December 2026</time></p>

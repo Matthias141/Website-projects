@@ -70,11 +70,11 @@ export default function Hero({ prefersReducedMotion = false, heroFaded = false }
 
   return (
     <div ref={rootRef} className="kinetic-hero" data-testid="hero">
-      <h1>
+      <h2>
         <StaggeredWords text={HEADING_LINE1} revealed={revealed} delayStart={0} delayStep={60} />
         <br />
         <StaggeredWords text={HEADING_LINE2} revealed={revealed} delayStart={HEADING_LINE1.split(' ').length * 60} delayStep={60} />
-      </h1>
+      </h2>
       <p>
         <StaggeredWords
           text={TAGLINE}

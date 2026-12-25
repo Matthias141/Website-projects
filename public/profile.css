@@ -42,7 +42,7 @@ html body { margin: 0; overflow-y: auto; }
 .static-profile :is(a, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .static-profile .profile-label, .profile-updated { color: var(--profile-muted); font: .8rem/1.5 "IBM Plex Mono", ui-monospace, monospace; }
 .profile-label { letter-spacing: .04em; }
-.profile-intro h1 { font-size: clamp(2.75rem, 8vw, 6.5rem); line-height: 1.05; letter-spacing: -.055em; margin-block: 1.1rem 1.5rem; }
+.profile-intro .profile-name { font-size: clamp(2.75rem, 8vw, 6.5rem); line-height: 1.05; letter-spacing: -.055em; margin-block: 1.1rem 1.5rem; }
 .static-profile .profile-lead { max-width: 49ch; font-size: clamp(1.2rem, 2.6vw, 1.65rem); line-height: 1.5; }
 .profile-intro p + p { margin-top: 1rem; }
 .profile-section { padding-block: 2.5rem; border-top: 1px solid var(--profile-line); margin-top: 2.5rem; }
