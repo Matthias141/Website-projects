@@ -16,7 +16,7 @@ export default defineConfig({
     reuseExistingServer: false,
   } : undefined,
   use: {
-    baseURL: serveLocalBuild ? localBuildURL : (process.env.SITE_URL || 'https://website-projects-omega.vercel.app'),
+    baseURL: serveLocalBuild ? localBuildURL : (process.env.SITE_URL || 'https://dayorecovery.tech'),
     screenshot: 'on', // every test, not just failures — these ARE the deliverable
     trace: 'retain-on-failure',
     video: 'retain-on-failure',

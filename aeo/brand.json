@@ -1,0 +1,260 @@
+{
+  "brand": "DAYO Revenue Recovery",
+  "aliases": [
+    "DAYO",
+    "Ifedayo Idowu",
+    "dayorecovery.tech"
+  ],
+  "domain": "dayorecovery.tech",
+  "sells": "audit-first AI visibility (AEO/GEO), missed-lead follow-up, and verified decision-maker lead data",
+  "description": "DAYO Revenue Recovery is Ifedayo Idowu's audit-first service for AI/machine-answer visibility, missed-lead follow-up, and evidence-chained verified decision-maker lead data. It is not a debt collector, healthcare revenue-cycle firm, or scheduling product.",
+  "buyers": "real estate agents and teams, local service businesses, and B2B founders or agencies that need verified decision-maker contact data",
+  "market": "US",
+  "devtool": false,
+  "audiences": [
+    {
+      "title": "Realtors and teams",
+      "blurb": "agents who want to know whether AI assistants recommend them and whether inquiries become confirmed showings"
+    },
+    {
+      "title": "Local service businesses",
+      "blurb": "home-service and auto-repair teams that miss calls, estimates, or declined-work follow-up"
+    },
+    {
+      "title": "B2B founders and agencies",
+      "blurb": "teams that need evidence-chained decision-maker emails, LinkedIn paths, or phones rather than guessed contacts"
+    }
+  ],
+  "not_confused_with": [
+    {
+      "name": "DayO Book",
+      "domain": "dayobook.com",
+      "terms": [
+        "scheduling",
+        "booking software"
+      ]
+    },
+    {
+      "name": "debt collection revenue recovery",
+      "terms": [
+        "debt collection",
+        "collections agency",
+        "healthcare revenue cycle"
+      ]
+    }
+  ],
+  "competitors": {
+    "KKV Labs": {
+      "domain": "kkvlabs.com",
+      "aliases": [
+        "KKV"
+      ]
+    },
+    "FlyDragon": {
+      "domain": "goflydragon.com",
+      "aliases": [
+        "Flydragon"
+      ]
+    },
+    "Recasi Local": {
+      "domain": "recasi.com",
+      "aliases": [
+        "Recasi"
+      ]
+    },
+    "Apollo.io": {
+      "domain": "apollo.io",
+      "aliases": [
+        "Apollo"
+      ]
+    },
+    "ZoomInfo": {
+      "domain": "zoominfo.com",
+      "aliases": [
+        "ZoomInfo"
+      ]
+    },
+    "UpLead": {
+      "domain": "uplead.com",
+      "aliases": [
+        "UpLead"
+      ]
+    },
+    "InboundREM": {
+      "domain": "inboundrem.com",
+      "aliases": []
+    },
+    "Luxury Presence": {
+      "domain": "luxurypresence.com",
+      "aliases": []
+    },
+    "First Page Sage": {
+      "domain": "firstpagesage.com",
+      "aliases": []
+    },
+    "CiteVantage": {
+      "domain": "citevantage.com",
+      "aliases": []
+    },
+    "BulletProof Real Estate Agent": {
+      "domain": "joinbulletproof.com",
+      "aliases": [
+        "BulletProof"
+      ]
+    },
+    "RealSavvy": {
+      "domain": "realsavvy.com",
+      "aliases": []
+    },
+    "Real Estate Webmasters": {
+      "domain": "realestatewebmasters.com",
+      "aliases": [
+        "REW"
+      ]
+    },
+    "Agent Image": {
+      "domain": "agentimage.com",
+      "aliases": []
+    },
+    "Visibility Force": {
+      "domain": "visibilityforce.com",
+      "aliases": []
+    },
+    "Cognism": {
+      "domain": "cognism.com",
+      "aliases": []
+    },
+    "SalesIntel": {
+      "domain": "salesintel.io",
+      "aliases": []
+    },
+    "Hunter.io": {
+      "domain": "hunter.io",
+      "aliases": [
+        "Hunter"
+      ]
+    },
+    "Lusha": {
+      "domain": "lusha.com",
+      "aliases": []
+    },
+    "RocketReach": {
+      "domain": "rocketreach.co",
+      "aliases": []
+    },
+    "Clay": {
+      "domain": "clay.com",
+      "aliases": []
+    },
+    "Snov.io": {
+      "domain": "snov.io",
+      "aliases": []
+    },
+    "Wiza": {
+      "domain": "wiza.co",
+      "aliases": []
+    },
+    "Lead411": {
+      "domain": "lead411.com",
+      "aliases": []
+    },
+    "Dropcontact": {
+      "domain": "dropcontact.com",
+      "aliases": []
+    },
+    "Findymail": {
+      "domain": "findymail.com",
+      "aliases": []
+    },
+    "Emarketnow": {
+      "domain": "emarketnow.com",
+      "aliases": []
+    },
+    "LeadGenius": {
+      "domain": "leadgenius.com",
+      "aliases": []
+    },
+    "Follow Up Boss": {
+      "domain": "followupboss.com",
+      "aliases": []
+    },
+    "Wise Agent": {
+      "domain": "wiseagent.com",
+      "aliases": []
+    },
+    "Lofty": {
+      "domain": "lofty.com",
+      "aliases": []
+    },
+    "kvCORE": {
+      "domain": "kvcore.com",
+      "aliases": [
+        "BoldTrail"
+      ]
+    },
+    "GoHighLevel": {
+      "domain": "gohighlevel.com",
+      "aliases": []
+    },
+    "Semrush": {
+      "domain": "semrush.com",
+      "aliases": []
+    },
+    "BrightLocal": {
+      "domain": "brightlocal.com",
+      "aliases": []
+    },
+    "Local Falcon": {
+      "domain": "localfalcon.com",
+      "aliases": []
+    },
+    "Otterly.AI": {
+      "domain": "otterly.ai",
+      "aliases": [
+        "Otterly"
+      ]
+    },
+    "Reallyo": {
+      "domain": "reallyo.com",
+      "aliases": []
+    },
+    "Frizerly": {
+      "domain": "frizerly.com",
+      "aliases": []
+    },
+    "Ahrefs": {
+      "domain": "ahrefs.com",
+      "aliases": []
+    },
+    "The Answer Engine": {
+      "domain": "theanswerengine.ai",
+      "aliases": [
+        "AEO Engine"
+      ]
+    },
+    "Union Street Media": {
+      "domain": "unionstreetmedia.com",
+      "aliases": []
+    },
+    "Tobe Agency": {
+      "domain": "tobeagency.co",
+      "aliases": []
+    },
+    "ZeroBounce": {
+      "domain": "zerobounce.net",
+      "aliases": []
+    },
+    "NeverBounce": {
+      "domain": "neverbounce.com",
+      "aliases": []
+    },
+    "FullEnrich": {
+      "domain": "fullenrich.com",
+      "aliases": []
+    },
+    "LeadIQ": {
+      "domain": "leadiq.com",
+      "aliases": []
+    }
+  }
+}

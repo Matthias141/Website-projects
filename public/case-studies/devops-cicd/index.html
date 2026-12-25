@@ -34,7 +34,7 @@
           "@id": "https://dayorecovery.tech/case-studies/devops-cicd/#article",
           "url": "https://dayorecovery.tech/case-studies/devops-cicd/",
           "headline": "Building a cloud CI/CD pipeline",
-          "dateModified": "2026-12-03",
+          "dateModified": "2026-12-20",
           "image": "https://dayorecovery.tech/share-image.png",
           "author": { "@type": "Person", "@id": "https://dayorecovery.tech/#person", "name": "Ifedayo Idowu", "url": "https://dayorecovery.tech/about/" },
           "citation": "https://github.com/Matthias141/my-cicd-project"
@@ -59,7 +59,7 @@
         <div class="section-label">Case study / DevOps</div>
         <h1>Building a cloud CI/CD pipeline</h1>
         <p class="lead">I built a repository that defines how to test, package, and deploy a containerized API, with separate workflows for development, staging, and production.</p>
-        <p class="page-updated">Written by <a rel="author" href="/about/">Ifedayo Idowu</a> · Updated <time datetime="2026-12-03">3 December 2026</time></p>
+        <p class="page-updated">Written by <a rel="author" href="/about/">Ifedayo Idowu</a> · Updated <time datetime="2026-12-20">20 December 2026</time></p>
       </header>
       <div class="content">
         <div>
@@ -75,6 +75,13 @@
               <li><strong>Describe the infrastructure in code.</strong> The infrastructure code defines a serverless function and a gateway that routes HTTP requests to it. A separate manually triggered workflow contains rollback logic; that is not proof of a tested production recovery.</li>
             </ol>
             <p>Testing a workflow before it goes live also applies to customer follow-up. <a href="/dayo/auto-repair/">DAYO Revenue Recovery for auto repair shops</a> describes how to scope a callback queue before using it with customers.</p>
+          </section>
+          <section class="card">
+            <h2>How the pipeline is shaped</h2>
+            <p>The repository treats the release path as a sequence of gates. Pull requests are for evidence: tests, validation, dependency review, and image scanning tell the team whether the change is safe to consider. Deployment is a separate decision. Building and pushing the image does not automatically mean production should move, so the production workflow is manual rather than an unexamined consequence of every merge.</p>
+            <p>That separation is intentional. Teams often confuse “automated” with “uncontrolled.” A good pipeline automates repeatable evidence while keeping high-impact decisions explicit. In this repository, the important design choice is not the particular cloud service; it is the difference between verification, packaging, environment promotion, and recovery.</p>
+            <h3>What remains a real-world test</h3>
+            <p>A workflow file can define rollback logic without proving recovery. Recovery only becomes credible after someone runs it against representative infrastructure, checks application behavior after the rollback, and records what failed. This case study therefore stops short of claiming production maturity. It shows a release design that can be tested, not a production incident history.</p>
           </section>
           <section class="card">
             <h2>What I’d do next</h2>

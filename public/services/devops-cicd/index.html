@@ -31,7 +31,7 @@
           "@id": "https://dayorecovery.tech/services/devops-cicd/#webpage",
           "url": "https://dayorecovery.tech/services/devops-cicd/",
           "name": "DevOps and CI/CD services",
-          "dateModified": "2026-12-03",
+          "dateModified": "2026-12-20",
           "image": "https://dayorecovery.tech/share-image.png",
           "about": { "@id": "https://dayorecovery.tech/services/devops-cicd/#service" },
           "breadcrumb": { "@id": "https://dayorecovery.tech/services/devops-cicd/#breadcrumb" }
@@ -97,7 +97,7 @@
         <div class="section-label">Services / DevOps</div>
         <h1>DevOps and CI/CD services</h1>
         <p class="lead">I’m Ifedayo Idowu. I work remotely with software teams to set up and update CI/CD pipelines and AWS infrastructure using GitHub Actions, Terraform, and containers.</p>
-        <p class="page-updated">Updated <time datetime="2026-12-03">3 December 2026</time></p>
+        <p class="page-updated">Updated <time datetime="2026-12-20">20 December 2026</time></p>
       </header>
       <div class="content">
         <div>
@@ -116,6 +116,16 @@
               <li><strong>Agree on the rollout.</strong> Choose which checks, AWS resources, and environments are in scope, and who can approve a production release.</li>
               <li><strong>Walk through a release.</strong> Review the workflow in a non-production environment and discuss how to verify a deployment and when to roll it back.</li>
             </ol>
+          </section>
+          <section class="card">
+            <h2>What the first release review covers</h2>
+            <p>The first question is not “which tool should we use?” It is “what exactly happens between a pull request and production today?” I map the current path: who can merge, which tests exist, whether infrastructure validation runs, how artifacts are built, where environment configuration lives, who approves production, and how the team knows a release is healthy. That exposes whether the real problem is missing automation, unclear ownership, unsafe access, or simply too many manual steps.</p>
+            <div class="table-wrap" tabindex="0"><table><caption>Release risks checked before changing the pipeline</caption><thead><tr><th scope="col">Risk</th><th scope="col">What I look for</th><th scope="col">Typical correction</th></tr></thead><tbody><tr><th scope="row">Unclear release ownership</th><td>Anyone can trigger production or nobody knows who approves it</td><td>Write the approval rule into the workflow and the runbook</td></tr><tr><th scope="row">Weak verification</th><td>Tests exist but do not block the release path</td><td>Decide which checks are required and which are informational</td></tr><tr><th scope="row">Credential sprawl</th><td>Long-lived cloud keys or secrets copied into several places</td><td>Move toward short-lived credentials and least-privilege access where practical</td></tr><tr><th scope="row">Unplanned rollback</th><td>The team can deploy forward but cannot explain recovery</td><td>Document the rollback path and test it outside production</td></tr></tbody></table></div>
+          </section>
+          <section class="card">
+            <h2>What handoff should include</h2>
+            <p>A pipeline is not finished when the first green check appears. Handoff should include the workflow files, the Terraform or infrastructure definitions, a plain-language release runbook, a rollback note, a list of required secrets and where they live, and a clear distinction between checks that block deployment and scans that only report findings. If the team cannot operate the pipeline after I leave, the implementation is incomplete.</p>
+            <p>I do not need production credentials for the first conversation. Start with a repository link or a description of the current release path. Access decisions come after the scope is clear, and sensitive values belong in the proper secret store rather than email or chat.</p>
           </section>
           <section class="card" aria-labelledby="related">
             <h2 id="related">Related case studies</h2>

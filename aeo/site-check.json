@@ -1,0 +1,334 @@
+{
+  "domain": "dayorecovery.tech",
+  "homepage": {
+    "status": 200,
+    "final_url": "https://dayorecovery.tech/",
+    "raw_html_text_chars": 6480,
+    "schema_types": [
+      "Answer",
+      "FAQPage",
+      "ImageObject",
+      "Offer",
+      "Organization",
+      "Person",
+      "ProfessionalService",
+      "Question",
+      "Service",
+      "WebPage",
+      "WebSite"
+    ],
+    "canonical": "https://dayorecovery.tech/"
+  },
+  "robots_txt": {
+    "status": 200,
+    "paths_checked": [
+      "/",
+      "/blog/",
+      "/docs/",
+      "/pricing"
+    ],
+    "blocked_paths": {}
+  },
+  "crawler_fetch": {
+    "OAI-SearchBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "ChatGPT-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "GPTBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "PerplexityBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Perplexity-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "ClaudeBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Claude-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "Googlebot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Bingbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Meta-ExternalAgent": {
+      "status": 200,
+      "challenged": false
+    },
+    "Amazonbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "DuckAssistBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "MistralAI-User": {
+      "status": 200,
+      "challenged": false
+    }
+  },
+  "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
+  "llms_txt": {
+    "status": 200,
+    "present": true,
+    "lines": 57
+  },
+  "pricing_page": {
+    "url": "https://dayorecovery.tech/pricing",
+    "status": 404,
+    "raw_html_text_chars": 0,
+    "prices_in_raw_html": []
+  },
+  "sitemap": {
+    "sitemaps_found": [
+      "https://dayorecovery.tech/sitemap.xml"
+    ],
+    "fetch_errors": [],
+    "urls_counted": 30,
+    "urls_with_lastmod": 30,
+    "newest_lastmod": "2026-12-15",
+    "distinct_lastmod_dates": 3,
+    "note": ""
+  },
+  "subdomain_robots_txt": {},
+  "crawl": [
+    {
+      "url": "https://dayorecovery.tech/",
+      "status": 200,
+      "text_chars": 6480,
+      "canonical": "https://dayorecovery.tech/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/pricing",
+      "status": 404,
+      "text_chars": 0,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/close-vs-conversica-lost-leads/",
+      "status": 200,
+      "text_chars": 3141,
+      "canonical": "https://dayorecovery.tech/questions/close-vs-conversica-lost-leads/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/pipedrive-vs-close-service-inquiries/",
+      "status": 200,
+      "text_chars": 2929,
+      "canonical": "https://dayorecovery.tech/questions/pipedrive-vs-close-service-inquiries/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/zillow-leads-vs-ai-visibility-realtors/",
+      "status": 200,
+      "text_chars": 3545,
+      "canonical": "https://dayorecovery.tech/questions/zillow-leads-vs-ai-visibility-realtors/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/real-estate-lead-generation-vs-follow-up/",
+      "status": 200,
+      "text_chars": 4028,
+      "canonical": "https://dayorecovery.tech/questions/real-estate-lead-generation-vs-follow-up/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/hubspot-vs-pipedrive-field-agent-routing/",
+      "status": 200,
+      "text_chars": 3007,
+      "canonical": "https://dayorecovery.tech/questions/hubspot-vs-pipedrive-field-agent-routing/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/ai-visibility-agency-vs-audit-first-realtors/",
+      "status": 200,
+      "text_chars": 5413,
+      "canonical": "https://dayorecovery.tech/questions/ai-visibility-agency-vs-audit-first-realtors/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/dayo/",
+      "status": 200,
+      "text_chars": 8625,
+      "canonical": "https://dayorecovery.tech/dayo/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/services/web-design/",
+      "status": 200,
+      "text_chars": 2504,
+      "canonical": "https://dayorecovery.tech/services/web-design/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/case-studies/abiaeats/",
+      "status": 200,
+      "text_chars": 1803,
+      "canonical": "https://dayorecovery.tech/case-studies/abiaeats/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/hiring-a-devops-freelancer/",
+      "status": 200,
+      "text_chars": 2817,
+      "canonical": "https://dayorecovery.tech/questions/hiring-a-devops-freelancer/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/",
+      "status": 200,
+      "text_chars": 10152,
+      "canonical": "https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/dayo/realtors/",
+      "status": 200,
+      "text_chars": 6995,
+      "canonical": "https://dayorecovery.tech/dayo/realtors/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/services/devops-cicd/",
+      "status": 200,
+      "text_chars": 2515,
+      "canonical": "https://dayorecovery.tech/services/devops-cicd/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/case-studies/devops-cicd/",
+      "status": 200,
+      "text_chars": 1912,
+      "canonical": "https://dayorecovery.tech/case-studies/devops-cicd/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/route-missed-service-calls/",
+      "status": 200,
+      "text_chars": 2958,
+      "canonical": "https://dayorecovery.tech/questions/route-missed-service-calls/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/dayo/auto-repair/",
+      "status": 200,
+      "text_chars": 6802,
+      "canonical": "https://dayorecovery.tech/dayo/auto-repair/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/case-studies/web-3d-portfolio/",
+      "status": 200,
+      "text_chars": 1693,
+      "canonical": "https://dayorecovery.tech/case-studies/web-3d-portfolio/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/small-business-website-cost/",
+      "status": 200,
+      "text_chars": 2744,
+      "canonical": "https://dayorecovery.tech/questions/small-business-website-cost/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/dayo/home-services/",
+      "status": 200,
+      "text_chars": 7050,
+      "canonical": "https://dayorecovery.tech/dayo/home-services/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/missed-lead-follow-up-options/",
+      "status": 200,
+      "text_chars": 3090,
+      "canonical": "https://dayorecovery.tech/questions/missed-lead-follow-up-options/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/why-realtors-miss-online-leads/",
+      "status": 200,
+      "text_chars": 4349,
+      "canonical": "https://dayorecovery.tech/questions/why-realtors-miss-online-leads/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/track-callbacks-to-booked-jobs/",
+      "status": 200,
+      "text_chars": 3027,
+      "canonical": "https://dayorecovery.tech/questions/track-callbacks-to-booked-jobs/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/ai-visibility-audit-for-realtors/",
+      "status": 200,
+      "text_chars": 3989,
+      "canonical": "https://dayorecovery.tech/questions/ai-visibility-audit-for-realtors/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/callback-follow-up-software-cost/",
+      "status": 200,
+      "text_chars": 3279,
+      "canonical": "https://dayorecovery.tech/questions/callback-follow-up-software-cost/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/real-estate-lead-response-time-setup/",
+      "status": 200,
+      "text_chars": 3445,
+      "canonical": "https://dayorecovery.tech/questions/real-estate-lead-response-time-setup/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/how-realtors-get-recommended-by-chatgpt/",
+      "status": 200,
+      "text_chars": 5510,
+      "canonical": "https://dayorecovery.tech/questions/how-realtors-get-recommended-by-chatgpt/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/check-if-chatgpt-recommends-you-realtor/",
+      "status": 200,
+      "text_chars": 5137,
+      "canonical": "https://dayorecovery.tech/questions/check-if-chatgpt-recommends-you-realtor/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/questions/best-real-estate-lead-generation-channels-2026/",
+      "status": 200,
+      "text_chars": 3977,
+      "canonical": "https://dayorecovery.tech/questions/best-real-estate-lead-generation-channels-2026/",
+      "noindex": false
+    },
+    {
+      "url": "https://dayorecovery.tech/about/",
+      "status": 200,
+      "text_chars": 1986,
+      "canonical": "https://dayorecovery.tech/about/",
+      "noindex": false
+    }
+  ],
+  "problems": [
+    "/pricing returned 404. If pricing lives elsewhere, rerun with --pricing <path>.",
+    "https://dayorecovery.tech/pricing returned 404."
+  ],
+  "could_not_fetch": []
+}

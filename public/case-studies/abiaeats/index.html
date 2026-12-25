@@ -34,7 +34,7 @@
           "@id": "https://dayorecovery.tech/case-studies/abiaeats/#article",
           "url": "https://dayorecovery.tech/case-studies/abiaeats/",
           "headline": "Building a food ordering marketplace",
-          "dateModified": "2026-12-03",
+          "dateModified": "2026-12-20",
           "image": "https://dayorecovery.tech/share-image.png",
           "description": "How Ifedayo Idowu built customer ordering, manual payment confirmation, and restaurant order management for AbiaEats.",
           "author": { "@type": "Person", "@id": "https://dayorecovery.tech/#person", "name": "Ifedayo Idowu", "url": "https://dayorecovery.tech/about/" },
@@ -60,7 +60,7 @@
         <div class="section-label">Case study / Marketplace web app</div>
         <h1>Building a food ordering marketplace</h1>
         <p class="lead">AbiaEats is a food ordering marketplace designed for Aba and Umuahia. The code separates customer checkout, payment confirmation by an administrator, and order handling by the restaurant.</p>
-        <p class="page-updated">Written by <a rel="author" href="/about/">Ifedayo Idowu</a> · Updated <time datetime="2026-12-03">3 December 2026</time></p>
+        <p class="page-updated">Written by <a rel="author" href="/about/">Ifedayo Idowu</a> · Updated <time datetime="2026-12-20">20 December 2026</time></p>
       </header>
       <div class="content">
         <div>
@@ -76,6 +76,17 @@
               <li><strong>Manual payment confirmation.</strong> An administrator records a transfer reference and confirms an order that is awaiting payment. The code records who confirmed it and writes an audit entry.</li>
               <li><strong>Restaurant order handling.</strong> The restaurant dashboard can advance orders through permitted statuses. The database checks restaurant ownership and valid status transitions.</li>
             </ol>
+          </section>
+          <section class="card">
+            <h2>Why the order state machine matters</h2>
+            <p>Marketplace systems fail quietly when “paid,” “confirmed,” “accepted,” and “out for delivery” are treated as interchangeable labels. AbiaEats separates them. A customer order can exist before money is verified, an administrator can confirm payment without becoming the restaurant, and the restaurant can move preparation forward only after the correct ownership and transition checks pass. That separation prevents a simple dashboard action from rewriting the commercial truth of the order.</p>
+            <p>The audit trail is the operational counterpart. When an administrator confirms payment, the code records who acted and when. That matters because manual transfer confirmation is a trust decision, not just a UI state. If a dispute appears later, the business needs to know which human approved the order, not merely that a button changed color.</p>
+            <h3>What the repository demonstrates</h3>
+            <ul class="steps">
+              <li><strong>Role separation:</strong> customer, administrator, and restaurant actions are distinct rather than one shared dashboard with unlimited power.</li>
+              <li><strong>Database-side enforcement:</strong> ownership and permitted transitions live near the data rather than only in browser code.</li>
+              <li><strong>Honest launch boundary:</strong> the public page proves the interface exists; it does not prove live order volume, restaurant adoption, or automated payment verification.</li>
+            </ul>
           </section>
           <section class="card">
             <h2>What I’d do next</h2>
