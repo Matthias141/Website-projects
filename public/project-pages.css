@@ -178,3 +178,16 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
 @media (max-width: 680px) {
   .content { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Mobile: tables scroll horizontally inside their container instead of
+   overflowing the viewport */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+.table-scroll > table { margin-bottom: 0; }
+@media (max-width: 640px) {
+  .table-scroll { margin-inline: -4px; padding-inline: 4px; }
+}
+
+/* Mobile safety net: media never exceeds viewport, long tokens wrap */
+img, video, svg, canvas { max-width: 100%; height: auto; }
+td, th, p, li, dd, dt, a { overflow-wrap: break-word; }
+pre, code { white-space: pre-wrap; word-break: break-word; }
