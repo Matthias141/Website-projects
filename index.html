@@ -148,8 +148,14 @@
         function dismiss() {
           gate.classList.add('dismissed');
           setTimeout(function () { gate.remove(); }, 700);
+          window.dispatchEvent(new Event('hero-gate-open-scene'));
         }
         btn.addEventListener('click', dismiss);
+        // Any exit path must release the overlay: anchor links into the page
+        // scroll beneath a fixed gate unless the gate is dismissed on click.
+        document.querySelectorAll('a[href="#profile"]').forEach(function (a) {
+          a.addEventListener('click', dismiss);
+        });
         // Scrolling past the cover dismisses it — a cover page must release.
         // Once is enough; the fade handles the rest.
         var released = false;
