@@ -191,3 +191,25 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
 img, video, svg, canvas { max-width: 100%; height: auto; }
 td, th, p, li, dd, dt, a { overflow-wrap: break-word; }
 pre, code { white-space: pre-wrap; word-break: break-word; }
+
+/* Header site nav — compact funnel links + CTA, wraps cleanly on mobile */
+.topnav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .9rem; font-size: .9rem; }
+.topnav a { text-decoration: none; }
+.topnav a:hover { text-decoration: underline; }
+.topnav-cta {
+  background: var(--ink, #111);
+  color: var(--paper, #fff) !important;
+  padding: 0 .8rem;
+  border-radius: 2px;
+  font-weight: 600;
+  margin-left: .2rem;
+}
+.topnav-cta:hover { opacity: .85; text-decoration: none !important; }
+
+/* Mobile nav tightening: keep the bar compact, brand + links share rows */
+@media (max-width: 640px) {
+  .topbar .frame { row-gap: 0; }
+  .topnav { font-size: .82rem; gap: 0 .7rem; }
+  .topnav-cta { padding: 0 .6rem; margin-left: 0; min-height: 40px !important; }
+  .brand { font-size: .95rem; }
+}
