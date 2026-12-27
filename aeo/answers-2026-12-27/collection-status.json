@@ -38,9 +38,8 @@
     {
       "id": "b07",
       "engine": "gemini",
-      "status": "ok",
-      "chars": 69,
-      "links": 0
+      "status": "error",
+      "error": "thin capture: 69 chars \u2014 engine-side error response, not an answer; retried once, same result. Counted as UNMEASURED in SUMMARY.md"
     },
     {
       "id": "b07",
