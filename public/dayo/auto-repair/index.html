@@ -121,13 +121,13 @@
         <section class="card">
           <h2>Example: a repair the customer put off</h2>
           <p>A customer declines a recommended repair at pickup. If the shop has permission to follow up, the advisor can review the repair order on the shop’s chosen follow-up date and ask whether the customer wants to discuss it. The advisor confirms what the vehicle needs, records any appointment, and links it to the completed repair order if the work goes ahead.</p>
-          <p>My <a href="/case-studies/devops-cicd/">cloud CI/CD case study</a> shows how I build checks into a separate workflow before release. For a repair shop, the checks are different: test sample calls, replies, and opt-outs before using the follow-up process with customers.</p>
+          <p>Test sample calls, replies, and opt-outs before using the follow-up process with customers.</p>
         </section>
         <section class="card" id="callback-queue">
           <h2>When do you need a separate callback queue?</h2>
           <p>Use the shop system for reminders about work already tied to a repair order. Use a callback queue for missed calls and web inquiries that don’t have a repair order yet. DAYO can help give each request one owner and tie it to the eventual appointment or repair order without replacing the shop system.</p>
           <p>For example, <a href="https://support.tekmetric.com/hc/en-us/articles/33212380922007-Marketing-Automations">Tekmetric’s Declined Service Reminder</a> uses past repair orders marked as marketable and respects marketing opt-ins. The shop can keep that reminder in Tekmetric while assigning a missed booking call to an advisor. If the same customer calls about a declined repair, attach the callback to the existing order and make sure the advisor and the reminder aren’t both following up.</p>
-          <p>Test one missed call and one declined job. Verify who sees each task, that an opt-out prevents routine messages, and that the advisor can distinguish confirmed appointments from finished repairs. See <a href="/questions/track-callbacks-to-booked-jobs/">how to link callbacks to booked work</a>.</p>
+          <p>Test one missed call and one declined job. Verify who sees each task, that an opt-out prevents routine messages, and that the advisor can distinguish confirmed appointments from finished repairs.</p>
         </section>
         <section class="card" id="faq">
           <h2>Frequently asked questions</h2>

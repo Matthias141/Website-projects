@@ -19,19 +19,21 @@ To discuss a project, [email Ifedayo](mailto:meridanconsult@gmail.com) with your
 
 Source: [DevOps and CI/CD services](https://dayorecovery.tech/services/devops-cicd/)
 
-Start with the existing release process and agree which checks, AWS resources, and environments are in scope. GitHub Actions can run pull-request tests and infrastructure validation, build and publish container images, and deploy to separate environments. Terraform can define resources such as Lambda functions and their API Gateway routes. Decide which checks should block a release and who approves production changes. Walk through a release in a non-production environment, including how to verify it and when to roll it back. There is no need to share credentials in the first conversation.
+Before [hiring a DevOps freelancer](https://dayorecovery.tech/questions/hiring-a-devops-freelancer/), start with the existing release process and agree which checks, AWS resources, and environments are in scope. GitHub Actions can run pull-request tests and infrastructure validation, build and publish container images, and deploy to separate environments. Terraform can define resources such as Lambda functions and their API Gateway routes. Decide which checks should block a release and who approves production changes. Walk through a release in a non-production environment, including how to verify it and when to roll it back. There is no need to share credentials in the first conversation.
 
 ### Web design and development services
 
 Source: [Web design and development services](https://dayorecovery.tech/services/web-design/)
 
-Start with what visitors need to find or do and agree on the pages, content, and navigation. Build responsive layouts with key information and links in HTML. A site does not need 3D or animation; scope interactive features such as an ordering flow only where they fit. Review the agreed pages and interactions on desktop and mobile before publishing. Projects can start with a new site or a review of what to keep from an existing one.
+To [estimate the cost of a small-business website](https://dayorecovery.tech/questions/small-business-website-cost/), start with what visitors need to find or do and agree on the pages, content, and navigation. Build responsive layouts with key information and links in HTML. A site does not need 3D or animation; scope interactive features such as an ordering flow only where they fit. Review the agreed pages and interactions on desktop and mobile before publishing. Projects can start with a new site or a review of what to keep from an existing one.
 
 ## DAYO Revenue Recovery
 
 Source: [DAYO Revenue Recovery — missed-lead follow-up](https://dayorecovery.tech/dayo/)
 
-DAYO Revenue Recovery helps realtors and small businesses follow up on missed calls, unanswered inquiries, and estimates that went quiet. A realtor might miss a listing inquiry or a seller’s voicemail while showing a property. An auto repair shop or home-service crew might miss a service call or forget to follow up on an open estimate. A missed lead is a real inquiry that still needs a next step; spam, duplicates, and requests already being handled stay out of the queue.
+DAYO Revenue Recovery helps realtors and small businesses follow up on missed calls, unanswered inquiries, and estimates that went quiet. A [realtor](https://dayorecovery.tech/dayo/realtors/) might miss a listing inquiry or a seller’s voicemail while showing a property. An [auto repair shop](https://dayorecovery.tech/dayo/auto-repair/) or [home-service crew](https://dayorecovery.tech/dayo/home-services/) might miss a service call or forget to follow up on an open estimate. A missed lead is a real inquiry that still needs a next step; spam, duplicates, and requests already being handled stay out of the queue.
+
+Compare [who handles follow-up with DAYO, an ISA or your own CRM](https://dayorecovery.tech/questions/missed-lead-follow-up-options/) before deciding who owns replies.
 
 ### Setup and handoff
 

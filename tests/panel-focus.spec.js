@@ -1,9 +1,10 @@
+import { openScene } from './open-scene.js';
 import { expect, test } from '@playwright/test';
 
-test('a direct profile fragment stays at the reading section after React mounts', async ({ page }) => {
+test('a direct profile fragment reaches the reading section without opting into the scene', async ({ page }) => {
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
   await page.goto('/#profile');
-  await expect(page.locator('#ui')).toBeAttached();
+  await expect(page.locator('#ui')).not.toBeAttached();
   await expect.poll(() => page.locator('#profile').evaluate((profile) => {
     const anchorInset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
     return Math.abs(profile.getBoundingClientRect().top - anchorInset);
@@ -13,7 +14,7 @@ test('a direct profile fragment stays at the reading section after React mounts'
 test('keyboard focus skips closed panels and stays inside the open panel', async ({ page }, testInfo) => {
   // Bypass scene rendering and its splash screen for this DOM-only test.
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
-  await page.goto('/');
+  await openScene(page);
   await page.addStyleTag({ content: '#loader { display: none; }' });
 
   const triggers = page.locator('#panel-nav:visible, .mobile-nav.open');
@@ -37,7 +38,7 @@ test('keyboard focus skips closed panels and stays inside the open panel', async
     await expect(dialog.getByRole('link', { name: 'Web design and development services' })).toHaveAttribute('href', '/services/web-design/');
     await expect(dialog.getByRole('link', { name: 'DAYO Revenue Recovery — missed-lead follow-up' })).toHaveAttribute('href', '/dayo/');
     if (name === 'About') await expect(dialog.getByRole('link', { name: 'Read my full profile' })).toHaveAttribute('href', '/about/');
-    if (name === 'Contact') await expect(dialog.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
+    if (name === 'Contact') await expect(dialog.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:ifedayo@dayorecovery.tech');
     const closeButton = dialog.getByRole('button', { name: 'Close panel' });
     await expect(closeButton).toBeFocused();
     // Focusing a panel during its slide-in must not scroll the scene's
@@ -65,7 +66,7 @@ test('keyboard focus skips closed panels and stays inside the open panel', async
 
 test('skip to navigation lands on the visible controls without tabbing into a closed menu', async ({ page }) => {
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
-  await page.goto('/');
+  await openScene(page);
   const skip = page.getByRole('link', { name: 'Skip to navigation' });
   await skip.press('Enter');
   await expect(page.locator('#portfolio-navigation')).toBeFocused();
@@ -77,7 +78,7 @@ test('skip to navigation lands on the visible controls without tabbing into a cl
     await page.keyboard.press('Tab');
     await expect(menu).toBeFocused();
     await page.keyboard.press('Tab');
-    await expect(page.getByRole('link', { name: 'Read the CI/CD approach' })).toBeFocused();
+    await expect(page.getByRole('link', { name: 'See the AI visibility service' })).toBeFocused();
   } else {
     await page.keyboard.press('Tab');
     await expect(page.locator('#panel-nav').getByRole('link', { name: 'About' })).toBeFocused();
@@ -86,7 +87,7 @@ test('skip to navigation lands on the visible controls without tabbing into a cl
 
 test('the named 3D scene region scrolls with the keyboard', async ({ page }) => {
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
-  await page.goto('/');
+  await openScene(page);
   const scene = page.getByRole('region', { name: '3D scene scroll area' });
   await scene.focus();
   await expect(scene).toBeFocused();

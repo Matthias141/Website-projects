@@ -48,7 +48,7 @@ for (const [slug, heading, study, workflow, walkthroughHeading, software, guide,
     expect(description).toBeTruthy();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', canonical);
     await expect(page.locator('main section p a[href="/dayo/"]')).toBeVisible();
-    await expect(page.locator(`main section p a[href="${caseStudy}"]`)).toBeVisible();
+    await expect(page.locator('main section a[href^="/case-studies/"], main section a[href^="/questions/"]')).toHaveCount(0);
 
     const { '@graph': schema } = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
     const service = schema.find((entry) => entry['@type'] === 'Service');
@@ -72,9 +72,11 @@ for (const [slug, heading, study, workflow, walkthroughHeading, software, guide,
     for (const index of ['/sitemap.xml', '/llms.txt']) {
       expect(await (await request.get(index)).text()).toContain(canonical);
     }
-    for (const from of ['/dayo/', caseStudy]) {
-      await page.goto(from);
-      await expect(page.locator(`main section p a[href="${path}"]`)).toBeVisible();
-    }
+    await page.goto('/dayo/');
+    await expect(page.locator(`main section p a[href="${path}"]`)).toBeVisible();
+
+    await page.goto(caseStudy);
+    const serviceSlug = study === 'devops-cicd' ? 'devops-cicd' : 'web-design';
+    await expect(page.locator(`main section p a[href="/services/${serviceSlug}/"]`)).toBeVisible();
   });
 }

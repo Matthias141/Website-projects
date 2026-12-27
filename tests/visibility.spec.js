@@ -6,11 +6,11 @@ test('the portfolio identifies Ifedayo and his services without JavaScript', asy
   await page.goto('/');
 
   const profile = page.getByRole('main');
-  await expect(profile.getByRole('heading', { level: 1, name: 'Ifedayo Idowu' })).toBeVisible();
+  await expect(profile.getByRole('heading', { level: 2, name: 'Ifedayo Idowu' })).toBeVisible();
   await expect(page.locator('body')).toHaveCSS('overflow-y', 'auto');
   await expect(profile).toContainText('DevOps engineer, web developer, and founder of DAYO Revenue Recovery');
   await expect(profile).toContainText('follow up with missed leads and inquiries');
-  await expect(profile.getByRole('link', { name: 'Email', exact: true })).toHaveAttribute('href', 'mailto:meridanconsult@gmail.com');
+  await expect(profile.getByRole('link', { name: 'Email', exact: true })).toHaveAttribute('href', 'mailto:ifedayo@dayorecovery.tech');
   await expect(profile.getByRole('link', { name: 'GitHub', exact: true })).toHaveAttribute('href', 'https://github.com/Matthias141');
   await expect(profile.getByRole('link', { name: 'LinkedIn', exact: true })).toHaveAttribute('href', 'https://www.linkedin.com/in/ifedayo-idowu-a18056149');
   await expect(profile.getByRole('link', { name: 'X', exact: true })).toHaveAttribute('href', 'https://x.com/Raw_Chrome');
@@ -66,7 +66,7 @@ for (const [service, caseStudies] of [
     await expect(answers.first()).toBeVisible();
 
     for (const [index, caseStudy] of caseStudies.entries()) {
-      const related = page.getByRole('region', { name: 'Related case studies' });
+      const related = page.locator('footer').getByRole('navigation', { name: 'Related case studies' });
       await expect(related.getByRole('link').nth(index)).toHaveAttribute('href', caseStudy);
       await related.getByRole('link').nth(index).click();
       expect(new URL(page.url()).pathname).toBe(caseStudy);

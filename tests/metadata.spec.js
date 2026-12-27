@@ -102,8 +102,11 @@ test('DAYO Revenue Recovery has a consistent public name and no unconfirmed prof
 
   for (const [path, serviceName] of [['/'], ...services, [comparison]]) {
     const html = await (await request.get(path)).text();
-    expect(html).toMatch(/<title>[^<]*DAYO Revenue Recovery[^<]*<\/title>/);
-    for (const tag of ['name="description"', 'property="og:title"', 'property="og:description"', 'property="og:image:alt"', 'name="twitter:image:alt"']) {
+    // The homepage leads with the AI visibility offer and names DAYO in social metadata.
+    const headline = path === '/' ? 'AI Visibility' : '(Lead Recovery|[Ff]ollow-[Uu]p)';
+    expect(html).toMatch(new RegExp(`<title>[^<]*${headline}[^<]*</title>`));
+    expect(html).toMatch(new RegExp(`name="description" content="[^"]*${path === '/' ? 'one client per market' : name}`));
+    for (const tag of ['property="og:title"', 'property="og:description"', 'property="og:image:alt"', 'name="twitter:image:alt"']) {
       expect(html).toMatch(new RegExp(`<meta ${tag} content="[^"]*${name}`));
     }
     const { '@graph': graph } = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
@@ -126,64 +129,49 @@ test('DAYO Revenue Recovery has a consistent public name and no unconfirmed prof
   }
 });
 
+// Guide discovery belongs in navigation. The article itself should lead to
+// the next step in the reader's decision, even with JavaScript disabled.
+const followUp = '/questions/missed-lead-follow-up-options/';
+const realtorPipeline = '/questions/real-estate-lead-generation-vs-follow-up/';
+const realtorAudit = '/questions/ai-visibility-audit-for-realtors/';
 const questionPages = [
-  ['small-business-website-cost', '/case-studies/web-3d-portfolio/'],
-  ['hiring-a-devops-freelancer', '/case-studies/devops-cicd/'],
-  ['missed-lead-follow-up-options', '/dayo/'],
-];
-
-const recoveryQuestionPages = [
-  ['route-missed-service-calls', '/dayo/home-services/'],
-  ['pipedrive-vs-close-service-inquiries', '/questions/missed-lead-follow-up-options/'],
-  ['track-callbacks-to-booked-jobs', '/dayo/home-services/'],
-];
-
-const followUpQuestionPages = [
-  ['close-vs-conversica-lost-leads', '/questions/missed-lead-follow-up-options/'],
-  ['hubspot-vs-pipedrive-field-agent-routing', '/dayo/realtors/'],
-  ['callback-follow-up-software-cost', '/dayo/home-services/'],
-];
-
-const realEstateVisibilityQuestionPages = [
-  ['how-realtors-get-recommended-by-chatgpt', '/dayo/realtors/'],
-  ['ai-visibility-audit-for-realtors', '/dayo/realtors/'],
+  // Slug, contextual parent, discovery page (defaults to the homepage directory).
+  ['small-business-website-cost', '/case-studies/web-3d-portfolio/', '/case-studies/web-3d-portfolio/'],
+  ['hiring-a-devops-freelancer', '/case-studies/devops-cicd/', '/case-studies/devops-cicd/'],
+  ['missed-lead-follow-up-options', '/dayo/', '/dayo/'],
+  ['route-missed-service-calls', '/dayo/home-services/', '/dayo/home-services/'],
+  ['pipedrive-vs-close-service-inquiries', followUp, '/dayo/'],
+  ['track-callbacks-to-booked-jobs', '/dayo/auto-repair/', '/dayo/home-services/'],
+  ['close-vs-conversica-lost-leads', followUp, '/dayo/'],
+  ['hubspot-vs-pipedrive-field-agent-routing', '/questions/route-missed-service-calls/', '/dayo/home-services/'],
+  ['callback-follow-up-software-cost', followUp, '/dayo/home-services/'],
+  ['how-realtors-get-recommended-by-chatgpt', realtorAudit],
+  ['ai-visibility-audit-for-realtors', '/services/ai-visibility/'],
   ['real-estate-lead-generation-vs-follow-up', '/dayo/realtors/'],
-];
-
-const realtorComparisonQuestionPages = [
-  ['ai-visibility-agency-vs-audit-first-realtors', '/dayo/realtors/'],
-  ['check-if-chatgpt-recommends-you-realtor', '/dayo/realtors/'],
-  ['why-realtors-miss-online-leads', '/dayo/realtors/'],
-];
-
-const realtorLeadGenQuestionPages = [
-  ['best-real-estate-lead-generation-channels-2026', '/dayo/realtors/'],
-  ['zillow-leads-vs-ai-visibility-realtors', '/dayo/realtors/'],
-  ['real-estate-lead-response-time-setup', '/dayo/realtors/'],
+  ['ai-visibility-agency-vs-audit-first-realtors', '/services/ai-visibility/'],
+  ['check-if-chatgpt-recommends-you-realtor', realtorAudit],
+  ['why-realtors-miss-online-leads', realtorPipeline],
+  ['best-real-estate-lead-generation-channels-2026', realtorPipeline],
+  ['zillow-leads-vs-ai-visibility-realtors', '/research/chatgpt-realtor-recommendations-2026/'],
+  ['real-estate-lead-response-time-setup', realtorPipeline],
 ];
 
 const staticQuestionTest = test.extend({ javaScriptEnabled: false });
 
-const recoveryGroups = [
-  recoveryQuestionPages,
-  followUpQuestionPages,
-  realEstateVisibilityQuestionPages,
-  realtorComparisonQuestionPages,
-  realtorLeadGenQuestionPages,
-];
-
-for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
+for (const [slug, parent, source = '/'] of questionPages) {
   staticQuestionTest(`question page ${slug} is discoverable and its FAQ schema matches the page`, async ({ page, request }) => {
     const path = `/questions/${slug}/`;
     const url = `https://dayorecovery.tech${path}`;
-    const [sitemap, llms, sourcePage] = await Promise.all([
+    const [sitemap, llms, llmsFull] = await Promise.all([
       request.get('/sitemap.xml'),
       request.get('/llms.txt'),
-      request.get(source),
+      request.get('/llms-full.txt'),
     ]);
     expect(await sitemap.text()).toContain(`<loc>${url}</loc>`);
     expect(await llms.text()).toContain(`](${url})`);
-    expect(await sourcePage.text()).toContain(`href="${path}"`);
+    expect(await llmsFull.text()).toContain(`](${url})`);
+    await page.goto(source);
+    await expect(page.locator(`footer nav a[href="${path}"]`)).toBeVisible();
 
     await page.goto(path);
     const headline = page.getByRole('heading', { level: 1 });
@@ -211,20 +199,9 @@ for (const [slug, source] of [...questionPages, ...recoveryGroups.flat()]) {
       await expect(answer).toBeVisible();
       await expect(answer).toHaveText(entry.acceptedAnswer.text);
     }
-    const recoveryGroup = recoveryGroups.find((group) => group.some(([recoverySlug]) => recoverySlug === slug));
-    const relatedPages = recoveryGroup ? [...recoveryGroup, ['missed-lead-follow-up-options']] : questionPages;
-    for (const [otherSlug] of relatedPages.filter(([otherSlug]) => otherSlug !== slug)) {
-      await expect(page.locator(`a[href="/questions/${otherSlug}/"]`)).toBeVisible();
-    }
-    if (recoveryGroup) {
-      const llmsFull = await request.get('/llms-full.txt');
-      expect(await llmsFull.text()).toContain(`](${url})`);
+    await expect(page.locator(`main section :is(p, li) a[href="${parent}"]`)).toBeVisible();
+    if (!['small-business-website-cost', 'hiring-a-devops-freelancer', 'missed-lead-follow-up-options'].includes(slug)) {
       await expect(page.locator('h1 + p')).toContainText('DAYO Revenue Recovery');
-      const verticalHref =
-        [realEstateVisibilityQuestionPages, realtorComparisonQuestionPages, realtorLeadGenQuestionPages].includes(recoveryGroup)
-          ? '/dayo/realtors/'
-          : '/dayo/home-services/';
-      await expect(page.locator(`aside a[href="${verticalHref}"]`)).toBeVisible();
     }
   });
 }
