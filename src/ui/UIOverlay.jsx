@@ -304,7 +304,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
           <ProjectLinks label="Contact: case studies and services" />
           <div className="contact-links">
             <a href="https://x.com/Raw_Chrome" target="_blank" rel="noopener"><span>→</span> X / Twitter</a>
-            <a href="mailto:meridanconsult@gmail.com"><span>→</span> Email</a>
+            <a href="mailto:ifedayo@dayorecovery.tech"><span>→</span> Email</a>
             <a href="https://github.com/Matthias141" target="_blank" rel="noopener"><span>→</span> GitHub</a>
             <a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149" target="_blank" rel="noopener"><span>→</span> LinkedIn</a>
           </div>

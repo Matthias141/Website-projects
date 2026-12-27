@@ -73,3 +73,39 @@ body.dark .static-profile { --profile-line: #555; --profile-muted: #bcbcbc; colo
   .profile-section { padding-block: 2rem; }
   .profile-section-heading { gap: .75rem; }
 }
+
+/* Contact section */
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2.5rem; align-items: start; }
+.contact-direct p { max-width: 44ch; }
+.contact-direct p + p { margin-top: 1rem; }
+.contact-paths { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: 1rem; }
+.contact-paths a { font-weight: 600; }
+.contact-form { display: grid; gap: 1.1rem; }
+.contact-form label { display: grid; gap: .4rem; font-weight: 600; font-size: .95rem; }
+.contact-optional { font-weight: 400; color: var(--profile-muted); font-size: .85em; }
+.contact-form input, .contact-form textarea {
+  font: inherit; font-weight: 400; color: inherit;
+  padding: .7rem .85rem;
+  border: 1px solid var(--profile-line);
+  border-radius: 4px;
+  background: transparent;
+  width: 100%;
+}
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid #ff9f1c; outline-offset: 1px; border-color: transparent; }
+.contact-form textarea { resize: vertical; min-height: 7rem; }
+.contact-hp { position: absolute; left: -9999px; top: -9999px; height: 1px; width: 1px; overflow: hidden; }
+.contact-submit {
+  font: inherit; font-weight: 600;
+  padding: .85rem 1.75rem;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  justify-self: start;
+  min-height: 44px;
+}
+.contact-submit:hover { background: #ff9f1c; border-color: #ff9f1c; color: #111; }
+@media (max-width: 760px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+}

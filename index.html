@@ -54,7 +54,7 @@
             "@id": "https://dayorecovery.tech/#person",
             "url": "https://dayorecovery.tech/about/",
             "name": "Ifedayo Idowu",
-            "email": "meridanconsult@gmail.com",
+            "email": "ifedayo@dayorecovery.tech",
             "jobTitle": "AI Visibility Engineer (AEO/GEO) & Founder of DAYO Revenue Recovery",
             "worksFor": { "@id": "https://dayorecovery.tech/#dayo" },
             "knowsAbout": ["AI Visibility", "Answer Engine Optimization", "Generative Engine Optimization", "Real Estate AI Visibility", "Real Estate Lead Follow-Up", "Structured Data (Schema.org)", "Revenue Recovery", "Lead Follow-Up", "DevOps", "CI/CD", "AWS", "Terraform", "GitHub Actions", "Web Design", "Web Development"],
@@ -105,7 +105,7 @@
               { "@type": "Question", "name": "Can I read your work without the 3D experience?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The services, project links, and answers on this page are plain HTML. The case studies and DAYO page also work without JavaScript or WebGL." } },
               { "@type": "Question", "name": "Do you work on websites as well as infrastructure?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. I work on web design and development as well as DevOps and cloud engineering. Share what you have today and what needs to change so we can discuss the scope." } },
               { "@type": "Question", "name": "Does DAYO bring in new leads?", "acceptedAnswer": { "@type": "Answer", "text": "No. DAYO focuses on following up with inquiries you already receive. It does not promise bookings, sales, or revenue." } },
-              { "@type": "Question", "name": "How do I start a project conversation?", "acceptedAnswer": { "@type": "Answer", "text": "Email meridanconsult@gmail.com with your website or repository, the problem you want to solve, and any constraints. We can discuss the scope before deciding on access or next steps." } }
+              { "@type": "Question", "name": "How do I start a project conversation?", "acceptedAnswer": { "@type": "Answer", "text": "Email ifedayo@dayorecovery.tech with your website or repository, the problem you want to solve, and any constraints. We can discuss the scope before deciding on access or next steps." } }
             ]
           }
         ]
@@ -135,7 +135,7 @@
         <p class="hero-gate-proof">I measured 1,356 machine answers across 792 US markets. Most excellent agents are invisible in all of them, and the few names the machines repeat are not always the best ones. <a href="/research/chatgpt-realtor-recommendations-2026/">The data is public.</a></p>
         <p class="hero-gate-outcome">I measure what the machines say about you, close the gap, and make sure the inquiries it produces never go cold. One client per market, because machine answers are zero-sum.</p>
         <div class="hero-gate-actions">
-          <a class="hero-gate-cta" href="mailto:meridanconsult@gmail.com?subject=What%20do%20the%20machines%20say%20about%20me%3F&amp;body=My%20market%20is%20">Ask what the machines say about you</a>
+          <a class="hero-gate-cta" href="mailto:ifedayo@dayorecovery.tech?subject=What%20do%20the%20machines%20say%20about%20me%3F&amp;body=My%20market%20is%20">Ask what the machines say about you</a>
           <a class="hero-gate-secondary" href="#profile">Read the services and research &darr;</a>
         </div>
         <button type="button" class="hero-gate-scene" id="hero-gate-dismiss">Experience the interactive sculpture instead</button>
@@ -256,7 +256,40 @@
           <details><summary>Can I read your work without the 3D experience?</summary><p>Yes. The services, project links, and answers on this page are plain HTML. The case studies and DAYO page also work without JavaScript or WebGL.</p></details>
           <details><summary>Do you work on websites as well as infrastructure?</summary><p>Yes. I work on web design and development as well as DevOps and cloud engineering. Share what you have today and what needs to change so we can discuss the scope.</p></details>
           <details><summary>Does DAYO bring in new leads?</summary><p>No. DAYO focuses on following up with inquiries you already receive. It does not promise bookings, sales, or revenue.</p></details>
-          <details><summary>How do I start a project conversation?</summary><p>Email meridanconsult@gmail.com with your website or repository, the problem you want to solve, and any constraints. We can discuss the scope before deciding on access or next steps.</p></details>
+          <details><summary>How do I start a project conversation?</summary><p>Email ifedayo@dayorecovery.tech with your website or repository, the problem you want to solve, and any constraints. We can discuss the scope before deciding on access or next steps.</p></details>
+        </div>
+      </section>
+
+      <section class="profile-section" id="contact" aria-labelledby="contact-title">
+        <div class="profile-section-heading"><p class="profile-label">04 / Contact</p><h2 id="contact-title">Tell me what needs to work better</h2></div>
+        <div class="contact-grid">
+          <div class="contact-direct">
+            <p>The fastest paths to me:</p>
+            <ul class="contact-paths">
+              <li><a href="mailto:ifedayo@dayorecovery.tech">ifedayo@dayorecovery.tech</a>, email directly, any time</li>
+              <li><a href="https://calendly.com/meridanconsult/15min" rel="noopener">Book 15 minutes</a>, pick a slot and it is on my calendar</li>
+            </ul>
+            <p>Or use the form. It lands in the same inbox, and I reply to the address you leave.</p>
+          </div>
+          <form class="contact-form" action="/api/contact" method="post">
+            <label>Your name
+              <input type="text" name="name" required autocomplete="name" maxlength="200" />
+            </label>
+            <label>Your email
+              <input type="email" name="email" required autocomplete="email" maxlength="200" />
+            </label>
+            <label>Your market or business <span class="contact-optional">(optional)</span>
+              <input type="text" name="market" maxlength="300" placeholder="e.g. realtor in Monmouth County, NJ" />
+            </label>
+            <label>What needs to work better?
+              <textarea name="message" required rows="5" maxlength="5000"></textarea>
+            </label>
+            <!-- Honeypot: invisible to humans, bots fill it and get silently dropped -->
+            <div class="contact-hp" aria-hidden="true">
+              <label>Company website <input type="text" name="company_website" tabindex="-1" autocomplete="off" /></label>
+            </div>
+            <button type="submit" class="contact-submit">Send the message</button>
+          </form>
         </div>
       </section>
 
@@ -264,7 +297,8 @@
         <div><p class="profile-label">Have something in mind?</p><h2>Tell me what needs to work better.</h2></div>
         <ul aria-label="Contact and profiles">
           <li><a href="/about/">About</a></li>
-          <li><a href="mailto:meridanconsult@gmail.com">Email</a></li>
+          <li><a href="mailto:ifedayo@dayorecovery.tech">Email</a></li>
+          <li><a href="https://calendly.com/meridanconsult/15min" rel="noopener">Book a call</a></li>
           <li><a href="https://github.com/Matthias141">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/ifedayo-idowu-a18056149">LinkedIn</a></li>
           <li><a href="https://x.com/Raw_Chrome">X</a></li>
