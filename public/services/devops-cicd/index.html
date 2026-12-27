@@ -127,12 +127,6 @@
             <p>A pipeline is not finished when the first green check appears. Handoff should include the workflow files, the Terraform or infrastructure definitions, a plain-language release runbook, a rollback note, a list of required secrets and where they live, and a clear distinction between checks that block deployment and scans that only report findings. If the team cannot operate the pipeline after I leave, the implementation is incomplete.</p>
             <p>I do not need production credentials for the first conversation. Start with a repository link or a description of the current release path. Access decisions come after the scope is clear, and sensitive values belong in the proper secret store rather than email or chat.</p>
           </section>
-          <section class="card" aria-labelledby="related">
-            <h2 id="related">Related case studies</h2>
-            <ul class="steps">
-              <li><a href="/case-studies/devops-cicd/">Cloud CI/CD case study</a> — A repository-defined pipeline for checking, packaging, and deploying a containerized API. The case study describes the code, not a currently running AWS service.</li>
-            </ul>
-          </section>
           <section class="card" id="faq">
             <h2>Frequently asked questions</h2>
             <div class="faq">
@@ -156,6 +150,14 @@
       </div>
     </article>
   </main>
-  <footer><div class="frame"><a href="/">Back to Ifedayo’s portfolio →</a></div></footer>
+  <footer><div class="frame">
+    <nav class="card" aria-labelledby="related">
+      <h2 id="related">Related case studies</h2>
+      <ul class="steps">
+        <li><a href="/case-studies/devops-cicd/">Cloud CI/CD case study</a> — A repository-defined pipeline for checking, packaging, and deploying a containerized API. The case study describes the code, not a currently running AWS service.</li>
+      </ul>
+    </nav>
+    <a href="/">Back to Ifedayo’s portfolio →</a>
+  </div></footer>
 </body>
 </html>

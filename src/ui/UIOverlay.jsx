@@ -40,7 +40,7 @@ const WORK_ITEMS = [
         <p><strong>Approach —</strong> Defined AWS resources in Terraform and used separate GitHub Actions workflows to package and deploy the API. Moving the deployment workflows to short-lived credentials is a next step.</p>
         <p><strong>Stack —</strong> AWS Lambda, API Gateway, Terraform, GitHub Actions, Trivy, Bandit, pip-audit.</p>
         <p><strong>Status —</strong> The repository defines pull-request checks, deployment workflows, and a manual rollback workflow. This is not a currently running AWS service.</p>
-        <p><a href="/case-studies/devops-cicd/">→ Cloud CI/CD case study</a></p>
+        <p><a href="/services/devops-cicd/">→ DevOps and CI/CD services</a></p>
         <p><a href="https://github.com/Matthias141/my-cicd-project" target="_blank" rel="noopener">→ github.com/Matthias141/my-cicd-project</a></p>
       </>
     ),
@@ -270,7 +270,7 @@ export default function UIOverlay({ darkMode, onToggleDark, soundOn, onToggleSou
           <p>On the creative side, I build things that live on-chain and on-screen — generative sculpture, procedural motion, and digital experiences with their own internal logic. The sculpture on this page is one of them.</p>
           <p>Also exploring: systems programming in C++ and Rust, AI image generation, and tools built for builders on the African continent.</p>
           <ProjectLinks label="About: case studies and services" />
-          <p><a href="/about/">Read my full profile →</a></p>
+          <footer><a href="/about/">Read my full profile →</a></footer>
         </Panel>
 
         <Panel id="work" title="Selected Work" isOpen={activePanel === 'work'} onClose={closePanels}>

@@ -66,7 +66,7 @@ for (const [service, caseStudies] of [
     await expect(answers.first()).toBeVisible();
 
     for (const [index, caseStudy] of caseStudies.entries()) {
-      const related = page.getByRole('region', { name: 'Related case studies' });
+      const related = page.locator('footer').getByRole('navigation', { name: 'Related case studies' });
       await expect(related.getByRole('link').nth(index)).toHaveAttribute('href', caseStudy);
       await related.getByRole('link').nth(index).click();
       expect(new URL(page.url()).pathname).toBe(caseStudy);
