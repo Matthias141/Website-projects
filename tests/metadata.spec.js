@@ -102,8 +102,11 @@ test('DAYO Revenue Recovery has a consistent public name and no unconfirmed prof
 
   for (const [path, serviceName] of [['/'], ...services, [comparison]]) {
     const html = await (await request.get(path)).text();
-    expect(html).toMatch(/<title>[^<]*DAYO Revenue Recovery[^<]*<\/title>/);
-    for (const tag of ['name="description"', 'property="og:title"', 'property="og:description"', 'property="og:image:alt"', 'name="twitter:image:alt"']) {
+    // The homepage leads with the AI visibility offer and names DAYO in social metadata.
+    const headline = path === '/' ? 'AI Visibility' : '(Lead Recovery|[Ff]ollow-[Uu]p)';
+    expect(html).toMatch(new RegExp(`<title>[^<]*${headline}[^<]*</title>`));
+    expect(html).toMatch(new RegExp(`name="description" content="[^"]*${path === '/' ? 'one client per market' : name}`));
+    for (const tag of ['property="og:title"', 'property="og:description"', 'property="og:image:alt"', 'name="twitter:image:alt"']) {
       expect(html).toMatch(new RegExp(`<meta ${tag} content="[^"]*${name}`));
     }
     const { '@graph': graph } = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);

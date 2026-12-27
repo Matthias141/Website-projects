@@ -1,3 +1,4 @@
+import { openScene } from './open-scene.js';
 import { expect, test } from '@playwright/test';
 
 const sceneModule = /\/(?:src\/Scene\.jsx|assets\/Scene-[^/]+\.js)(?:\?.*)?$/;
@@ -75,7 +76,7 @@ for (const [slowWork, work] of [
 ]) {
   test(`the first frame and frames after ${slowWork} use capped device DPR`, async ({ page, isMobile }) => {
     await mockFenceChecks(page, work);
-    await page.goto('/');
+    await openScene(page);
     const dpr = await page.evaluate(cap => Math.min(Math.max(window.devicePixelRatio, 1), cap), isMobile ? 1.75 : 2);
     await expect.poll(() => page.evaluate(() => window.sceneFrames.length)).toBeGreaterThanOrEqual(8);
     const frames = await page.evaluate(() => window.sceneFrames);
@@ -86,7 +87,7 @@ for (const [slowWork, work] of [
 
 test('a briefly pending fence does not throttle subsequent frames', async ({ page }) => {
   await mockFenceChecks(page, { delay: 8, gpuMs: 10 });
-  await page.goto('/');
+  await openScene(page);
   await expect.poll(() => page.evaluate(() => window.sceneFrames.length)).toBeGreaterThanOrEqual(8);
   const frames = await page.evaluate(() => window.sceneFrames);
   expect(frames.at(-1).time - frames.at(-2).time).toBeLessThan(66);
@@ -104,7 +105,7 @@ test('the canvas follows repeated device pixel ratio changes', async ({ page, br
     mobile: false,
   });
   await setDpr(3, 1440);
-  await page.goto('/');
+  await openScene(page);
   const canvas = page.locator('canvas[data-scene-ready]');
   await expect.poll(() => canvasDpr(canvas)).toBeCloseTo(2, 1);
   await setDpr(0.8, 1430);
@@ -116,7 +117,7 @@ test('the canvas follows repeated device pixel ratio changes', async ({ page, br
 test('the ready canvas fades in only when motion is allowed', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.addInitScript(() => { window.requestAnimationFrame = () => 0; });
-  await page.goto('/');
+  await openScene(page);
   const canvas = page.locator('.scene-canvas canvas');
   await expect(canvas).toHaveCSS('opacity', '0');
   await canvas.evaluate(element => element.setAttribute('data-scene-ready', ''));
@@ -139,7 +140,7 @@ test('navigation works before the scene is loaded', async ({ page }) => {
     await route.continue();
   });
 
-  await page.goto('/');
+  await openScene(page);
   try {
     await sceneRequested;
     await expect(page.locator('canvas')).toHaveCount(0);
@@ -157,7 +158,7 @@ test('the reading path remains usable if the scene code is unavailable', async (
   await page.route(sceneModule, route => route.abort());
   await Promise.all([
     page.waitForEvent('requestfailed', { predicate: request => sceneModule.test(request.url()) }),
-    page.goto('/'),
+    openScene(page),
   ]);
   await expect(page.locator('canvas')).toHaveCount(0);
   await page.getByRole('link', { name: 'Services & case studies' }).click();

@@ -1,3 +1,4 @@
+import { openScene } from './open-scene.js';
 import { test, expect } from '@playwright/test';
 
 /**
@@ -48,7 +49,7 @@ test.describe('Tier 1 — functional health', () => {
     page.on('pageerror', (err) => pageErrors.push(err.message));
     page.on('requestfailed', (req) => failedRequests.push(`${req.url()} — ${req.failure()?.errorText}`));
 
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await openScene(page);
     await page.waitForTimeout(3000); // let the R3F scene finish its first mount/compile pass
 
     const canvas = page.locator('canvas').first();
@@ -73,7 +74,7 @@ test.describe('Tier 1 — functional health', () => {
   });
 
   test('hero text is actually laid out with non-zero size (regression guard for the collapsed-wrapper bug)', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await openScene(page);
     await page.waitForTimeout(2000);
 
     // Verified against current source (src/Hero.jsx): .kinetic-hero is
@@ -94,7 +95,7 @@ test.describe('Tier 1 — functional health', () => {
   test('scrolling through the kinetic-typography region does not crash WebGL', async ({ page, isMobile }) => {
     if (process.env.CI && !isMobile) test.setTimeout(90_000);
 
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await openScene(page);
     await page.waitForTimeout(2000);
 
     const canvas = page.locator('canvas').first();
@@ -119,7 +120,7 @@ test.describe('Tier 1 — functional health', () => {
 
 test.describe('Tier 2 — visual snapshots (see file header re: debris-seeding caveat)', () => {
   test('initial hero view', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await openScene(page);
     await page.waitForTimeout(3000);
     await expect(page).toHaveScreenshot('hero-initial.png', {
       maxDiffPixelRatio: 0.05, // generous on purpose — see file header
@@ -128,7 +129,7 @@ test.describe('Tier 2 — visual snapshots (see file header re: debris-seeding c
   });
 
   test('worst-case hero/sculpture overlap — rotate camera behind the text first', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await openScene(page);
     await page.waitForTimeout(2000);
 
     // Drag on the right two-thirds of the viewport (outside the
@@ -151,7 +152,7 @@ test.describe('Tier 2 — visual snapshots (see file header re: debris-seeding c
 
   test('hamburger menu open', async ({ page, isMobile }) => {
     test.skip(!isMobile, 'the hamburger button is only rendered below the mobile breakpoint');
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await openScene(page);
     await page.waitForTimeout(2000);
 
     // Confirmed from current source (src/ui/UIOverlay.jsx): no stable
