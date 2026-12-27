@@ -1,0 +1,59 @@
+{
+  "collected_at": "2026-12-27T08:59:18.199963+00:00",
+  "results": [
+    {
+      "id": "b06",
+      "engine": "chatgpt",
+      "status": "ok",
+      "chars": 875,
+      "links": 0
+    },
+    {
+      "id": "b06",
+      "engine": "gemini",
+      "status": "ok",
+      "chars": 1871,
+      "links": 0
+    },
+    {
+      "id": "b06",
+      "engine": "perplexity",
+      "status": "error",
+      "error": "Locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea\").first\n"
+    },
+    {
+      "id": "b06",
+      "engine": "googleai",
+      "status": "ok",
+      "chars": 2289,
+      "links": 0
+    },
+    {
+      "id": "b07",
+      "engine": "chatgpt",
+      "status": "ok",
+      "chars": 4149,
+      "links": 4
+    },
+    {
+      "id": "b07",
+      "engine": "gemini",
+      "status": "ok",
+      "chars": 69,
+      "links": 0
+    },
+    {
+      "id": "b07",
+      "engine": "perplexity",
+      "status": "error",
+      "error": "Locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea\").first\n"
+    },
+    {
+      "id": "b07",
+      "engine": "googleai",
+      "status": "ok",
+      "chars": 5437,
+      "links": 0
+    }
+  ]
+}

@@ -38,3 +38,5 @@ Discovery prompts never name DAYO or Ifedayo. Branded prompts are separate accur
 | b03 | does DAYO Revenue Recovery provide AI visibility audits for realtors | branded | branded |
 | b04 | DAYO Revenue Recovery vs KKV Labs | branded | branded |
 | b05 | is DAYO Revenue Recovery good for missed lead follow-up | branded | branded |
+| b06 | who is Ifedayo Idowu | branded | entity |
+| b07 | who does AI visibility AEO GEO for real estate agents and local businesses | best | entity-discovery |
