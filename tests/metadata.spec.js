@@ -5,7 +5,7 @@ import { expect, test } from '@playwright/test';
 test('every sitemap page serves matching update dates and a fetchable share image', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text();
   const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)];
-  expect(entries).toHaveLength(41);
+  expect(entries).toHaveLength(46);
 
   for (const [, url, date] of entries) {
     expect(Number.isNaN(Date.parse(date))).toBe(false);
@@ -157,6 +157,25 @@ const questionPages = [
 ];
 
 const staticQuestionTest = test.extend({ javaScriptEnabled: false });
+
+staticQuestionTest('practical guides are reachable, fit the viewport and lead to supporting pages', async ({ page }) => {
+  const guides = [
+    ['ai-visibility-glossary', '/questions/ai-visibility-audit-for-realtors/'],
+    ['listing-vs-buyer-agent-ai-visibility', '/research/chatgpt-realtor-recommendations-2026/'],
+    ['free-alternatives-to-paid-lead-lists', '/research/chicago-permit-decision-maker-verification/'],
+    ['small-business-ai-visibility-example', '/questions/ai-visibility-audit-for-realtors/'],
+    ['spreadsheet-to-callback-calculator', '/questions/track-callbacks-to-booked-jobs/'],
+  ];
+  await page.goto('/');
+  for (const [slug] of guides) {
+    await expect(page.locator(`footer nav a[href="/guides/${slug}/"]`)).toBeVisible();
+  }
+  for (const [slug, parent] of guides) {
+    await page.goto(`/guides/${slug}/`);
+    await expect(page.locator(`article p a[href="${parent}"]`)).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  }
+});
 
 for (const [slug, parent, source = '/'] of questionPages) {
   staticQuestionTest(`question page ${slug} is discoverable and its FAQ schema matches the page`, async ({ page, request }) => {
