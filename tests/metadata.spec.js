@@ -18,7 +18,15 @@ test('every sitemap page serves matching update dates and a fetchable share imag
     expect(html).toContain('name="twitter:card" content="summary_large_image"');
     expect(html).toContain('property="og:image" content="https://dayorecovery.tech/share-image.png"');
     expect(html).toContain('name="twitter:image" content="https://dayorecovery.tech/share-image.png"');
+    expect(html).toMatch(/property="og:image:alt" content="[^"]+"/);
+    expect(html).toMatch(/name="twitter:image:alt" content="[^"]+"/);
     const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    if (new URL(url).pathname !== '/') {
+      expect(html).toContain('<nav class="breadcrumbs" aria-label="Breadcrumb">');
+      const trail = schema['@graph'].find((entry) => entry['@type'] === 'BreadcrumbList');
+      expect(trail.itemListElement[0]).toMatchObject({ name: 'Home', position: 1, item: 'https://dayorecovery.tech/' });
+      expect(trail.itemListElement.at(-1).item).toBe(url);
+    }
     const page = schema['@graph'].find((entry) => ['WebPage', 'Article'].includes(entry['@type']));
     expect(page.url).toBe(url);
     expect(page.dateModified).toBe(date);
@@ -177,6 +185,11 @@ for (const [slug, parent, source = '/'] of questionPages) {
     const headline = page.getByRole('heading', { level: 1 });
     await expect(page.locator('h1 + p')).toBeVisible();
     const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+    const breadcrumb = page.getByRole('navigation', { name: 'Breadcrumb' });
+    const trail = graph.find((entry) => entry['@type'] === 'BreadcrumbList');
+    await expect(breadcrumb.locator('li')).toHaveText(trail.itemListElement.map((item) => item.name));
+    await expect(breadcrumb.locator('[aria-current="page"]')).toBeVisible();
+    expect(await breadcrumb.evaluate((nav) => nav.scrollWidth <= nav.clientWidth)).toBe(true);
     const article = graph.find((entry) => entry['@type'] === 'Article');
     await expect(headline).toHaveText(article.headline);
     expect(article.author).toMatchObject({
@@ -240,7 +253,31 @@ test.describe('Cloudflare Pages routing', () => {
   // Vite preview is an SPA server, not the Pages edge. Run this suite against
   // `wrangler pages dev dist` to exercise Pages' real static routing rules.
   test.skip(process.env.E2E_PAGES_ROUTING !== '1', 'Requires the local Cloudflare Pages runtime');
-  for (const path of ['/pricing', '/not-a-real-page-portfolio-check', '/case-studies/missing/']) {
+  for (const host of ['www.dayorecovery.tech', 'ifedayo-idowu.pages.dev']) {
+    test(`${host} redirects to the final canonical path in one hop`, async ({ request }) => {
+      for (const [path, destination] of [
+        ['/dayo?source=test', '/dayo/?source=test'],
+        ['/pricing/index.html', '/pricing/'],
+        ['/index.html', '/'],
+        ['/not-a-page', '/not-a-page'],
+        ['/share-image.png', '/share-image.png'],
+        ['/api/contact', '/api/contact'],
+      ]) {
+        const response = await request.get(path, { headers: { Host: host }, maxRedirects: 0 });
+        expect(response.status()).toBe(301);
+        expect(response.headers().location).toBe(`https://dayorecovery.tech${destination}`);
+      }
+    });
+  }
+
+  test('the slashless pricing URL leads to its canonical page', async ({ request }) => {
+    const response = await request.get('/pricing');
+    expect(response.status()).toBe(200);
+    expect(new URL(response.url()).pathname).toBe('/pricing/');
+    expect(await response.text()).toContain('rel="canonical" href="https://dayorecovery.tech/pricing/"');
+  });
+
+  for (const path of ['/not-a-real-page-portfolio-check', '/case-studies/missing/']) {
     test(`${path} returns a real 404 instead of the homepage`, async ({ request }) => {
       const response = await request.get(path);
       expect(response.status()).toBe(404);

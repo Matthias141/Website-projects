@@ -19,7 +19,9 @@ body {
   font: 1rem/1.6 "Space Grotesk", system-ui, sans-serif;
 }
 
-.frame { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+.frame, .shell { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+.shell .topbar, .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; }
+.shell .topbar { justify-content: space-between; }
 .topbar { background: var(--paper); border-bottom: 1px solid var(--line); }
 .topbar .frame { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; align-items: center; }
 .brand { font-weight: 700; }
@@ -28,6 +30,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-
 .topbar a, .breadcrumbs a, .action { display: inline-flex; align-items: center; min-height: 44px; }
 .breadcrumbs { margin: 1rem 0 1.5rem; color: var(--muted); font: .8125rem/1.4 var(--mono); }
 .breadcrumbs ol, .tags { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; margin: 0; align-items: center; }
+.breadcrumbs li { min-width: 0; overflow-wrap: anywhere; }
+h1, h2, h3 { overflow-wrap: anywhere; }
 .breadcrumbs li + li::before { content: "/"; margin-inline-end: .5rem; }
 
 .intro { padding: clamp(1.75rem, 5vw, 3.5rem) 0; border-block: 1px solid var(--line); }
