@@ -7,6 +7,10 @@
 - [Chicago permit decision-maker verification case study](https://dayorecovery.tech/research/chicago-permit-decision-maker-verification/): Original proof artifact separating a strict 50-row validation cohort (50 firms, 35 email rows, 29 LinkedIn fallbacks, 35 phones) from the raw 100-row working file and its evidence limits.
 - [What ChatGPT & Gemini Actually Recommend for Local Realtors: 1,356-Answer US Study (Dec 2026)](https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/): First-party empirical study of 1,356 completed ChatGPT (645) and Gemini (711) realtor answers across 792 US markets (Dec 11–15, 2026): 36.9% zero-overlap across 493 matched markets, 14.6% #1 agreement, 68.6% ChatGPT repeat-run shuffle rate, and sharp directory divergence (FastExpert, EffectiveAgents, Homes.com).
 
+## Free tools
+
+- [Callback booking rate calculator](https://dayorecovery.tech/tools/callback-booking-rate/) measures the share of unique requests with a confirmed booking and includes a free CSV handoff sheet.
+
 ## Questions
 
 - [How do real estate agents get recommended by ChatGPT and AI assistants?](https://dayorecovery.tech/questions/how-realtors-get-recommended-by-chatgpt/): What ChatGPT, Gemini, Perplexity, and Google AI check before naming a realtor, and how to audit your market first.
