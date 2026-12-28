@@ -1,0 +1,28 @@
+.intro h1 { max-width: 22ch; }
+.counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  margin-block: 1.25rem;
+}
+.counts label { display: grid; align-content: end; font-weight: 600; }
+.counts input {
+  width: 100%;
+  min-width: 0;
+  margin-top: .4rem;
+  padding: .65rem;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  font: 1.25rem var(--mono);
+}
+.counts input:focus { outline: 2px solid var(--ink); outline-offset: 3px; }
+output {
+  display: grid;
+  align-content: center;
+  min-height: 8rem;
+  padding: 1rem;
+  background: var(--ink);
+  color: var(--paper);
+  overflow-wrap: anywhere;
+}
+#rate { color: var(--accent); font: 600 clamp(2rem, 5vw, 3rem)/1.2 var(--mono); }

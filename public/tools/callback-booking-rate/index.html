@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Callback Booking Rate Calculator &amp; Free Follow-Up Sheet</title>
+  <meta name="description" content="Calculate how many callback requests turned into confirmed bookings. Download a free CSV to track lead ownership, consent, next steps and booking IDs.">
+  <link rel="canonical" href="https://dayorecovery.tech/tools/callback-booking-rate/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dayorecovery.tech/tools/callback-booking-rate/">
+  <meta property="og:title" content="Callback Booking Rate Calculator &amp; Free Follow-Up Sheet">
+  <meta property="og:description" content="Measure confirmed bookings from callback requests and download a free lead handoff sheet.">
+  <meta property="og:image" content="https://dayorecovery.tech/share-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ifedayo Idowu, DevOps and cloud engineering, web design and development, and DAYO Revenue Recovery missed-lead follow-up.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Raw_Chrome">
+  <meta name="twitter:image" content="https://dayorecovery.tech/share-image.png">
+  <meta name="twitter:image:alt" content="Ifedayo Idowu, DevOps and cloud engineering, web design and development, and DAYO Revenue Recovery missed-lead follow-up.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="/project-pages.css">
+  <link rel="stylesheet" href="./calculator.css">
+  <script src="./calculator.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "url": "https://dayorecovery.tech/tools/callback-booking-rate/",
+          "name": "Callback Booking Rate Calculator & Free Follow-Up Sheet",
+          "dateModified": "2026-12-28",
+          "isAccessibleForFree": true,
+          "breadcrumb": { "@id": "https://dayorecovery.tech/tools/callback-booking-rate/#breadcrumb" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://dayorecovery.tech/tools/callback-booking-rate/#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://dayorecovery.tech/" },
+            { "@type": "ListItem", "position": 2, "name": "Callback booking rate", "item": "https://dayorecovery.tech/tools/callback-booking-rate/" }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame">
+      <a class="brand" href="/">Ifedayo Idowu</a>
+      <nav class="topnav" aria-label="Site">
+        <a href="/dayo/">DAYO Revenue Recovery</a>
+        <a href="/about/">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/">Home</a></li><li aria-current="page">Callback booking rate</li></ol>
+    </nav>
+    <header class="intro">
+      <h1>Callback booking rate calculator</h1>
+      <p class="lead">What share of callback requests led to a confirmed booking? Pick one batch of requests and give each the same time to book, such as 14 days.</p>
+    </header>
+    <div class="content">
+      <div>
+        <section class="card" id="calculator" hidden>
+          <h2>Count each request once</h2>
+          <p>If a customer calls twice about the same appointment, count one request. Your totals stay in this browser.</p>
+          <div class="counts">
+            <label>Unique requests
+              <input id="requests" type="text" inputmode="numeric" placeholder="e.g. 5">
+            </label>
+            <label>Requests with a booking
+              <input id="booked" type="text" inputmode="numeric" placeholder="e.g. 2">
+            </label>
+          </div>
+          <output for="requests booked" aria-live="polite" aria-atomic="true">
+            <strong id="rate"></strong>
+            <span id="summary">Enter both counts to see your booking rate.</span>
+          </output>
+        </section>
+        <section class="card">
+          <h2>How to calculate the rate</h2>
+          <p>Divide the number of requests with a confirmed booking in your time window by the total number of eligible requests. Multiply by 100.</p>
+          <p>For example, a shop gets five callback requests in a week. Two customers confirm new appointments within 14 days of their requests. The booking rate is <strong>2 ÷ 5 × 100 = 40%</strong>.</p>
+          <p>Keep cancellations, completed jobs and payments separate. See <a href="/questions/track-callbacks-to-booked-jobs/">how to match callbacks to confirmed jobs</a> when you reconcile your sheet with the scheduler.</p>
+        </section>
+      </div>
+      <aside class="card">
+        <h2>Lead follow-up sheet</h2>
+        <p>Open the free CSV in Excel or Google Sheets. Use one row per request.</p>
+        <a class="action" href="./lead-follow-up.csv" download>Download the CSV template</a>
+        <ol class="steps">
+          <li>Assign a request ID and owner. Record the source, original appointment and request time.</li>
+          <li>Check consent and opt-outs before assigning the next contact. Update the same row after each attempt.</li>
+          <li>Enter a booking ID and confirmation time only when the scheduler confirms it. Filter by request date to select your batch.</li>
+        </ol>
+      </aside>
+    </div>
+    <p class="page-updated">Last updated <time datetime="2026-12-28">28 December 2026</time></p>
+  </main>
+  <footer><div class="frame"><a href="/">Back to Ifedayo’s portfolio →</a></div></footer>
+</body>
+</html>
