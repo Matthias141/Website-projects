@@ -1,4 +1,6 @@
-.breadcrumbs ol { flex-wrap: nowrap; }
+@media (min-width: 681px) {
+  .breadcrumbs ol { flex-wrap: nowrap; }
+}
 
 /* Mobile: tables scroll horizontally inside their container instead of
    overflowing the viewport */

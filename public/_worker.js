@@ -179,6 +179,19 @@ export default {
     if (REDIRECT_HOSTS.has(url.hostname)) {
       url.hostname = CANONICAL_HOST;
       url.protocol = 'https:';
+      // Fold Pages' directory redirect into the host redirect. Only normalize
+      // known static pages, leaving files, missing paths and API routes alone.
+      const path = url.pathname;
+      if ((request.method === 'GET' || request.method === 'HEAD') &&
+          (path.endsWith('/index.html') || /\/[^/.]+$/.test(path)) &&
+          !path.startsWith('/api/')) {
+        const directory = new URL(url);
+        directory.pathname = path.endsWith('/index.html')
+          ? path.slice(0, -'index.html'.length)
+          : path + '/';
+        const asset = await env.ASSETS.fetch(new Request(directory, { method: 'HEAD', redirect: 'manual' }));
+        if (asset.status === 200) url.pathname = directory.pathname;
+      }
       return Response.redirect(url.toString(), 301);
     }
 
