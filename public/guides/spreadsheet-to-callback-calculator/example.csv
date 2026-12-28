@@ -1,0 +1,6 @@
+Request ID,Original appointment ID,Requested at,Source,Owner,Permitted channel,Consent recorded at,Opted out at,Last attempt at,Next step,Follow up at,Status,Booking ID,Confirmed at,Canceled at,Completed at,Paid at
+R01,A01,2026-12-01 09:00,Phone,Office,,,,,,,Booked,B01,2026-12-02 09:00,,,
+R02,A02,2026-12-02 09:00,Phone,Office,,,,,,,Canceled,B02,2026-12-16 09:00,2026-12-17 09:00,,
+R03,A03,2026-12-03 09:00,Phone,Office,,,,,,,Booked,B03,2026-12-18 09:00,,,
+R04,A04,2026-12-04 09:00,Phone,Office,,,,2026-12-04 10:00,,,Attempted,,,,,
+R05,A05,2026-12-07 09:00,Phone,Office,,,,,,,Closed without booking,,,,,

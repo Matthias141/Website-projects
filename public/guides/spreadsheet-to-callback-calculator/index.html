@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From a lead tracking spreadsheet to a booking rate</title>
+  <meta name="description" content="Use a CSV from Excel or Google Sheets to count unique callback requests, match confirmed bookings and check a weekly batch.">
+  <link rel="canonical" href="https://dayorecovery.tech/guides/spreadsheet-to-callback-calculator/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://dayorecovery.tech/guides/spreadsheet-to-callback-calculator/">
+  <meta property="og:title" content="From a lead tracking spreadsheet to a booking rate">
+  <meta property="og:description" content="Use a CSV from Excel or Google Sheets to count unique callback requests, match confirmed bookings and check a weekly batch.">
+  <meta property="og:image" content="https://dayorecovery.tech/share-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ifedayo Idowu, DevOps and cloud engineering, web design and development, and DAYO Revenue Recovery missed-lead follow-up.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Raw_Chrome">
+  <meta name="twitter:image" content="https://dayorecovery.tech/share-image.png">
+  <meta name="twitter:image:alt" content="Ifedayo Idowu, DevOps and cloud engineering, web design and development, and DAYO Revenue Recovery missed-lead follow-up.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="/project-pages.css">
+  <style>
+    .card img { display: block; margin-top: 1rem; }
+    .card img + p { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
+    .card code { overflow-wrap: anywhere; }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "url": "https://dayorecovery.tech/guides/spreadsheet-to-callback-calculator/",
+          "headline": "From a lead tracking spreadsheet to a booking rate",
+          "description": "Use a CSV from Excel or Google Sheets to count unique callback requests, match confirmed bookings and check a weekly batch.",
+          "dateModified": "2026-12-28",
+          "image": "https://dayorecovery.tech/share-image.png",
+          "author": {
+            "@type": "Organization",
+            "name": "DAYO Revenue Recovery",
+            "url": "https://dayorecovery.tech/dayo/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://dayorecovery.tech/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Spreadsheet handoff",
+              "item": "https://dayorecovery.tech/guides/spreadsheet-to-callback-calculator/"
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame">
+      <a class="brand" href="/">Ifedayo Idowu</a>
+      <nav class="topnav" aria-label="Site">
+        <a href="/dayo/">DAYO Revenue Recovery</a>
+        <a href="/about/">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/">Home</a></li><li aria-current="page">Spreadsheet handoff</li></ol>
+    </nav>
+    <article>
+      <header class="intro">
+        <h1>From a lead tracking spreadsheet to a booking rate</h1>
+        <p class="lead">Keep customer details in your scheduler. Use request IDs in the spreadsheet, then enter just two counts into the calculator. This handoff works manually, so you can check each row before it counts.</p>
+        <p class="page-updated">Last updated <time datetime="2026-12-28">28 December 2026</time> · DAYO Revenue Recovery</p>
+      </header>
+      <div class="content">
+        <div>
+          <section class="card">
+            <h2>Open a working copy</h2>
+            <p>Download the <a href="/tools/callback-booking-rate/lead-follow-up.csv" download>blank lead follow-up CSV</a>. In Google Sheets, use File → Import → Upload. In Excel, use Data → From Text/CSV. Choose a comma separator. Keep ID columns as text to preserve leading zeroes. Save a working copy in the spreadsheet’s native format.</p>
+            <p>Column A holds the request ID. B links it to the original appointment. C records when the request arrived. M and N hold the new booking ID and confirmation time. Use one time zone throughout.</p>
+            <p>If you already have a scheduler export, match records by appointment ID before filling in the new booking. Two calls about the same missed appointment belong on the same request row.</p>
+          </section>
+          <section class="card">
+            <h2>Try a five-request batch</h2>
+            <p>Open the <a href="./example.csv" download>sample CSV with five fictional requests</a>. Select requests from December 1 through 7 and allow 14 full days from each request. Wait until the last request has had its full window.</p>
+            <p><strong>R01 and R02</strong> have booking IDs and confirmations inside the window. R02 later canceled. Keep it in the original booking count and use column O to track the cancellation.</p>
+            <p><strong>R03</strong> booked on day 15, after the cutoff. <strong>R04</strong> had a callback attempt but no booking. <strong>R05</strong> closed without a booking. All three stay in the denominator.</p>
+            <p>If the dates imported as spreadsheet timestamps, put <code>=AND(A2&lt;&gt;"",ISNUMBER(C2),M2&lt;&gt;"",ISNUMBER(N2),N2&gt;=C2,N2&lt;=C2+14)</code> in R2 and fill it down to R6. In an English-language sheet, the first two results should be TRUE. Check the time format if they differ.</p>
+          </section>
+          <section class="card">
+            <h2>Transfer the two counts</h2>
+            <p>Enter 5 for unique requests and 2 for requests with a booking. The result is 40%. Check the <a href="/questions/track-callbacks-to-booked-jobs/">rules for matching callbacks to booked jobs</a> before comparing batches with different cancellation policies.</p>
+            <img src="./booking-rate.webp" alt="Callback calculator showing 5 unique requests, 2 with a booking, a 40% rate and 3 without a confirmed booking." width="734" height="407" loading="lazy" decoding="async">
+            <p>This screenshot uses the fictional sample. The rate measures confirmed bookings. Count completed jobs and paid invoices separately.</p>
+          </section>
+        </div>
+        <aside class="card">
+          <h2>Check your handoff</h2>
+          <p>Sort by request ID and reconcile duplicates before counting. A confirmation earlier than the original request needs a check against the scheduler. Keep incomplete records visible until someone resolves them.</p>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer><nav class="frame" aria-label="Tools"><a href="/tools/callback-booking-rate/">Open the callback booking rate calculator</a></nav></footer>
+</body>
+</html>

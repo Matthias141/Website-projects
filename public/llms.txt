@@ -11,6 +11,14 @@
 
 - [Callback booking rate calculator](https://dayorecovery.tech/tools/callback-booking-rate/) measures the share of unique requests with a confirmed booking and includes a free CSV handoff sheet.
 
+## Practical guides
+
+- [AI visibility glossary for local businesses](https://dayorecovery.tech/guides/ai-visibility-glossary/) Score a mention, a citation and a recommendation separately. Learn how AEO, GEO, prompts and repeat runs fit a local visibility audit.
+- [Listing agent vs. buyer’s agent visibility in AI answers](https://dayorecovery.tech/guides/listing-vs-buyer-agent-ai-visibility/) Compare two local searches in the same town and check which agents, sources and services appear for each side of the transaction.
+- [Free alternatives to paid contractor lead lists](https://dayorecovery.tech/guides/free-alternatives-to-paid-lead-lists/) Use permit records, company websites and licensing directories to check a small contractor list before paying for contact research.
+- [A small-business AI visibility audit using DAYO’s own name](https://dayorecovery.tech/guides/small-business-ai-visibility-example/) See how ChatGPT described DAYO by name and what happened when the same business was tested through a service search.
+- [From a lead tracking spreadsheet to a booking rate](https://dayorecovery.tech/guides/spreadsheet-to-callback-calculator/) Use a CSV from Excel or Google Sheets to count unique callback requests, match confirmed bookings and check a weekly batch.
+
 ## Questions
 
 - [How do real estate agents get recommended by ChatGPT and AI assistants?](https://dayorecovery.tech/questions/how-realtors-get-recommended-by-chatgpt/): What ChatGPT, Gemini, Perplexity, and Google AI check before naming a realtor, and how to audit your market first.

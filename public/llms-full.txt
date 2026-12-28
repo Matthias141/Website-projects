@@ -55,6 +55,14 @@ A weekly report could show inquiries flagged, contacted, replied to, booked, or 
 
 - [Callback booking rate calculator](https://dayorecovery.tech/tools/callback-booking-rate/) divides requests with confirmed bookings by unique requests over the same observation window. The downloadable lead follow-up sheet tracks ownership, consent, follow-up, bookings and later outcomes separately.
 
+### Practical guides
+
+- [AI visibility glossary for local businesses](https://dayorecovery.tech/guides/ai-visibility-glossary/) Score a mention, a citation and a recommendation separately. Learn how AEO, GEO, prompts and repeat runs fit a local visibility audit.
+- [Listing agent vs. buyer’s agent visibility in AI answers](https://dayorecovery.tech/guides/listing-vs-buyer-agent-ai-visibility/) Compare two local searches in the same town and check which agents, sources and services appear for each side of the transaction.
+- [Free alternatives to paid contractor lead lists](https://dayorecovery.tech/guides/free-alternatives-to-paid-lead-lists/) Use permit records, company websites and licensing directories to check a small contractor list before paying for contact research.
+- [A small-business AI visibility audit using DAYO’s own name](https://dayorecovery.tech/guides/small-business-ai-visibility-example/) See how ChatGPT described DAYO by name and what happened when the same business was tested through a service search.
+- [From a lead tracking spreadsheet to a booking rate](https://dayorecovery.tech/guides/spreadsheet-to-callback-calculator/) Use a CSV from Excel or Google Sheets to count unique callback requests, match confirmed bookings and check a weekly batch.
+
 ### Guides for realtors and service businesses
 
 - [First-party research: What ChatGPT & Gemini Actually Recommend for Local Realtors (1,356-Answer US Study, Dec 2026)](https://dayorecovery.tech/research/chatgpt-realtor-recommendations-2026/): Empirical study by Ifedayo Idowu analyzing 1,356 completed ChatGPT (645) and Gemini (711) realtor recommendation answers across 792 US markets in 18 states captured Dec 11–15, 2026 (1,519 attempted, 163 blocked/incomplete excluded). Across 493 parsed matched markets, ChatGPT and Gemini shared 0 agents in 36.9% of markets, averaged 1.28 shared agents (15.1% mean Jaccard), and agreed on the #1 pick in only 14.6%. On repeat runs, ChatGPT (n=7, 6 cross-day) shuffled 68.6% of its shortlist (31.4% Jaccard; #1 held 4/7) and Gemini (n=6 same-day) shuffled 41.4% (58.6% Jaccard; #1 held 5/6). Major brokerages appeared in 93.0% of ChatGPT and 98.3% of Gemini answers; secondary directory reliance diverged sharply (FastExpert 43.9% vs. 24.6%, EffectiveAgents 19.5% vs. 0.3%, Homes.com 14.6% vs. 1.8%).
