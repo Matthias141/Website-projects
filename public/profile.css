@@ -25,7 +25,7 @@ html body { margin: 0; overflow-y: auto; }
 }
 .profile-skip:focus { transform: none; }
 .static-profile {
-  --profile-line: #b9b9b5;
+  --profile-line: #bbb;
   --profile-muted: #505050;
   box-sizing: border-box;
   width: min(100% - 3rem, 70rem);
@@ -39,7 +39,7 @@ html body { margin: 0; overflow-y: auto; }
 .static-profile :is(h1, h2, h3, p, ul) { margin: 0; }
 .static-profile a { color: inherit; text-underline-offset: .22em; }
 .static-profile a:hover { text-decoration-thickness: 2px; }
-.static-profile :is(a, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.static-profile :is(a, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; box-shadow: 0 0 0 2px #ff9f1c; }
 .static-profile .profile-label, .profile-updated { color: var(--profile-muted); font: .8rem/1.5 "IBM Plex Mono", ui-monospace, monospace; }
 .profile-label { letter-spacing: .04em; }
 .profile-intro .profile-name { font-size: clamp(2.75rem, 8vw, 6.5rem); line-height: 1.05; letter-spacing: -.055em; margin-block: 1.1rem 1.5rem; }
@@ -87,7 +87,7 @@ body.dark .static-profile { --profile-line: #555; --profile-muted: #bcbcbc; colo
   font: inherit; font-weight: 400; color: inherit;
   padding: .7rem .85rem;
   border: 1px solid var(--profile-line);
-  border-radius: 4px;
+  border-radius: 2px;
   background: transparent;
   width: 100%;
 }
@@ -98,7 +98,7 @@ body.dark .static-profile { --profile-line: #555; --profile-muted: #bcbcbc; colo
   font: inherit; font-weight: 600;
   padding: .85rem 1.75rem;
   border: 2px solid currentColor;
-  border-radius: 4px;
+  border-radius: 2px;
   background: transparent;
   color: inherit;
   cursor: pointer;

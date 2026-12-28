@@ -24,7 +24,7 @@ body {
 .topbar .frame { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; align-items: center; }
 .brand { font-weight: 700; }
 a { color: inherit; text-underline-offset: .2em; }
-a:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+a:focus-visible, summary:focus-visible, .action:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 2px var(--accent); }
 .topbar a, .breadcrumbs a, .action { display: inline-flex; align-items: center; min-height: 44px; }
 .breadcrumbs { margin: 1rem 0 1.5rem; color: var(--muted); font: .8125rem/1.4 var(--mono); }
 .breadcrumbs ol, .tags { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; margin: 0; align-items: center; }
